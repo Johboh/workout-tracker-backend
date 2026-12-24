@@ -1,0 +1,15 @@
+# Changelog
+
+## 0.1.0
+
+The first public release.
+
+- Backend for the Workout Tracker app: workouts done and planned, exercise history, statistics, records,
+  suggested weights, "I feel lucky", and everything in one SQLite file.
+- An exercise library of more than 700 exercises, one JSON file each.
+- Web page, in a container of its own: leave it out if you only use the app.
+- Chat about your training with Google Gemini, Claude, OpenAI, or any server that speaks OpenAI's Chat
+  Completions, such as Ollama. Without a key there is no chat.
+- MCP server with the chat's tools.
+- Import and export of workouts as CSV files.
+- Your own exercise videos, and links to YouTube. No videos are included.
