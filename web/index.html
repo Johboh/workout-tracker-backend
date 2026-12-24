@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workout Tracker</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="/static/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/static/favicon.png">
+  <meta name="theme-color" content="#006A66">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/vendor/chart.umd.min.js" defer></script>
+  <script src="/static/vendor/marked.umd.js" defer></script>
+  <script src="/static/vendor/purify.min.js" defer></script>
+  <script src="/static/body.js" defer></script>
+  <script src="/static/app.js" defer></script>
+  <script src="/static/chat.js" defer></script>
+  <script src="/static/plans.js" defer></script>
+  <script src="/static/lucky.js" defer></script>
+  <script src="/static/exercises.js" defer></script>
+  <script src="/static/transfer.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="/static/favicon.svg" alt="" width="32" height="32">
+      <h1>Workout Tracker</h1>
+    </div>
+  </header>
+
+  <div id="message" class="message" role="status" hidden></div>
+
+  <div class="filters">
+    <label>Range
+      <select id="range">
+        <option value="7">Last 7 days</option>
+        <option value="14">Last 14 days</option>
+        <option value="30">Last 30 days</option>
+        <option value="90">Last 90 days</option>
+        <option value="year">This year</option>
+        <option value="365">Last 12 months</option>
+        <option value="all">All time</option>
+        <option value="custom">Custom…</option>
+      </select>
+    </label>
+    <span id="custom" class="custom" hidden>
+      <label>From <input type="date" id="from"></label>
+      <label>To <input type="date" id="to"></label>
+    </span>
+    <span id="range-text" class="muted"></span>
+  </div>
+
+  <main id="main">
+    <p id="loading" class="muted">Loading…</p>
+
+    <section id="tiles" class="tiles" aria-label="Summary"></section>
+    <section id="consistency" class="tiles" aria-label="Consistency"></section>
+
+    <section class="card">
+      <h2>Training calendar</h2>
+      <p class="muted small">Working sets per day, last 12 months. Days outside the selected range are faded.</p>
+      <div id="heatmap" class="heatmap"></div>
+    </section>
+
+    <section class="card">
+      <h2>Volume</h2>
+      <p class="muted small">kg × reps of working sets, counting both hands and both sides: logged dumbbell and kettlebell weights are per hand, one-sided exercises per side (warm-ups excluded; bodyweight exercises count added weight only).</p>
+      <div id="volume-empty" class="empty" hidden>No workouts in this range.</div>
+      <div class="chart-box"><canvas id="volume-chart"></canvas></div>
+      <details><summary>Show as table</summary><div id="volume-table" class="table-wrap"></div></details>
+    </section>
+
+    <section class="card">
+      <h2>Muscles worked</h2>
+      <p class="muted small">Everything you did in the selected range: strength in teal, cardio in blue. Strong colour = a primary muscle of some exercise, light = only ever a secondary one.</p>
+      <div id="period-muscles" class="period-muscles"><p class="muted">Loading…</p></div>
+    </section>
+
+    <div class="two-col">
+      <section class="card">
+        <h2>When you train</h2>
+        <p id="timing-note" class="muted small"></p>
+        <div class="mini-charts">
+          <div class="chart-box small-box"><canvas id="weekday-chart"></canvas></div>
+          <div class="chart-box small-box"><canvas id="hour-chart"></canvas></div>
+        </div>
+        <details><summary>Average length per workout</summary><div id="timing-table" class="table-wrap"></div></details>
+      </section>
+
+      <section class="card">
+        <h2>Muscle groups</h2>
+        <p class="muted small">Working sets per week per muscle. A set counts for every muscle listed for its exercise.</p>
+        <div class="chart-box"><canvas id="muscle-chart"></canvas></div>
+        <details><summary>Show as table</summary><div id="muscle-table" class="table-wrap"></div></details>
+      </section>
+    </div>
+
+    <div class="two-col">
+      <section class="card">
+        <div class="card-head">
+          <h2>Progression</h2>
+          <select id="exercise" aria-label="Exercise"></select>
+        </div>
+        <p id="progress-note" class="muted small"></p>
+        <div class="chart-box"><canvas id="progress-chart"></canvas></div>
+        <details><summary>Show as table</summary><div id="progress-table" class="table-wrap"></div></details>
+      </section>
+
+      <section class="card">
+        <h2>Personal records</h2>
+        <p id="pr-note" class="muted small"></p>
+        <div id="pr-table" class="table-wrap"></div>
+      </section>
+    </div>
+
+    <div class="two-col">
+      <section class="card">
+        <h2>Biggest gains</h2>
+        <p class="muted small">First vs last session in this range, compared only with sessions done the same way (straight sets, EMOM or circuit): est. 1RM, reps, time or pace.</p>
+        <div id="gains" class="table-wrap"></div>
+      </section>
+
+      <div>
+        <section class="card">
+          <h2>Cardio</h2>
+          <div id="cardio"></div>
+        </section>
+        <section class="card">
+          <h2>Fun facts</h2>
+          <ul id="facts" class="facts"></ul>
+        </section>
+      </div>
+    </div>
+
+    <section id="plans-section" class="plans-section">
+      <div class="list-head">
+        <div>
+          <h2 class="list-title">My workouts</h2>
+          <p class="muted small">Workouts you have created, ready to do in the Workout Tracker app. Changes sync to the phone.</p>
+        </div>
+        <button id="plan-new-btn" class="btn primary" type="button">＋ New workout</button>
+      </div>
+      <div class="workouts lucky-wrap"><article id="lucky" class="workout plan lucky" aria-live="polite"></article></div>
+      <div id="plans" class="workouts"><p class="muted">Loading…</p></div>
+    </section>
+
+    <section id="exercises-section" class="exl-section">
+      <h2 class="list-title">Exercises</h2>
+      <p class="muted small">The exercise library. Open one to see how it is done, to edit it (texts, equipment, muscles, per side or per hand), or to create a variant of your own.</p>
+      <div class="exl-bar">
+        <input id="exl-q" type="search" placeholder="Search" autocomplete="off" aria-label="Search exercises">
+        <select id="exl-type" aria-label="Type">
+          <option value="">All types</option>
+          <option value="strength">Strength</option>
+          <option value="cardio">Cardio</option>
+          <option value="mobility">Mobility</option>
+        </select>
+        <select id="exl-equipment" aria-label="Equipment"><option value="">All equipment</option></select>
+        <select id="exl-muscle" aria-label="Muscle"><option value="">All muscles</option></select>
+        <select id="exl-sort" aria-label="Sort">
+          <option value="done">Most done first</option>
+          <option value="name">A–Z</option>
+        </select>
+        <label class="check"><input id="exl-mine" type="checkbox"><span>Done by me</span></label>
+        <label class="check"><input id="exl-edited" type="checkbox"><span>Edited or created by me</span></label>
+      </div>
+      <div id="exl-videos" class="muted small" hidden></div>
+      <p id="exl-count" class="muted small"></p>
+      <ul id="exl-list" class="exl-list"><li class="muted">Loading…</li></ul>
+      <button id="exl-more" class="btn" type="button" hidden>Show more</button>
+    </section>
+
+    <section>
+      <div class="list-head">
+        <div>
+          <h2 class="list-title">Workout history</h2>
+          <p class="muted small">Workouts you have done.</p>
+        </div>
+        <div class="list-actions">
+          <button id="import-btn" class="btn" type="button">Import…</button>
+          <button id="export-btn" class="btn" type="button">Export…</button>
+        </div>
+      </div>
+      <div id="workouts" class="workouts"></div>
+      <button id="more-btn" class="btn" type="button" hidden>Show more</button>
+    </section>
+  </main>
+
+  <div id="tooltip" class="tooltip" hidden></div>
+
+  <dialog id="plan-dialog" class="plan-dialog" aria-labelledby="plan-title">
+    <form id="plan-form" method="dialog" novalidate>
+      <header class="plan-head">
+        <h2 id="plan-title">New workout</h2>
+        <button id="plan-close" class="icon-btn" type="button" title="Close">✕</button>
+      </header>
+      <div class="plan-body">
+        <div class="plan-start" id="plan-start">
+          <label>Start from
+            <select id="plan-from">
+              <option value="">Empty workout</option>
+            </select>
+          </label>
+        </div>
+        <label class="field">Name
+          <input id="plan-name" type="text" maxlength="120" required placeholder="e.g. Day A: Legs" autocomplete="off">
+        </label>
+        <label class="field"><span>Note <span class="muted">(optional)</span></span>
+          <textarea id="plan-note" rows="2" placeholder="Shown when you start the workout"></textarea>
+        </label>
+        <label class="check">
+          <input id="plan-fixed" type="checkbox">
+          <span>Keep values fixed <span class="muted">— normally, doing this workout updates it to what you did, so next time starts there</span></span>
+        </label>
+        <div id="plan-blocks" class="plan-blocks"></div>
+        <div class="plan-add">
+          <button class="btn" type="button" data-add="exercise">＋ Exercise</button>
+          <button class="btn" type="button" data-add="circuit">＋ Circuit</button>
+          <button class="btn" type="button" data-add="emom">＋ EMOM</button>
+        </div>
+        <div id="picker" class="picker" hidden>
+          <div class="picker-bar">
+            <input id="picker-q" type="search" placeholder="Search exercises" autocomplete="off" aria-label="Search exercises">
+            <select id="picker-type" aria-label="Type">
+              <option value="">All types</option>
+              <option value="strength">Strength</option>
+              <option value="cardio">Cardio</option>
+              <option value="mobility">Mobility</option>
+            </select>
+            <button id="picker-close" class="icon-btn" type="button" title="Close">✕</button>
+          </div>
+          <p id="picker-for" class="muted small"></p>
+          <ul id="picker-list" class="picker-list"></ul>
+        </div>
+      </div>
+      <footer class="plan-foot">
+        <span id="plan-error" class="plan-error" role="alert"></span>
+        <button id="plan-delete" class="btn danger" type="button" hidden>Delete</button>
+        <button id="plan-cancel" class="btn" type="button">Cancel</button>
+        <button id="plan-save" class="btn primary" type="submit">Save</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <dialog id="export-dialog" class="plan-dialog small-dialog" aria-labelledby="export-title">
+    <form id="export-form" method="dialog">
+      <div class="plan-head">
+        <h2 id="export-title">Export workouts</h2>
+        <button class="icon-btn" type="button" title="Close" data-close>✕</button>
+      </div>
+      <div class="plan-body">
+        <p class="muted small">A CSV file with one line per set. It has the workouts you have done, not your saved workouts or changes to exercises.</p>
+        <label class="check"><input id="export-all" name="export-range" type="radio" checked><span>All workouts</span></label>
+        <label class="check"><input id="export-some" name="export-range" type="radio"><span>From some days</span></label>
+        <div id="export-dates" class="import-dates" hidden>
+          <label class="field"><span>First day</span><input id="export-from" type="date"></label>
+          <label class="field"><span>Last day</span><input id="export-to" type="date"></label>
+        </div>
+        <label class="check"><input id="export-plain" type="checkbox"><span>For another app: leave out heart rate, bench notch and damper, which are our own columns</span></label>
+      </div>
+      <div class="plan-foot">
+        <span id="export-count" class="muted small import-status"></span>
+        <button class="btn" type="button" data-close>Cancel</button>
+        <a id="export-save" class="btn primary" download>Save file</a>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="import-dialog" class="plan-dialog small-dialog" aria-labelledby="import-title">
+    <form id="import-form" novalidate>
+      <div class="plan-head">
+        <h2 id="import-title">Import workouts</h2>
+        <button class="icon-btn" type="button" title="Close" data-close>✕</button>
+      </div>
+      <div class="plan-body" id="import-body">
+        <p class="muted small">Choose a CSV file exported from here or from another training app that uses the same columns. You see what is in it before anything is saved, and workouts you already have are never changed.</p>
+        <input id="import-file" type="file" accept=".csv,text/csv,text/comma-separated-values,application/csv" aria-label="File to import">
+        <div id="import-plan"></div>
+        <div id="import-past"></div>
+        <datalist id="import-names"></datalist>
+      </div>
+      <div class="plan-foot">
+        <span id="import-error" class="plan-error" role="alert"></span>
+        <span id="import-busy" class="muted small import-status" role="status"></span>
+        <button class="btn" type="button" data-close>Cancel</button>
+        <button id="import-do" class="btn primary" type="submit" hidden>Import</button>
+      </div>
+    </form>
+  </dialog>
+
+  <button id="chat-fab" class="chat-fab" type="button" aria-label="Ask about your training" hidden>
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>
+    <span>Ask</span>
+  </button>
+
+  <aside id="chat-panel" class="chat-panel" hidden aria-label="Chat">
+    <header class="chat-head">
+      <div>
+        <div class="chat-title">Ask about your training</div>
+        <div class="muted chat-model"><span id="chat-provider"></span> <b id="chat-model"></b></div>
+      </div>
+      <div class="chat-actions">
+        <button id="chat-history-btn" class="icon-btn" type="button" title="Saved chats">☰</button>
+        <button id="chat-new-btn" class="icon-btn" type="button" title="New chat">＋</button>
+        <button id="chat-close-btn" class="icon-btn" type="button" title="Close">✕</button>
+      </div>
+    </header>
+    <div class="chat-controls">
+      <label id="chat-level-label">Thinking
+        <select id="chat-level"></select>
+      </label>
+      <span id="chat-chat-title" class="muted chat-current"></span>
+    </div>
+    <div id="chat-body" class="chat-body"></div>
+    <div id="chat-list" class="chat-body" hidden></div>
+    <form id="chat-form" class="chat-form">
+      <textarea id="chat-input" rows="2" placeholder="Ask about your workouts…" aria-label="Message"></textarea>
+      <button id="chat-send" class="btn primary" type="submit">Send</button>
+    </form>
+  </aside>
+</body>
+</html>

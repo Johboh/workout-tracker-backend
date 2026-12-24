@@ -1,0 +1,30 @@
+# The web page, and everything else passed on to the backend: one address for the page and the app.
+server {
+    listen 80;
+    root /usr/share/nginx/html;
+    client_max_body_size 50m;              # an imported file is up to 30 MB, 40 as sent
+
+    # Looked up again every 10 s, so the backend can be replaced while this keeps running.
+    resolver ${NGINX_LOCAL_RESOLVERS} valid=10s;
+    set $backend ${BACKEND_URL};
+
+    gzip on;
+    gzip_types text/css application/javascript image/svg+xml;
+
+    # The browser asks each time if a file has changed, so a new version shows at once.
+    add_header Cache-Control no-cache;
+
+    location = / { try_files /index.html =404; }
+    location = /favicon.ico { try_files /static/favicon.png =404; }
+    location /static/ { try_files $uri =404; }
+
+    location / {
+        proxy_pass $backend;
+        proxy_http_version 1.1;
+        proxy_set_header Host $http_host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_read_timeout 600s;           # the chat can think for a while
+        add_header Cache-Control "" always; # the backend's own goes through
+    }
+}
