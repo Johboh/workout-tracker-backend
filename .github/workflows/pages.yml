@@ -1,0 +1,34 @@
+# The example page, on GitHub Pages. Needs Settings, Pages, Source: GitHub Actions. Skipped while the
+# repository is private, where Pages is not part of the free plan.
+name: Example page
+
+on:
+  push:
+    branches: [main]
+    paths: [backend/**, demo/**, library/**, web/**, .github/workflows/pages.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  pages:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: demo/build.sh
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: demo/site
+      - id: deployment
+        uses: actions/deploy-pages@v5
