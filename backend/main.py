@@ -9,7 +9,7 @@ There is no login: whoever can reach the server can read and change everything (
 import json
 import os
 import sqlite3
-from contextlib import closing
+from contextlib import asynccontextmanager, closing
 from datetime import UTC, date, datetime, timedelta
 from typing import Optional
 
@@ -21,12 +21,13 @@ from fastapi.staticfiles import StaticFiles
 import analytics
 import appsync
 import body
+import chat
 import exercise_edits
 import exercise_library
 import latest
 import lucky
+import mcp_tools
 import releases
-import tools
 import transfer
 import videos
 import youtube
@@ -44,8 +45,34 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "api.txt"), e
     DOC = f.read()
 
 
-app = FastAPI(title="Workout Tracker API", version=VERSION)
-app.add_middleware(GZipMiddleware, minimum_size=1000)
+class GZipExceptChat:
+    """Compress responses, except the chat stream (gzip would hold it back until the end). Also
+    hands /mcp to the MCP server as is (a mounted app would redirect /mcp to /mcp/)."""
+
+    def __init__(self, app):
+        self.app, self.gzip = app, GZipMiddleware(app, minimum_size=1000)
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] == "http" and scope["path"].rstrip("/") == "/mcp":
+            if scope["method"] == "GET":  # stateless: no server-to-client stream to open
+                return await JSONResponse(
+                    {"error": "POST MCP requests here (Streamable HTTP)"}, status_code=405, headers={"Allow": "POST"}
+                )(scope, receive, send)
+            scope = dict(scope, path="/mcp", raw_path=b"/mcp")
+            return await mcp_tools.app(scope, receive, send)
+        if scope["type"] == "http" and scope["path"] == "/chat":
+            return await self.app(scope, receive, send)
+        return await self.gzip(scope, receive, send)
+
+
+@asynccontextmanager
+async def lifespan(_app):
+    async with mcp_tools.lifespan_context():
+        yield
+
+
+app = FastAPI(title="Workout Tracker API", version=VERSION, lifespan=lifespan)
+app.add_middleware(GZipExceptChat)
 
 
 def ms_to_iso(ms):
@@ -113,7 +140,7 @@ def catalog_rows(conn, only=None):
 # ---------- endpoints ----------
 
 init_db()
-tools.init(db)
+chat.init(db)
 appsync.init(db)
 body.init(db)
 lucky.init(db)
@@ -133,6 +160,7 @@ app.include_router(lucky.router)
 app.include_router(videos.router)
 app.include_router(releases.router)
 app.include_router(transfer.router)
+app.include_router(chat.router)
 os.makedirs(MEDIA_DIR, exist_ok=True)
 app.mount("/media", StaticFiles(directory=MEDIA_DIR), name="media")
 
@@ -253,4 +281,4 @@ def root():
 @app.get("/health")
 def health():
     """Is the server there, and what can it do? Cheap: the app asks often."""
-    return {"ok": True, "time": appsync.now_iso(), "version": VERSION, "features": {"chat": False}}
+    return {"ok": True, "time": appsync.now_iso(), "version": VERSION, "features": {"chat": chat.enabled()}}

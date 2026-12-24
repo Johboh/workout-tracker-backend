@@ -1,2 +1,7 @@
 fastapi==0.168.4
 uvicorn==0.58.0
+mcp==2.4.1
+# The chat's providers (ai/); each is only loaded when it is used.
+anthropic==2.25.0
+google-genai==3.12.0
+openai==3.76.1
