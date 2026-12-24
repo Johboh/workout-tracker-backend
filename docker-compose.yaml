@@ -1,0 +1,38 @@
+# Workout Tracker: the backend, and the web page (optional).
+#   docker compose up -d            both
+#   docker compose up -d backend    without the web page
+# Settings: copy .env.example to .env.
+#
+# There is no login. Only run it where everyone who can reach it may see and change everything: a home
+# network or a VPN. Never open these ports to the internet.
+
+name: workout-tracker
+
+services:
+  backend:
+    image: ghcr.io/johboh/workout-tracker-backend:0.1.0
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    restart: unless-stopped
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"
+    volumes:
+      - "${DATA_FOLDER:-./data}:/data"
+    environment:
+      TZ: ${TZ:-Etc/UTC}
+      AI_PROVIDER: ${AI_PROVIDER:-}
+      AI_MODEL: ${AI_MODEL:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
+
+  web:
+    image: ghcr.io/johboh/workout-tracker-web:0.1.0
+    build: web
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "${WEB_PORT:-8080}:80"
