@@ -1,0 +1,440 @@
+Workout Tracker REST API
+========================
+
+The backend of Workout Tracker: workouts are logged in the Android app and
+stored here in SQLite; the app, the web page and the chat read them. Workouts
+can also be imported from a file (see Import and export); they are edited and
+deleted like the app's own.
+
+There is no login: whoever can reach the server can read and change everything.
+The web page is a container of its own, which passes every other address on to
+this server, so both the web page's address and this server's own work.
+
+GET /data
+    Sets (one entry per set) from workouts that STARTED within a date range,
+    by local calendar date. Dates are YYYY-MM-DD and inclusive.
+      start_date   first day. Alone it means "since start_date, up to today".
+      end_date     last day (default: today).
+      days         without start_date: the range is the last N days up to
+                   end_date, including end_date (default: 7).
+      all=true     everything in the database (ignores the other parameters).
+    Examples:
+      /data                                     today and the 6 days before
+      /data?days=30                             today and the 29 days before
+      /data?start_date=2026-11-01               since 1 Nov
+      /data?start_date=2026-11-01&end_date=2026-11-30
+      /data?all=true
+    Response:
+      {"success": true, "start_date": "2026-12-02", "end_date": "2026-12-08",  (null with all)
+       "workouts": 3,
+       "entries": [{"workout": "...", "start": 1796702905647, "end": ..., "exercise": "...",
+                    "weight": 23.5, "reps": 8, ..., "start_iso": "2026-12-08T05:08:25+01:00",
+                    "end_iso": "...", "checked_iso": "..."}, ...],
+       "error": null}
+    Entry fields are the CSV columns: numbers as numbers, true/false as
+    booleans, empty as null; the second "calories" column is "calories_2";
+    heartRate (the average, beats per minute) is there only when measured;
+    start/end/checked are epoch ms with an *_iso copy in local time.
+    volume_factors: {exercise: 2 | 4} for the exercises in the response whose
+    logged kg x reps is multiplied for volume (weights are logged per hand: x2
+    for a dumbbell/kettlebell in each hand; reps per side: x2 for exercises
+    done on each side). Exercises not listed count 1x. Records are not affected.
+
+GET /exercises
+    The exercise library (strength, cardio and Mobility & Activation, ~730
+    exercises): the built-in ones (files in the server's repo, library/), the
+    user's own, and the edits to both (see Editing exercises).
+      type          strength | cardio | mobility
+      category      e.g. Back, Glutes, Cardio, Mobility & Activation
+      q             part of the name, or of another name for it
+    Response:
+      {"count": 700,
+       "exercises": [{"id": "dumbbell-row", "name": "Dumbbell Row",
+          "aliases": ["One-Arm Dumbbell Row"], "former_names": [],
+          "type": "strength",
+          "categories": ["Back", "Shoulders"], "muscles": ["Back", "Shoulders"],
+          "primary_muscles": ["Lats", "Rear Deltoids", "Trapezius"],
+          "secondary_muscles": ["Biceps", "Forearm Flexors", "Rotator Cuff"],
+          "equipment": "dumbbell", "per_side": true, "per_hand": false,
+          "bar_kg": null, "note": null, "youtube": [],
+          "fields": ["weight", "reps"], "setup": [], "suggest": true,
+          "logged_fields": ["weight", "reps"], "volume_factor": 2, "logged_workouts": 42,
+          "similar": ["One-Arm Cable Row", "Barbell Row", ...],
+          "steps": ["Put one hand and one knee on a bench...", "..."],
+          "comment": {"en": "..."},
+          "media": [{"source": "provided", "kind": "video", "name": "Male",
+                     "url": "/media/provided/Dumbbell%20Row/Male.mp4?v=...", "bytes": 619167}]}, ...]}
+    id: never changes. The history, the templates and the app go by the name,
+    which can change with a new version of the server: the server renames it
+    everywhere, templates get a new rev, and former_names has the names it had
+    before, for renaming what an app keeps. Uploads and requests with a former
+    name (or, in a path, a former id) are taken as the name it has now.
+    aliases: other common names, for search.
+    steps: how to do it, a list to show numbered; comment: what it is for and
+    what to watch out for, shown under the steps (null or empty: none).
+    muscles: the muscle groups (the page's muscle chart and the chat use them),
+    calculated from primary_muscles: Abs, Back, Biceps, Calves, Chest, Forearms,
+    Glutes, Hamstrings, Hip flexor, Neck, Quads, Shoulders, Triceps.
+    categories: the same for strength, else Cardio / Mobility & Activation.
+    primary/secondary_muscles: the detailed muscles. equipment: barbell,
+    dumbbell, kettlebell, machine, cable, band, bodyweight, other or null.
+    per_side: done one side at a time, reps logged for
+    one side (the time, for one held by time: the side planks). per_hand: one dumbbell or kettlebell in each hand, weight logged
+    per hand (both can be true: x4 volume). equipment: one exercise is done
+    with one implement; a variant with another is another exercise (e.g.
+    "Dumbbell Bulgarian Split Squat"). Landmine exercises are "other". bar_kg: set (a number) when the
+    exercise is loaded with plates on both sides of a bar, null otherwise.
+    The number is the usual bar for it, a suggestion: barbell 20, EZ bar 10,
+    or what the user set (e.g. a Smith machine). The bar actually used varies
+    (15, 22.5, a 45 lb bar...): the app lets the user pick it. The weight
+    logged is the total, bar included, so plates per side = (weight - the
+    bar used) / 2. note: the user's own note, or null. youtube: YouTube
+    videos the user linked: [{"id", "url", "title", "author", "thumb"}]
+    (title/author null if YouTube did not say; thumb: our copy of the
+    thumbnail, /media/youtube/<id>.jpg, or null). Show them as links that
+    open YouTube (the app or a browser), never embedded, so that nothing is
+    sent to Google until the user taps one.
+    edited: {field: the original value} for the fields the user
+    changed (see Editing exercises), or absent. custom: true for an exercise
+    the user created (see Editing exercises), with variant_of.
+    fields: what is logged per set, named as the CSV export's columns. suggest:
+    false for one that is never picked for a suggested workout.
+    logged_fields: the columns filled in the latest logged set (and heartRate
+    if the exercise has it, as it is seldom measured), null if never
+    logged. volume_factor: 1, 2 or 4, what weight x reps is multiplied by for
+    volume (weights are logged per hand, reps per side; see /data).
+    logged_workouts: workouts in this database with the exercise. media: the
+    videos provided with the server (see Videos below), often none: kind
+    video | video_woman | gif | gif_woman; name: which variant it is, to
+    choose by when there are several. The url changes when the file does, so a
+    copy of it can be kept for good.
+
+GET /exercises/{id or name}
+    One exercise as above, also by a former id or name. 404 if unknown.
+
+GET /media/{path}
+    The media files (the url of a media entry).
+
+Editing exercises (the web page's exercise dialog has an Edit form):
+
+GET /exercises/options
+    What the editable fields can be set to:
+      {"types": ["strength", "cardio", "mobility"],
+       "equipment": ["barbell", "dumbbell", ..., null], "muscles": [...the 23 detailed
+       muscles of primary/secondary_muscles...], "fields": ["weight", "reps", ...],
+       "editable": [...the fields below...]}
+
+PATCH /exercises/{id or name}
+    {"set": {field: value}, "reset": [field]}. Editable: type, equipment,
+    primary_muscles, secondary_muscles (lists of muscles; not both for one
+    muscle; the first primary is the main one), fields (the values logged per
+    set), per_side, per_hand (true/false), bar_kg (the usual bar, 0-100, or null: not loaded with plates),
+    steps (a list of texts), comment (a text,
+    paragraphs split by a blank line), note (the user's own; null removes it),
+    youtube (a list of YouTube links or video ids, at most 10, kept as ids;
+    the server fetches each video's title and thumbnail once; 422 for a link
+    that is not a YouTube video or a video YouTube does not have).
+    The name cannot be edited. reset puts a field back to the original
+    value; setting a field to that value does the same. The edits
+    are kept apart from the original and applied on top of it. per_side and per_hand change volume (volume_factor) everywhere.
+    Returns the exercise as GET /exercises/{id or name}. 404 unknown, 422 an
+    invalid value: {"error": "..."}.
+
+POST /exercises/{id or name}/variant
+    {"name": "...", "set": {field: value}}: creates an exercise of the
+    user's own, copied from this one (type, equipment, muscles, logged values,
+    instructions, per_side, per_hand, bar_kg) with set's fields (as PATCH)
+    changed. Its id starts with "custom-" (ids are strings; never assume a
+    number); it has "custom": true, "variant_of": the copied exercise's name,
+    HTTP 201 with the exercise as GET
+    /exercises/{id or name}; 409 if the name is taken.
+
+DELETE /exercises/{id or name}
+    Deletes an exercise the user created, only if nothing uses it (no logged
+    sets, in no workout): 409 {"error": "... is logged in 3 workouts"}.
+
+POST /exercises/{id or name}/move-history
+    {"to": "<exact library name>", "dry_run": false}: for history logged as
+    the wrong exercise. Renames it to "to" everywhere: the logged sets (weights
+    and reps stay as they are), swaps, the user's workouts (templates, with a
+    new rev so the app pulls them, and their undo snapshot). Returns {"from", "to", "sets", "workouts", "swaps",
+    "templates": [ids], "dry_run"}. dry_run only counts.
+
+GET /stats
+    Statistics for the same range parameters as /data (start_date, end_date,
+    days, all): consistency (weekly target = most common workouts per week,
+    current and longest streak of weeks meeting it, longest break), gains per
+    exercise (first vs last session in the range; weights per hand, reps per
+    side, as logged), cardio totals and pace,
+    when you train (weekday, hour, duration), fun facts and the muscle split
+    (working sets per muscle; a set counts for every muscle the exercise
+    library lists for its exercise).
+
+Chat (needs an AI provider: see the README)
+    GET    /chat/config      {"enabled": true, "provider": "Gemini", "model": "...", "thinking_levels":
+                             [...], "default_thinking_level": "...", "problem": why it is off | null}.
+                             thinking_levels is empty when the model has none to choose from.
+    POST   /chat             body {"message": "...", "chat_id": null | "...",
+                                   "thinking_level": one of thinking_levels}
+                             Streams server-sent events: chat (id), tool (label of a data
+                             lookup), text (answer chunks), done, error.
+    GET    /chats            saved conversations, newest first
+    GET    /chats/{id}       one conversation
+    DELETE /chats/{id}       delete it
+    The model sees the data only through functions in this process (overview, workouts,
+    exercise history, records, stats, exercise library). They only read, except the one
+    that creates or replaces a saved workout.
+
+App endpoints
+    GET    /health                 {"ok": true, "time": "...", "version": "0.1.0", "features":
+                                   {"chat": true}}: reachability check, and what this server can do
+    GET    /templates              the user's workout templates ({"rev": N, "templates": [...]});
+                                   since_rev=N: only changes after revision N, deletions included
+    GET    /templates/from-history a suggested template per logged workout name (not saved);
+                                   start=<epoch ms>: from that one workout instead
+    GET    /templates/{id}         one template
+    PUT    /templates/{id}         create or replace (id = UUID made by the app); body
+                                   {"name", "note"?, "blocks": [...], "fixed"?, "base_rev"?}; 409 if base_rev
+                                   is stale. fixed: true = doing it never changes it (see carry-over).
+                                   A set: weight, reps, extraWeight, distanceKM, distanceM,
+                                   time ("HH:MM:SS"), warmup, max, fail (booleans) and comment
+                                   (the logged setComment), all optional; unknown keys are refused.
+                                   An exercise: exercise, sets, note?, setup? (see Setup below)
+    POST   /templates/{id}/undo    undo the last carry-over (409 if none, or it changed since)
+    DELETE /templates/{id}         mark deleted (a tombstone, seen by since_rev)
+    A template also has last_done (when a workout last updated it) and can_undo.
+    GET    /workouts               logged workouts, newest first (start_date, end_date,
+                                   source=app|import, limit); total: how many there are
+    GET    /workouts/latest        the latest workout summed up, e.g. for a voice announcement:
+                                   {"found", "today" (it started today, local time), "date",
+                                   "start_iso", "end_iso", "ended_minutes_ago", "name", "source",
+                                   "duration_min", "focus": body regions worked most (legs, glutes,
+                                   back, chest, shoulders, arms, core, neck; or cardio), "muscles":
+                                   {"primary", "secondary", "sets"}, "exercises": [{"name",
+                                   "spoken" (for reading aloud), "kind", "sets", "summary",
+                                   "primary_muscles", "secondary_muscles", "instead_of"? (Smart
+                                   shuffle), "first_time"?, "change"? + "better"? (vs the previous
+                                   session)}], "cardio", "totals", "records": [{"exercise",
+                                   "spoken", "label", "display"}] (records set in it), "week":
+                                   {"workouts": this week so far}, "summary": a few plain
+                                   sentences}. {"found": false} when nothing is logged.
+    GET    /workouts/{start|client_id}  one workout with its entries. Every workout has a
+                                   client_id, imported ones too (given by the server).
+    PUT    /workouts/{client_id}   save a workout logged in the app: {"entries": [...]} with the
+                                   CSV export's columns (one entry per set); create or replace,
+                                   safe to retry. Replacing an imported workout (edited in the
+                                   app) keeps its source. Optional "template_id" (the template it was started
+                                   from) and "template_update": values (default) | structure | none.
+                                   Carry-over: "values" (the app: no shape changes, or "Just this
+                                   time") keeps the template's shape (sets, exercises, order,
+                                   rounds) and gives each set done the values as logged (lower
+                                   too); skipped sets and exercises keep theirs, extra ones are
+                                   ignored. "structure" (the app: "Update workout") makes the
+                                   template the workout as laid out at the end (or, without a
+                                   layout, as logged). Skipped if the template is fixed (values)
+                                   or a later workout already updated it.
+                                   Optional "layout": the workout as the app showed it when
+                                   finished, in the template block format, every exercise and set
+                                   in order, skipped ones included, each set with "done": true |
+                                   false (done: logged values; skipped: planned ones; sets added
+                                   and left undone: leave out). Send it with template_id: it tells
+                                   skipped sets (kept in the template) from deleted ones and
+                                   matches sets by position. 422 if a set has no boolean done or
+                                   a block is not valid. Entries hold only the sets done. The
+                                   response has "template": {"id", "updated", "rev"?, "reason"?,
+                                   "swaps"?}. Optional "swaps": [{"from", "to", "keep"}], exercises
+                                   swapped during the workout (see Swap exercise).
+    DELETE /workouts/{client_id}   delete a workout, the app's own or an imported one (undoes the
+                                   carry-over it caused, if the template has not changed since)
+    GET    /exercises/history      ?name=<exact name>&limit=3: latest sessions of an exercise
+    GET    /bodyweight             the latest logged body weight
+    Workouts saved by the app are marked source "app", imported ones "import";
+    all appear in /data, /stats, the page and the chat alike.
+
+Import and export (move workouts between apps; the web page and the app offer both)
+    One line per set, start/end/checked in epoch ms. The columns are ones that some other training apps
+    also use; our own come after them: heartRate, incline, damper (see Setup). A file has workouts
+    done, not the user's saved workouts, edits of exercises or notes.
+    GET    /export.csv             all workouts; start_date, end_date (inclusive), source=app |
+                                   import | all (default), own=false: without our own columns
+    POST   /import/preview         body {"file": "<the file in base64>", "filename": "..."}: what an
+                                   import would do; changes nothing. {"workouts", "sets", "from", "to",
+                                   "counts": {"new", "new_sets", "same", "different", "overlap",
+                                   "unreadable", "unreadable_lines"}, "new": [...], "different": [...],
+                                   "overlap": [...], "unreadable": [{"line", "message"}] (lists: at most
+                                   100), "notes": ["..."], "matched": [{"name", "to"}], "unknown":
+                                   [{"name", "sets", "workouts", "fields", "suggestions": [names],
+                                   "can_create", "only_in_overlapping", "default": a decision}]}. 422
+                                   {"error"} for a file that cannot be read.
+    POST   /import                 the same body, with "exercises": {name: decision} for every
+                                   "unknown" (those only_in_overlapping only with overlapping) and
+                                   "overlapping": true | false (default). A decision: {"to": "<exact
+                                   library name>"} | {"create": true} | {"skip": true}. All or nothing:
+                                   {"id", "workouts", "sets", "skipped_sets", "created_exercises", ...}
+    GET    /imports                imports done, newest first; "left": what an undo would delete
+    POST   /imports/{id}/undo      deletes that import's workouts, and the exercises it created that
+                                   nothing uses: {"undone": true, "workouts", "kept", "removed_exercises"}
+    A workout is known by its start time: one that is here is never changed ("same" sets or
+    "different" ones). overlap: a new start time, but at the same time as a workout here, so possibly
+    the same one from another app. unreadable: a workout with a line that cannot be read is left out
+    whole. matched: names that differ from the library's only in spelling.
+    An undo keeps the workouts edited since.
+
+Body figures (SVG: front and back side by side, viewBox 1448 x 1448; theme=light|dark)
+    GET    /exercises/{id|name}/body.svg     an exercise: primary muscles strong, secondary light
+                                   (teal; blue for cardio exercises)
+    GET    /workouts/{start|client_id}/muscles  muscles a logged workout worked and its summary:
+                                   {"strength": {"primary": [...], "secondary": [...], "sets":
+                                   {muscle: {"primary": n, "secondary": n}}}, "cardio": same | null,
+                                   "summary": {"exercises", "sets", "reps", "volume_kg", "heaviest_kg",
+                                   "average_kg"}, "body": {"strength": url, "cardio": url | null}}.
+                                   The exercise count covers every exercise; the other numbers only
+                                   strength exercises' working sets (volume counts both hands/sides
+                                   as everywhere; heaviest = the largest logged weight; average =
+                                   volume_kg / reps). Mobility exercises are not drawn. "secondary"
+                                   lists only muscles not also worked as primary. The body URLs
+                                   carry a version: cache them freely. not_in_library: names it
+                                   could not draw (only when there are any).
+    GET    /workouts/{key}/body.svg?kind=strength|cardio  that figure
+    GET    /templates/{id}/muscles, /templates/{id}/body.svg  the same for a template (planned sets)
+    GET    /body/period?start_date=YYYY-MM-DD&end_date=YYYY-MM-DD  the same for every workout that
+                                   started in that range (inclusive), plus "workouts" (count);
+                                   its body URLs are /body.svg ones with the muscle lists
+    Every muscles result also has cardio_summary: {"exercises": [names], "sets", "distance_km",
+                                   "minutes"} of the cardio sets, or null when there were none.
+    GET    /body.svg               any muscles: ?primary=Chest,Triceps&secondary=Biceps&kind=strength
+    GET    /body/muscles           the muscles the figure draws and where; the figure's licence
+    The figure is from react-muscle-highlighter (MIT License, Copyright (c) 2024 My Muscle Contributors).
+
+Videos (files provided by whoever runs the server)
+    A folder per exercise in the data folder, media/provided/<exercise name>/, with .mp4, .m4v,
+    .webm or .gif files (mp4 with H.264 plays everywhere). They show within seconds, without a
+    restart. Several files are variants to choose between, named after the files (Male.mp4,
+    Female.mp4, Side view.mp4). Case and punctuation of the folder's name do not matter: Cat-Cow
+    is Cat/Cow. They are in media of /exercises.
+    GET    /videos                 {"exercises", "with_video", "unmatched_folders": folders that are
+                                   no exercise's, "ignored_files": of another type, empty, or
+                                   not in a folder, "reports": [...]}
+    POST   /exercises/{name}/video/report  {"url": "the video", "comment": "optional"}:
+                                   "this video shows the wrong exercise", for the list in /videos
+    DELETE /videos/reports/{id}   done with a report
+
+"I feel lucky" (a workout generated from the history; nothing is stored)
+    POST   /lucky                  body (all optional): {"familiarity": 0-100 (default 70), "count":
+                                   1-8 (4), "keep": [names], "exclude": [names], "avoid": [names],
+                                   "rowing": true, "rowing_km": km | null, "avoid_rowing_km": [km],
+                                   "seed": int | null, "workouts": 30}. Returns a workout in the
+                                   template shape ({"name": "I feel lucky", "note", "blocks",
+                                   "fixed": true}: start it like a template; it uploads as a normal
+                                   workout without template_id) plus:
+                                   "rowing": {"exercise", "distance_km", "reason"} | null (the first
+                                   block; 2-6 km, varied against the last rows; its set's time is
+                                   last time at that distance or an estimate, see its comment),
+                                   "picks": [{"exercise", "kept", "reason", "plan", "familiar": "regular" |
+                                   "done_before" | "new", "last_done", "primary_muscles",
+                                   "secondary_muscles"}] in block order after the row,
+                                   "muscles": {"primary", "secondary", "body": /body.svg URL},
+                                   "params", and "short" when fewer than count fit.
+                                   How it picks: the muscles that need it, i.e. waited longest or
+                                   had the least work in the last `workouts` workouts (recently trained ones
+                                   rest; when an exercise itself was last done does not count),
+                                   spread over different muscles (each pick covers its muscles
+                                   before the next is chosen). reason: why it was picked; plan: how
+                                   its sets were set. familiarity sets
+                                   how many picks are the user's regulars: round(count x (1 -
+                                   familiarity/100)) are new or not done in the window. New ones
+                                   only use equipment the user has logged. Sets: last time's, with
+                                   double progression when that session went well (no failure, no
+                                   drop in reps) and was at most 30 days ago: +1 rep per set up to
+                                   12, then a step heavier at 10 reps (2.5 kg on bars and stacks,
+                                   about 5 % on dumbbells, the next kettlebell); +5 s on timed sets.
+                                   30-60 days ago: as last time; longer: about 10 % lighter. New
+                                   exercises: 3 x 10 with a weight guessed from a similar exercise
+                                   the user does (converted between barbell, dumbbell and
+                                   kettlebell, on the light side), else no weight.
+                                   Without seed: the best combination. Shuffle: {"avoid": current
+                                   names, "seed": random}. Replace one: {"keep": the others in
+                                   order, "exclude": the replaced one(s), "rowing_km": current,
+                                   "seed": random}; the new pick is the one not in keep. Another
+                                   row: {"keep": all current, "avoid_rowing_km": [current], "seed"}.
+    GET    /lucky?familiarity=&count=&seed=  the same with defaults, for a quick look
+
+App updates (the app checks on start and installs a newer release)
+    GET    /app/latest?since=<installed version_code>
+                                   {"package", "version_code", "version_name", "size", "sha256",
+                                   "url": "/app/<file>.apk", "published_at", "changes": [{"version_code",
+                                   "note"}] (one short line per change after since, newest first, at
+                                   most 30; [] without since)}; 404 when none is published.
+                                   Files in the data folder: app/latest.json, app/<file>.apk and
+                                   app/notes.json. Without them the app is not updated from here.
+    GET    /app/{file}.apk         the APK. The app installs it only when its SHA-256, size,
+                                   package and signing key match and its version_code is higher.
+
+Swap exercise (in an active workout; suggestions only, nothing is stored)
+    POST   /swap                   body {"exercise": the one to swap out, "template_id"?: the
+                                   workout's template, "workout": [the other exercises in it],
+                                   "exclude": [names] (Show others: the ones shown so far),
+                                   "count": 1-8 (3), "familiarity": 0-100 (80; 100 prefers what the
+                                   user knows, 0 new ones), "sets"?: working sets to plan (default:
+                                   as in the template, else as last time), "skip_recent": true
+                                   (false: also offer what was done today or yesterday; the app's
+                                   workout editor sends false), "workouts": 30}.
+                                   Returns {"exercise", "options": [{"exercise", "reason", "plan",
+                                   "sets" (planned, as in a template), "familiar", "last_done",
+                                   "also_in": workout name | null, "primary_muscles",
+                                   "secondary_muscles"}], "avoided": {"workouts", "recent"},
+                                   "params", "short"?}. 404 for an unknown exercise.
+                                   Options work the same main muscles (close variations first),
+                                   sets planned like "I feel lucky". Not offered: exercises in the
+                                   workout, ones done today or yesterday, and ones in the user's
+                                   other regular workouts (templates done at least twice in the
+                                   last `workouts` workouts, by template_id or name), so a swap
+                                   doesn't bring tomorrow's exercise into today. Only when nothing
+                                   else fits does an option come from those workouts ("also_in").
+    POST   /suggest                exercises to add: body {"workout": [the exercises in it so far],
+                                   "template_id"?, "exclude": [names] (Show others), "count": 1-8 (3),
+                                   "familiarity": 0-100 (80), "skip_recent": true (a workout being
+                                   done: nothing done today or yesterday, and muscles trained then
+                                   rest; false for a template being edited), "workouts": 30}.
+                                   Returns {"options": [as /swap's], "avoided", "params", "short"?}.
+                                   Strength exercises for the muscles that need it most and that the
+                                   workout doesn't work yet, spread over different muscles (like "I
+                                   feel lucky"); not the workout's exercises or close variations of
+                                   them, and from the user's other regular workouts only when
+                                   nothing else fits.
+    Logging a swap: log the sets under the new exercise and send, with the workout upload (PUT
+    /workouts/{client_id}), "swaps": [{"from": template exercise, "to": the one done, "keep":
+    false}]. keep false (default): just this time; the template keeps "from" (and its sets).
+    keep true: "to" replaces "from" in the template from now on, with the sets as logged (also
+    for a fixed template, where nothing else changes). Nothing happens to the template with
+    template_update "none". The j-th "to" in the workout matches the j-th "from" in the template.
+    Every "to" must be logged in the workout (422). response "template"."swaps": each with
+    "applied" and, if not, "reason" ("from" not in the template, "to" already in it, ...).
+    GET /workouts/{key} and /workouts list each workout's "swaps"; /data marks the entries of a
+    swapped-in exercise with "swappedFrom" and "swapKept" (the page shows "instead of ...").
+
+Setup (how the equipment was set up for an exercise)
+    The library says which setup an exercise has: "setup": ["incline"] (GET /exercises; editable
+    with PATCH; GET /exercises/options "setup" describes each key). The keys:
+    - "incline": the bench's notch counted from the bottom, a whole number 0-30. Incline/decline
+      bench exercises have it by default.
+    - "damper": a rowing machine's damper setting, a whole number 1-10. Rowing (Machine) has it
+      by default.
+    The value is per exercise in a workout, not per set:
+    - template exercise: "setup": {"incline": 3} (optional). Carry-over: an exercise done with a
+      setup gives the template that setup (like the values; a kept swap takes the new one's).
+    - upload entries: "setup": {"incline": 3} on each set of the exercise (optional; the same
+      on every set of it). Stored with the sets: /data, /workouts/{key}, /exercises/history.
+    - layout exercises may carry "setup" like template exercises.
+    The web page shows it in history ("bench notch 3", "damper 7"); Biggest gains shows the two setups
+    when they differ; /workouts/latest exercises have "setup": "bench notch 3" and a change
+    says "(bench notch 4, was 3)" when it differs from last time.
+
+MCP server (Streamable HTTP; no login, like the rest of this API)
+    POST   /mcp                    the chat's tools for any MCP client (Claude, etc.): overview,
+                                   workouts, exercise history, records, stats, the exercise
+                                   library, get_my_workouts, save_workout (create or replace
+                                   one of "My workouts") and feel_lucky. Stateless, JSON responses.
+
+GET /doc     this text
+GET /docs    interactive (Swagger) documentation

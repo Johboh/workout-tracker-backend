@@ -1,0 +1,5 @@
+*
+!backend
+backend/tests
+!library/*.json
+**/__pycache__
