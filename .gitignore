@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+
+# The server's data: your workouts, videos and settings. Never commit these.
+/data/
+*.db
+.env
+
+# The example page, as built by demo/build.py
+/demo/site/

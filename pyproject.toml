@@ -1,0 +1,14 @@
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+src = ["backend", "backend/tests", "demo"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = [
+  "E501",   # the formatter keeps code within the line; long texts may be longer
+  "E731",   # small lambdas with a name
+  "UP045",  # Optional[...] is fine
+  "B904",   # an error in the input is told with its own text
+  "B905",   # zip() of lists of different lengths is meant
+]

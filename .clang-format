@@ -1,0 +1,8 @@
+# JavaScript (web/, demo/); Python is formatted by ruff (pyproject.toml).
+BasedOnStyle: Google
+Language: JavaScript
+ColumnLimit: 120
+JavaScriptQuotes: Double
+AllowShortFunctionsOnASingleLine: All
+AllowShortIfStatementsOnASingleLine: AllIfsAndElse
+AllowShortLoopsOnASingleLine: true
