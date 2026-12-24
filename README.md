@@ -11,7 +11,7 @@ for looking at your training on a bigger screen.
 - **Chat** (optional): ask an AI model about your training, or let it make a workout. Google Gemini, Claude,
   OpenAI, or a model on your own computer.
 
-**[See an example](https://johboh.github.io/workout-tracker-backend/)** of the web page, with made-up workouts.
+**[See an example](https://workout-tracker-demo.johboh.dev/)** of the web page, with made-up workouts.
 
 ## No cloud, and no login
 
@@ -96,7 +96,7 @@ All in `.env`, all optional:
 
 ## Your data
 
-Everything is in the data folder:
+Everything is in the [data folder](data/README.md):
 
 | | |
 |---|---|
@@ -137,7 +137,7 @@ data/media/provided/Bench Press/From above.mp4
 ```
 
 The folder has the exercise's name, and the files can be called anything (`.mp4`, `.webm`, `.m4v` or `.gif`).
-They show up within seconds. You can also link YouTube videos to an exercise, in the app or on the web page.
+They show up within seconds. [More about the files](data/media/provided/README.md). You can also link YouTube videos to an exercise, in the app or on the web page.
 
 ## What contacts the internet
 

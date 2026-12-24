@@ -16,6 +16,10 @@
   <noscript>This example needs JavaScript.</noscript>
   <script>
     (async () => {
+      // Browsers only run service workers over HTTPS (and on this computer itself).
+      if (!window.isSecureContext && location.protocol === "http:") {
+        return location.replace(location.href.replace(/^http:/, "https:"));
+      }
       const say = (s) => { document.getElementById("text").textContent = s; };
       if (!("serviceWorker" in navigator)) {
         return say("This example needs a browser with service workers. Some browsers turn them off in a private window.");
