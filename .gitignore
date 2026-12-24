@@ -5,7 +5,16 @@ __pycache__/
 .ruff_cache/
 
 # The server's data: your workouts, videos and settings. Never commit these.
-/data/
+/data/*
+!/data/README.md
+!/data/app/
+/data/app/*
+!/data/app/README.md
+!/data/media/
+/data/media/*
+!/data/media/provided/
+/data/media/provided/*
+!/data/media/provided/README.md
 *.db
 .env
 

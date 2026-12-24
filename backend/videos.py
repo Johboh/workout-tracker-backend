@@ -32,6 +32,7 @@ _db = None
 SOURCE = "provided"
 DIR = os.path.join(os.getenv("DATA_DIR", "/data"), "media", SOURCE)
 KIND = {".mp4": "video", ".m4v": "video", ".webm": "video", ".gif": "gif"}
+README = "README.md"  # how to add videos, in the repository's data folder
 SCAN_EVERY = 10  # seconds a look at the folder is good for
 _scan = {"at": None, "folders": {}, "ignored": []}
 _lock = threading.Lock()
@@ -61,13 +62,13 @@ def _key(name):
 
 def _look():
     """({folder: [media entry]}, [files that are not shown: another type, empty, or not in an
-    exercise's folder]). Hidden files (.DS_Store) and links are passed over."""
+    exercise's folder]). Hidden files (.DS_Store), READMEs and links are passed over."""
     folders, ignored = {}, []
     if not os.path.isdir(DIR):
         return folders, ignored
     with os.scandir(DIR) as top:
         for d in sorted(top, key=lambda x: x.name):
-            if d.name.startswith("."):
+            if d.name.startswith(".") or d.name == README:
                 continue
             if not d.is_dir(follow_symlinks=False):
                 ignored.append(d.name)
@@ -75,7 +76,7 @@ def _look():
             found = []
             with os.scandir(d.path) as inside:
                 for f in inside:
-                    if f.name.startswith("."):
+                    if f.name.startswith(".") or f.name == README:
                         continue
                     name, ext = os.path.splitext(f.name)
                     st = f.stat(follow_symlinks=False)

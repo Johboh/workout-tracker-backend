@@ -143,7 +143,7 @@ class Videos(unittest.TestCase):
         self.assertEqual([], self.media("Squat"))
 
     def test_what_the_admin_sees(self):
-        for f in ("Squat/v.mp4", "Squat/clip.mov", "Squat/.DS_Store", "Sqaut/v.mp4", "loose.mp4"):
+        for f in ("Squat/v.mp4", "Squat/clip.mov", "Squat/.DS_Store", "Sqaut/v.mp4", "loose.mp4", "README.md"):
             put(f)
         put("Cat-Cow/empty.mp4", b"")
         os.symlink("/etc/passwd", os.path.join(videos.DIR, "Squat", "link.mp4"))
