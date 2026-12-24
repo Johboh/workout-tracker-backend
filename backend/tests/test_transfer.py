@@ -477,6 +477,14 @@ class Transfer(unittest.TestCase):
         r = appsync.workouts_list(limit=2)
         self.assertEqual((2, 3), (len(r["workouts"]), r["total"]))
 
+    def test_the_values_of_an_upload_are_numbers(self):
+        # The app cannot read a history with a text among them, such as a pace of "00:02:14".
+        entry = {"workout": "Row", "start": T0, "end": T0 + HOUR, "exercise": "Rowing (Machine)"}
+        for column in ("weight", "distanceKM", "reps", "rpm", "time-per-500", "calories"):
+            appsync._check_entries([{**entry, column: 134}])
+            with self.assertRaisesRegex(ValueError, f"{column} must be a number"):
+                appsync._check_entries([{**entry, column: "00:02:14"}])
+
 
 if __name__ == "__main__":
     unittest.main()

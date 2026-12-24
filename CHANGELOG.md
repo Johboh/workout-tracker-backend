@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- An uploaded workout with a rowing pace that is not a number is refused, as for the other values: the app
+  could not read a history with one in it.
+
 ## 0.1.0
 
 The first public release.

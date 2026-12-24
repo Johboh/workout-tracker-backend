@@ -704,6 +704,7 @@ def _check_entries(entries):
             "distanceM",
             "reps",
             "rpm",
+            "time-per-500",
             "calories",
             "calories_2",
         ):

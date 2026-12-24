@@ -111,7 +111,7 @@ class Athlete:
         s = {
             "distanceKM": km,
             "time": clock(pace * km * 2),
-            "time-per-500": clock(pace),
+            "time-per-500": round(pace, 1),  # seconds
             "rpm": self.rng.randint(22, 26),
             "heartRate": self.rng.randint(138, 158),
             "setup": {"damper": 5},
