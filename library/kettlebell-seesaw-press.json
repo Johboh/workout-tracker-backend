@@ -1,0 +1,35 @@
+{
+  "id": "kettlebell-seesaw-press",
+  "name": "Kettlebell Seesaw Press",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Middle Deltoids",
+    "Triceps",
+    "Obliques"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": true,
+  "similar": [
+    "kettlebell-press",
+    "one-arm-dumbbell-press",
+    "kettlebell-push-press",
+    "seated-kettlebell-press",
+    "double-kettlebell-press",
+    "bottoms-up-kettlebell-press"
+  ],
+  "steps": [
+    "Clean two kettlebells to your shoulders and stand at hip width.",
+    "Press one of them up.",
+    "Lower it while you press the other, so they pass each other halfway.",
+    "Continue in an even rhythm."
+  ],
+  "comment": "There is always one arm working, which makes the sets long for the shoulders. Squeeze your glutes to avoid swaying from side to side."
+}

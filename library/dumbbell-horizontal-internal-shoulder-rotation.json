@@ -1,0 +1,28 @@
+{
+  "id": "dumbbell-horizontal-internal-shoulder-rotation",
+  "name": "Dumbbell Horizontal Internal Shoulder Rotation",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-internal-shoulder-rotation",
+    "lying-dumbbell-internal-shoulder-rotation",
+    "band-internal-shoulder-rotation"
+  ],
+  "steps": [
+    "Lie on your back with one upper arm straight out to the side on the floor or bench, elbow bent at a right angle.",
+    "Hold a light dumbbell with your forearm pointing up.",
+    "Let the forearm tip back towards the floor as far as is comfortable.",
+    "Rotate it up again until it is vertical."
+  ],
+  "comment": "For the muscle at the front of the shoulder blade that turns the arm inwards. Move slowly in the stretched part, and keep the shoulder from lifting off the surface."
+}

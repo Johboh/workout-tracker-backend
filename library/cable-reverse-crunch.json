@@ -1,0 +1,34 @@
+{
+  "id": "cable-reverse-crunch",
+  "name": "Cable Reverse Crunch",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-knee-raise",
+    "lying-leg-raise",
+    "reverse-crunch",
+    "suspension-reverse-crunch",
+    "flutter-kicks",
+    "jackknife-sit-up"
+  ],
+  "steps": [
+    "Fasten ankle cuffs or a rope around your feet to the low pulley and lie on your back with your head away from the machine.",
+    "Hold something behind your head and bend your knees.",
+    "Pull your knees towards your chest and roll your hips off the floor.",
+    "Lower slowly until your hips are down and the cable is still tight."
+  ],
+  "comment": "A reverse crunch that you can add weight to. The last part, where the pelvis curls up, is what the stomach is for. Before that it is mostly the hips working."
+}

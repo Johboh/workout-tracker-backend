@@ -1,0 +1,30 @@
+{
+  "id": "neck-harness-flexion",
+  "name": "Neck Harness Flexion",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lying-neck-curl",
+    "lying-neck-extension",
+    "neck-harness-extension",
+    "prone-neck-bridge-on-bench",
+    "supine-neck-bridge-on-bench"
+  ],
+  "steps": [
+    "Lie on your back on a bench or lean backwards, with the harness on and the weight hanging behind your head.",
+    "Let the head go back slightly.",
+    "Curl your chin towards your chest.",
+    "Return slowly."
+  ],
+  "comment": "For the front of the neck, which is usually the weaker side. A cable at head height works as well. Very light in the beginning."
+}

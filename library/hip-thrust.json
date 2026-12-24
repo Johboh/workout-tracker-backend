@@ -1,0 +1,35 @@
+{
+  "id": "hip-thrust",
+  "name": "Hip Thrust",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Quads"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "banded-hip-thrust",
+    "hip-thrust-machine",
+    "glute-bridge",
+    "smith-machine-hip-thrust",
+    "single-leg-hip-thrust",
+    "barbell-glute-bridge"
+  ],
+  "steps": [
+    "Lean your upper back against a bench, sitting on the floor, and roll a padded bar over your hips.",
+    "Plant your feet so your shins are vertical at the top.",
+    "Push through your heels and lift your hips until your body is level from shoulders to knees.",
+    "Squeeze your glutes for a second, then lower."
+  ],
+  "comment": "The most direct heavy exercise for the glutes. Keep your chin tucked and your ribs down: the movement comes from the hips, not from bending the lower back at the top."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "clamshell",
+  "name": "Clamshell",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abductors"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "hip-abduction-machine",
+    "banded-side-kick",
+    "cable-hip-abduction",
+    "band-hip-abduction",
+    "banded-lateral-walk",
+    "seated-band-hip-abduction"
+  ],
+  "steps": [
+    "Lie on your side with bent knees, heels together and in line with your back.",
+    "Place your top hand on your hip so it can't roll back.",
+    "Open your top knee like a shell, with your feet touching.",
+    "Close it slowly. Turn around after the set."
+  ],
+  "comment": "Small but useful for the side of the hip, often as warm-up or rehab. If you feel it in your back, you are rolling. Put a band around your knees when it is too easy."
+}

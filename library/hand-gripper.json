@@ -1,0 +1,31 @@
+{
+  "id": "hand-gripper",
+  "name": "Hand Gripper",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Forearm Flexors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "barbell-wrist-curl",
+    "bar-hang",
+    "hangboard-dead-hang",
+    "plate-pinch",
+    "barbell-wrist-curl-behind-the-back",
+    "towel-dead-hang"
+  ],
+  "steps": [
+    "Place one handle of the gripper against the base of your thumb and your fingers around the other.",
+    "Squeeze until the handles meet, or as far as you can.",
+    "Hold for a second.",
+    "Open slowly, and change hands after the set."
+  ],
+  "comment": "Trains the crushing grip. Treat it like any strength exercise: a few heavy reps with rest, not hundreds in front of the TV."
+}

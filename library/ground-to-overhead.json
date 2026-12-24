@@ -1,0 +1,42 @@
+{
+  "id": "ground-to-overhead",
+  "name": "Ground to Overhead",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back",
+    "Quads",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Triceps",
+    "Middle Deltoids",
+    "Trapezius",
+    "Forearm Flexors",
+    "Hamstrings",
+    "Calves"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "clean-and-jerk",
+    "thruster",
+    "clean-and-press",
+    "double-kettlebell-clean-and-jerk",
+    "double-kettlebell-clean-and-press",
+    "kettlebell-clean-and-jerk"
+  ],
+  "steps": [
+    "Stand with the weight on the floor in front of you: a bar, plate, dumbbells or sandbag.",
+    "Lift it with a flat back and push from your legs.",
+    "Take it overhead in the way that suits you, with a clean and jerk or a snatch.",
+    "Lock your arms and stand straight before you lower it."
+  ],
+  "comment": "The rule is only where it starts and where it ends. Pick the style that costs the least energy. The back should look the same on the last rep as on the first."
+}

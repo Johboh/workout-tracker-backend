@@ -1,0 +1,34 @@
+{
+  "id": "suspension-biceps-curl",
+  "name": "Suspension Biceps Curl",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Lats",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "barbell-curl",
+    "dumbbell-curl",
+    "hammer-curl",
+    "incline-dumbbell-curl",
+    "cable-curl-with-bar",
+    "machine-biceps-curl"
+  ],
+  "steps": [
+    "Hold suspension handles or low rings with your palms up and lean back with straight arms and a straight body.",
+    "Keep your elbows high and in front of you.",
+    "Bend your arms and pull yourself up until your hands are by your forehead.",
+    "Lower yourself slowly."
+  ],
+  "comment": "A biceps curl where your body is the weight. Walk your feet forward to make it harder, back to make it easier. If the elbows drop, it is a row."
+}

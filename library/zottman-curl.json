@@ -1,0 +1,33 @@
+{
+  "id": "zottman-curl",
+  "name": "Zottman Curl",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "hammer-curl",
+    "dumbbell-curl",
+    "incline-dumbbell-curl",
+    "barbell-curl",
+    "cable-curl-with-bar",
+    "cable-curl-with-rope"
+  ],
+  "steps": [
+    "Curl the dumbbells up with your palms facing up.",
+    "At the top, turn your hands so the palms face down.",
+    "Lower slowly with that grip.",
+    "At the bottom, turn them up again."
+  ],
+  "comment": "The biceps lift, and the forearms take the slower way down. You get both in one exercise. Choose the weight by what your forearms can lower with control."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "cable-shrug",
+  "name": "Cable Shrug",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "barbell-shrug",
+    "dumbbell-shrug",
+    "smith-machine-shrug",
+    "behind-the-back-barbell-shrug",
+    "barbell-kelso-shrug",
+    "dumbbell-kelso-shrug"
+  ],
+  "steps": [
+    "Fasten a bar to the low pulley, take it at shoulder width and stand up.",
+    "Let your shoulders sink.",
+    "Lift them straight up towards your ears with your arms straight.",
+    "Hold for a second and lower slowly."
+  ],
+  "comment": "Keeps tension on the upper back at the bottom too. Rolling the shoulders adds nothing; straight up and down is enough."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "monster-walk",
+  "name": "Monster Walk",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Abductors",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quads"
+  ],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hip-abduction-machine",
+    "banded-lateral-walk",
+    "band-hip-abduction",
+    "seated-band-hip-abduction",
+    "banded-side-kick",
+    "cable-hip-abduction"
+  ],
+  "steps": [
+    "Put a short band around your legs, above the knees or at the ankles.",
+    "Stand at hip width with slightly bent knees and hips.",
+    "Walk diagonally forward with wide steps, keeping the band tight.",
+    "Walk back the same way."
+  ],
+  "comment": "Wakes up the outside of the hips before squats or running. Don't let your knees fall inwards, and keep the feet apart between steps. Count steps as reps."
+}

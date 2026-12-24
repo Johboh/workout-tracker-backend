@@ -1,0 +1,34 @@
+{
+  "id": "t-raise",
+  "name": "T Raise",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Trapezius",
+    "Rear Deltoids"
+  ],
+  "secondary_muscles": [
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "y-raise",
+    "reverse-dumbbell-fly",
+    "reverse-machine-fly",
+    "i-raise",
+    "w-raise",
+    "face-pull"
+  ],
+  "steps": [
+    "Rest your chest on a sloping bench with very light dumbbells, arms hanging.",
+    "Turn your thumbs up or outwards.",
+    "Lift both arms sideways until you look like the letter T.",
+    "Squeeze your shoulder blades together, then lower."
+  ],
+  "comment": "For the middle of the upper back and the back of the shoulders. Often done together with Y, W and I raises. Quality counts: stop when you can't pause at the top."
+}

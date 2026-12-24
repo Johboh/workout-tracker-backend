@@ -1,0 +1,38 @@
+{
+  "id": "hang-power-snatch",
+  "name": "Hang Power Snatch",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors",
+    "Adductors",
+    "Hamstrings",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "power-snatch",
+    "block-power-snatch",
+    "muscle-snatch",
+    "snatch-pull",
+    "split-snatch",
+    "snatch"
+  ],
+  "steps": [
+    "Stand with a wide grip and lower the bar to just above your knees, back flat.",
+    "Extend explosively and let the bar brush the crease of your hips.",
+    "Pull your elbows high and punch the bar overhead, catching it with slightly bent knees.",
+    "Stand still with locked arms before lowering."
+  ],
+  "comment": "All speed and no heavy pull. Works well at the start of a session while you are fresh. Aim for one smooth motion; a slow press at the end means lighter weight."
+}

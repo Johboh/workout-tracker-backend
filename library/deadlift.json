@@ -1,0 +1,40 @@
+{
+  "id": "deadlift",
+  "name": "Deadlift",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Quads",
+    "Forearm Flexors",
+    "Trapezius",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "banded-deadlift",
+    "clean-deadlift",
+    "deficit-deadlift",
+    "pause-deadlift",
+    "sumo-deadlift",
+    "romanian-deadlift"
+  ],
+  "steps": [
+    "Stand with the bar over the middle of your feet, bend down and grip it just outside your legs.",
+    "Bring your shins to the bar, lift your chest and pull the slack out of your arms and back.",
+    "Push the floor away and let the bar travel close to your legs.",
+    "Finish by standing straight, hips and knees locked, without leaning back.",
+    "Push your hips back to lower it, and bend your knees once the bar has passed them."
+  ],
+  "comment": "The heaviest lift most people do, for the glutes and the whole back side. Keep your back in the same shape from start to finish. If it rounds as the bar leaves the floor, take weight off."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "barbell-front-raise",
+  "name": "Barbell Front Raise",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "dumbbell-front-raise",
+    "plate-front-raise",
+    "cable-front-raise",
+    "front-hold",
+    "lu-raise"
+  ],
+  "steps": [
+    "Stand with the bar against your thighs, overhand grip at shoulder width.",
+    "Brace your stomach and soften your elbows a little.",
+    "Raise the bar in an arc in front of you until your arms are level with the floor.",
+    "Lower it slowly to your thighs."
+  ],
+  "comment": "Isolates the front of the shoulders. They already work in every press, so light weight and clean reps are enough. Leaning back to start the bar means it is too heavy."
+}

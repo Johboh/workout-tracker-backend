@@ -1,0 +1,36 @@
+{
+  "id": "incline-hammer-curl",
+  "name": "Incline Hammer Curl",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "hammer-curl",
+    "incline-dumbbell-curl",
+    "dumbbell-curl",
+    "zottman-curl",
+    "lying-dumbbell-curl",
+    "cross-body-hammer-curl"
+  ],
+  "steps": [
+    "Lean back on a bench set to around 60 degrees with a dumbbell in each hand.",
+    "Let your arms hang straight down, palms facing each other.",
+    "Bend your elbows and raise the dumbbells without turning your hands.",
+    "Lower slowly until your arms are straight."
+  ],
+  "comment": "The neutral grip brings in the outer forearm, and the slope stops you from swinging. Pick lighter dumbbells than for the standing version."
+}

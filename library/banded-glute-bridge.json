@@ -1,0 +1,35 @@
+{
+  "id": "banded-glute-bridge",
+  "name": "Banded Glute Bridge",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Abductors",
+    "Quads"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "glute-bridge",
+    "barbell-glute-bridge",
+    "single-leg-glute-bridge",
+    "dumbbell-frog-pump",
+    "frog-pump",
+    "single-leg-hip-thrust"
+  ],
+  "steps": [
+    "Lie on your back with a short band just above your knees, feet flat at hip width.",
+    "Press your knees out against the band.",
+    "Push through your heels and lift your hips.",
+    "Squeeze for a second and lower, still pushing out."
+  ],
+  "comment": "A glute bridge with extra work for the side of the hips. It wakes up the glutes well before squats. The knees should be over the feet at all times."
+}

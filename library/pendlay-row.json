@@ -1,0 +1,39 @@
+{
+  "id": "pendlay-row",
+  "name": "Pendlay Row",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Lats",
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Rotator Cuff",
+    "Forearm Flexors",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "barbell-row",
+    "t-bar-row",
+    "seated-machine-row",
+    "chest-supported-dumbbell-row",
+    "dumbbell-row",
+    "seal-row"
+  ],
+  "steps": [
+    "Stand over the bar as for a deadlift and bend until your back is level with the floor.",
+    "Grip it wider than your shoulders.",
+    "Pull it fast from the floor to the bottom of your chest.",
+    "Put it back on the floor and let it come to rest before the next rep."
+  ],
+  "comment": "Every rep starts from a dead stop, so there is no swing and the lower back gets short breaks. If your chest rises to meet the bar, the weight is too much."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "kettlebell-waiters-walk",
+  "name": "Kettlebell Waiter's Walk",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Rear Deltoids",
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Abs",
+    "Obliques",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "distanceM"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-overhead-march",
+    "plate-overhead-march",
+    "farmers-walk",
+    "suitcase-carry",
+    "husafell-stone-carry",
+    "yoke-carry"
+  ],
+  "steps": [
+    "Press the kettlebell overhead and lock your arm by your ear.",
+    "Pull the shoulder down slightly and brace your stomach.",
+    "Walk with short, calm steps.",
+    "Lower it under control at the end and go back with the other arm."
+  ],
+  "comment": "Trains the shoulder to stay steady while you move. If your back starts to arch or the elbow bends, stop and put it down. Quality of the hold matters more than distance."
+}

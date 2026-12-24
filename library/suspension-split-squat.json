@@ -1,0 +1,39 @@
+{
+  "id": "suspension-split-squat",
+  "name": "Suspension Split Squat",
+  "aliases": [
+    "TRX Split Squat"
+  ],
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "barbell-bulgarian-split-squat",
+    "dumbbell-bulgarian-split-squat",
+    "bodyweight-bulgarian-split-squat",
+    "barbell-lunge",
+    "dumbbell-lunge",
+    "smith-machine-bulgarian-split-squat"
+  ],
+  "steps": [
+    "Set the strap to knee height and put the top of one foot in it behind you.",
+    "Hop forward until your front shin can stay close to upright.",
+    "Lower your back knee towards the floor as the strap swings back.",
+    "Push up through the front foot. Finish the set and change legs."
+  ],
+  "comment": "Like a Bulgarian split squat, but the strap moves, so the front leg has to steady you. Keep a wall within reach the first times."
+}

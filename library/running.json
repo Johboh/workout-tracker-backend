@@ -1,0 +1,38 @@
+{
+  "id": "running",
+  "name": "Running",
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Quads",
+    "Glutes",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hip flexor",
+    "Tibialis anterior"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "calories",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "treadmill-running",
+    "hill-sprint",
+    "sprint",
+    "shuttle-run",
+    "zigzag-run"
+  ],
+  "steps": [
+    "Begin with a few minutes of walking or slow jogging.",
+    "Run upright, leaning slightly forward from the ankles.",
+    "Land with your foot close under your body and take short, light steps.",
+    "Finish by easing down to a walk."
+  ],
+  "comment": "Simple and effective for heart and legs. Most of it should be slow enough to talk. Increase distance a little at a time, because the legs take longer to adapt than the lungs."
+}

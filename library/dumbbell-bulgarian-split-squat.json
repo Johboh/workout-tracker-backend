@@ -1,0 +1,37 @@
+{
+  "id": "dumbbell-bulgarian-split-squat",
+  "name": "Dumbbell Bulgarian Split Squat",
+  "aliases": [
+    "BSS"
+  ],
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-lunge",
+    "barbell-lunge",
+    "barbell-bulgarian-split-squat",
+    "dumbbell-reverse-lunge",
+    "dumbbell-curtsy-lunge",
+    "smith-machine-bulgarian-split-squat"
+  ],
+  "steps": [
+    "Pick up two dumbbells and stand a long step in front of a bench, one foot resting on it behind you.",
+    "Lower yourself until the front thigh is close to level.",
+    "Keep the front heel down and the knee in line with your toes.",
+    "Push up through the front foot. Finish the set before changing legs."
+  ],
+  "comment": "Tough on each leg and easy to set up. The dumbbells keep your balance point low. If the back leg burns the most, shift more weight forward."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "poliquin-step-up",
+  "name": "Poliquin Step-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "leg-extension",
+    "reverse-nordic-curl",
+    "sissy-squat",
+    "step-up",
+    "spanish-squat",
+    "step-down"
+  ],
+  "steps": [
+    "Stand sideways or facing forward on a low step or plate with one foot, that heel slightly raised if you can.",
+    "Hold the other foot in the air just off the edge.",
+    "Bend the knee until the free heel brushes the floor.",
+    "Straighten the leg again without pushing off. Change after the set."
+  ],
+  "comment": "A short-range exercise for the muscle on the inside of the knee. The knee travels over the toes on purpose. Slow and exact, 15 reps or more."
+}

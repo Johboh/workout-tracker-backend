@@ -1,0 +1,29 @@
+{
+  "id": "heel-walk",
+  "name": "Heel Walk",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Tibialis anterior"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "tibialis-raise",
+    "tib-bar-raise",
+    "tibialis-band-pull",
+    "kettlebell-tibialis-raise"
+  ],
+  "steps": [
+    "Stand tall and lift your toes and the front of your feet.",
+    "Walk forward on your heels with short steps.",
+    "Hold your toes up the whole time.",
+    "Continue for the time you planned."
+  ],
+  "comment": "A simple exercise for the muscle on the front of the shin, popular with runners. Your shins should burn after half a minute. Look ahead, not down."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "standing-hamstring-stretch",
+  "name": "Standing Hamstring Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hurdler-stretch",
+    "half-splits",
+    "foam-roll-hamstrings",
+    "standing-forward-fold",
+    "seated-forward-fold",
+    "wide-leg-seated-forward-fold"
+  ],
+  "steps": [
+    "Put one heel on a low step or bench with the leg straight.",
+    "Stand tall with your hips square.",
+    "Lean forward from the hips with a flat back until the back of the thigh stretches.",
+    "Hold for 20 to 30 seconds and change legs."
+  ],
+  "comment": "Easy to fit in anywhere. Lift the chest rather than reach for the toes. A lower step is plenty if you are stiff."
+}

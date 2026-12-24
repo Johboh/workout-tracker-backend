@@ -1,0 +1,37 @@
+{
+  "id": "chin-up",
+  "name": "Chin-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "pull-up",
+    "negative-chin-up",
+    "close-grip-chin-up",
+    "lat-pulldown",
+    "negative-pull-up",
+    "ring-pull-up"
+  ],
+  "steps": [
+    "Hang with your palms towards you, hands at shoulder width.",
+    "Pull your shoulders down and lift your chest.",
+    "Pull until you can look over the bar.",
+    "Lower all the way to straight arms."
+  ],
+  "comment": "The biceps help more here than in a pull-up, so most people manage a few more. A full hang at the bottom counts as part of the rep."
+}

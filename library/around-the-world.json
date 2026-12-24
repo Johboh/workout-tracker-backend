@@ -1,0 +1,35 @@
+{
+  "id": "around-the-world",
+  "name": "Around the World",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Abs",
+    "Obliques",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids",
+    "Middle Deltoids",
+    "Rotator Cuff",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "kettlebell-figure-8",
+    "kettlebell-halo"
+  ],
+  "steps": [
+    "Stand at hip width and hold the kettlebell in front of you with both hands.",
+    "Let go with one hand and swing it around your side to your back.",
+    "Take over with the other hand behind you and bring it round to the front.",
+    "Continue in circles, then do the same number the other way."
+  ],
+  "comment": "A light exercise for trunk, shoulders and grip, good as a warm-up. Your hips should stay still while the kettlebell travels. Keep it slow until the hand changes feel safe."
+}

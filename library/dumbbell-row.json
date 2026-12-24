@@ -1,0 +1,41 @@
+{
+  "id": "dumbbell-row",
+  "name": "Dumbbell Row",
+  "aliases": [
+    "One-Arm Dumbbell Row"
+  ],
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Lats",
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "chest-supported-dumbbell-row",
+    "one-arm-cable-row",
+    "seated-machine-row",
+    "kroc-row",
+    "barbell-row",
+    "t-bar-row"
+  ],
+  "steps": [
+    "Put one hand and the knee on the same side on a bench, or lean on the bench with your hand and keep both feet on the floor. Your back is flat and close to level with the floor.",
+    "Let the dumbbell hang straight down from your other shoulder.",
+    "Pull it towards your hip, with the elbow passing close to your side.",
+    "Pause at the top, then lower it until your arm is long and the shoulder blade slides forward.",
+    "Finish the set, then change sides."
+  ],
+  "comment": "Builds the back one side at a time, with the bench taking the strain off the lower back. Keep your chest facing the floor: turning the body to hoist the weight takes work away from the back."
+}

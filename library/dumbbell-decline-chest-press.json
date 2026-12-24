@@ -1,0 +1,35 @@
+{
+  "id": "dumbbell-decline-chest-press",
+  "name": "Dumbbell Decline Chest Press",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids",
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "decline-bench-press",
+    "smith-machine-decline-bench-press",
+    "machine-chest-press",
+    "bar-dip"
+  ],
+  "steps": [
+    "Lock your legs under the pads of a decline bench and lie back with the dumbbells close to you.",
+    "Bring them to the sides of your lower chest.",
+    "Press up until your arms are straight.",
+    "Lower with control."
+  ],
+  "comment": "Directs the press to the lower part of the chest. Getting into place is the tricky part, so let someone hand you the dumbbells when they get heavy."
+}

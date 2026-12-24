@@ -1,0 +1,37 @@
+{
+  "id": "zombie-squat",
+  "name": "Zombie Squat",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "front-squat",
+    "overhead-squat",
+    "goblet-squat",
+    "dumbbell-goblet-squat",
+    "zercher-squat",
+    "safety-bar-squat"
+  ],
+  "steps": [
+    "Let the bar lie in the groove between shoulder and neck and reach both arms forward, without holding it.",
+    "Unrack it with your chest high.",
+    "Squat down with a tall torso so the bar stays in its groove.",
+    "Stand up again without dropping your arms."
+  ],
+  "comment": "A front squat without hands. If you lean, the bar rolls off, so it teaches the right position quickly. Use a light bar inside a rack with the safeties set."
+}

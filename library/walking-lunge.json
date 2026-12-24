@@ -1,0 +1,32 @@
+{
+  "id": "walking-lunge",
+  "name": "Walking Lunge",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "bodyweight",
+    "distanceM"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-walking-lunge",
+    "barbell-walking-lunge",
+    "sandbag-walking-lunge",
+    "dumbbell-lunge"
+  ],
+  "steps": [
+    "Stand at the start of your track, hands on your hips or by your sides.",
+    "Step forward and sink until the back knee nearly meets the floor.",
+    "Rise and step straight through with the other leg.",
+    "Go on until you have covered the distance."
+  ],
+  "comment": "Lunges counted in metres. Find a step length you can keep to the end. Upright chest, light touch with the back knee."
+}

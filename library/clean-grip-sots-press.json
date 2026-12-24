@@ -1,0 +1,35 @@
+{
+  "id": "clean-grip-sots-press",
+  "name": "Clean-Grip Sots Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Middle Deltoids",
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "overhead-press",
+    "dumbbell-shoulder-press",
+    "machine-shoulder-press",
+    "push-press",
+    "handstand-push-up",
+    "seated-barbell-overhead-press"
+  ],
+  "steps": [
+    "Sit in a deep front squat with the bar resting on your shoulders and your heels down.",
+    "Keep your chest high and brace.",
+    "Press the bar straight up from the shoulders while you stay at the bottom.",
+    "Lock your arms, then bring it down to your shoulders again."
+  ],
+  "comment": "Strengthens the shoulders and demands a lot from ankles, hips and upper back. The empty bar is hard for most people. If your heels lift, put small plates under them."
+}

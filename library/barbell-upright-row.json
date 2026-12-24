@@ -1,0 +1,35 @@
+{
+  "id": "barbell-upright-row",
+  "name": "Barbell Upright Row",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Front Deltoids",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "cable-upright-row",
+    "dumbbell-upright-row",
+    "smith-machine-upright-row",
+    "high-pull",
+    "kettlebell-sumo-high-pull"
+  ],
+  "steps": [
+    "Stand with the bar against your thighs, overhand grip at shoulder width or a little wider.",
+    "Pull the bar up along your body, elbows first.",
+    "Stop when your elbows reach shoulder height.",
+    "Lower it along the same line."
+  ],
+  "comment": "Hits the side of the shoulders and the upper back together. Going higher than shoulder height, or using a very narrow grip, can pinch the shoulders, so skip both."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "block-snatch",
+  "name": "Block Snatch",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors",
+    "Hamstrings",
+    "Calves"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "snatch",
+    "hang-snatch",
+    "power-snatch",
+    "snatch-balance",
+    "block-power-snatch",
+    "snatch-pull"
+  ],
+  "steps": [
+    "Place the bar on blocks at about knee height and take a wide grip.",
+    "Set your back, arms straight, shoulders just in front of the bar.",
+    "Drive with the legs, let the bar brush your hips and extend explosively.",
+    "Drop under it into a deep squat and receive it with locked arms overhead.",
+    "Find your balance, then stand."
+  ],
+  "comment": "Trains the last pull and a fast drop under the bar. Start each rep from a dead stop, with the same back position you would have when the bar passes your knees from the floor."
+}

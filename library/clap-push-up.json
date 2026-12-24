@@ -1,0 +1,35 @@
+{
+  "id": "clap-push-up",
+  "name": "Clap Push-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "push-up",
+    "archer-push-up",
+    "decline-push-up",
+    "incline-push-up",
+    "kneeling-push-up",
+    "parallette-push-up"
+  ],
+  "steps": [
+    "Get ready as for an ordinary push-up, body tight.",
+    "Lower quickly to just above the floor.",
+    "Push so hard that your hands leave the ground, and clap them together.",
+    "Land with soft elbows and sink into the next one."
+  ],
+  "comment": "Explosive work for the chest and triceps. Quality drops fast, so do sets of three to eight. Practise with your hands on a bench if the floor comes too quickly."
+}

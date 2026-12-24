@@ -1,0 +1,38 @@
+{
+  "id": "muscle-snatch",
+  "name": "Muscle Snatch",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Lower Back",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "power-snatch",
+    "block-power-snatch",
+    "hang-power-snatch",
+    "snatch",
+    "snatch-pull",
+    "split-snatch"
+  ],
+  "steps": [
+    "Take your wide grip and pull the bar up from the floor or the hips.",
+    "Extend completely and keep pulling with your elbows high and outside.",
+    "Rotate your arms over and press the bar up to lockout, legs straight all the time.",
+    "Lower it to your hips."
+  ],
+  "comment": "Strengthens the turnover of the snatch and warms up the shoulders. The bar should move in one go, close to your face, with no stop at the forehead."
+}

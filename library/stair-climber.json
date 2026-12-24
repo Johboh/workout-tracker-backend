@@ -1,0 +1,37 @@
+{
+  "id": "stair-climber",
+  "name": "Stair Climber",
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Hip flexor"
+  ],
+  "fields": [
+    "time",
+    "calories",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "cycling",
+    "elliptical",
+    "recumbent-bike",
+    "air-bike",
+    "rowing-machine",
+    "walking"
+  ],
+  "steps": [
+    "Step on and start at a low speed.",
+    "Put your whole foot on each step and push through the heel.",
+    "Stand upright with your hands lightly on the rails.",
+    "Raise the speed until it is as hard as you want."
+  ],
+  "comment": "Legs and pulse without impact. Hanging on the rails is the most common way to cheat yourself, so use only fingertips. Longer steps work the glutes more."
+}

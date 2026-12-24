@@ -1,0 +1,32 @@
+{
+  "id": "kneeling-side-plank",
+  "name": "Kneeling Side Plank",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Abs"
+  ],
+  "fields": [
+    "bodyweight",
+    "time"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "side-plank",
+    "dynamic-side-plank",
+    "side-jackknife",
+    "copenhagen-plank",
+    "dynamic-copenhagen-plank"
+  ],
+  "steps": [
+    "Lie on your side with bent knees and your elbow under your shoulder.",
+    "Lift your hips until you are straight from knees to head.",
+    "Hold with your top hand on your hip.",
+    "Lower and change sides."
+  ],
+  "comment": "A side plank with less weight to hold. Push the floor away with your forearm so your shoulder doesn't sink. Straighten your legs when it gets easy."
+}

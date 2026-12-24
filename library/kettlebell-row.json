@@ -1,0 +1,37 @@
+{
+  "id": "kettlebell-row",
+  "name": "Kettlebell Row",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Lats",
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-row",
+    "one-arm-cable-row",
+    "kroc-row",
+    "meadows-row",
+    "landmine-one-arm-row",
+    "smith-machine-one-arm-row"
+  ],
+  "steps": [
+    "Place one hand and knee on a bench, or stand in a split stance and lean on your front thigh.",
+    "Hold the kettlebell with a straight arm and a flat back.",
+    "Pull it towards your hip, elbow close.",
+    "Lower until the shoulder is stretched."
+  ],
+  "comment": "A one-arm row for lats and upper back. Aim your elbow at the ceiling behind you, not your hand at your shoulder. Don't rotate the body to gain height."
+}

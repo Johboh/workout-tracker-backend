@@ -1,0 +1,33 @@
+{
+  "id": "kettlebell-curl",
+  "name": "Kettlebell Curl",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "barbell-curl",
+    "dumbbell-curl",
+    "hammer-curl",
+    "incline-dumbbell-curl",
+    "cable-curl-with-bar",
+    "drag-curl"
+  ],
+  "steps": [
+    "Hold the kettlebell by its handle in one hand, or by the sides with both.",
+    "Keep your elbows against your sides.",
+    "Curl it up to chest height.",
+    "Lower until your arm is straight."
+  ],
+  "comment": "The weight hangs below the hand, so it stays heavy for longer than with a dumbbell. Keep the wrist firm and straight instead of letting it bend back."
+}

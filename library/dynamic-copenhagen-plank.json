@@ -1,0 +1,36 @@
+{
+  "id": "dynamic-copenhagen-plank",
+  "name": "Dynamic Copenhagen Plank",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Abs",
+    "Abductors",
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "copenhagen-plank",
+    "hip-adduction-machine",
+    "band-hip-adduction",
+    "cable-hip-adduction",
+    "dynamic-side-plank",
+    "side-plank"
+  ],
+  "steps": [
+    "Lie on your side on one forearm with the inside of your top leg on a bench.",
+    "Lift your hips and lower leg until the body is straight.",
+    "Lower the hips and leg towards the floor.",
+    "Pull up again with the inner thigh. Do both sides."
+  ],
+  "comment": "The moving version of the Copenhagen plank. A few sets a week have been shown to make groins stronger. Support the knee instead of the foot until you can do eight good reps."
+}

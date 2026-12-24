@@ -1,0 +1,31 @@
+{
+  "id": "kettlebell-side-lunge",
+  "name": "Kettlebell Side Lunge",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "bodyweight-side-lunge",
+    "dumbbell-plie-squat",
+    "cossack-squat"
+  ],
+  "steps": [
+    "Hold the kettlebell against your chest and stand with your feet together.",
+    "Take a wide step to the side.",
+    "Sit back over that leg while the other stays straight.",
+    "Push off and return. Alternate or do one side at a time."
+  ],
+  "comment": "Works the thigh and hip sideways and stretches the inside of the straight leg. Both feet point ahead. A small step makes it a clumsy squat, so go wide."
+}

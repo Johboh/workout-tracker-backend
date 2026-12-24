@@ -1,0 +1,36 @@
+{
+  "id": "medicine-ball-rotational-throw",
+  "name": "Medicine Ball Rotational Throw",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Obliques",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Abs",
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "medicine-ball-slam",
+    "cable-high-to-low-wood-chop",
+    "pallof-press",
+    "sledgehammer-swing",
+    "wall-ball",
+    "landmine-rotation"
+  ],
+  "steps": [
+    "Stand sideways to a wall, a step or two away, with the ball at your far hip.",
+    "Shift your weight to that leg.",
+    "Turn your hips first, then your torso, and hurl the ball at the wall.",
+    "Catch or pick it up and load again. Do both sides."
+  ],
+  "comment": "The power in tennis, golf and throwing starts from the ground like this. If the arms do it alone, the ball is too light or you are too close."
+}

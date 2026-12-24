@@ -1,0 +1,30 @@
+{
+  "id": "triceps-stretch",
+  "name": "Triceps Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "arm-across-chest-stretch",
+    "forearm-stretch",
+    "overhead-palm-stretch",
+    "standing-biceps-stretch",
+    "upper-back-stretch",
+    "wall-prayer-stretch"
+  ],
+  "steps": [
+    "Lift one arm and bend the elbow so the hand is between your shoulder blades.",
+    "Take hold of the elbow with the other hand.",
+    "Pull it gently behind your head.",
+    "Hold for 20 to 30 seconds and change arms."
+  ],
+  "comment": "Stretches the triceps and a little of the lat. Look ahead and don't let the arm push your head down."
+}

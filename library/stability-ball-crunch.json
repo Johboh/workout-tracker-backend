@@ -1,0 +1,37 @@
+{
+  "id": "stability-ball-crunch",
+  "name": "Stability Ball Crunch",
+  "aliases": [
+    "Swiss Ball Crunch"
+  ],
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "crunch",
+    "sit-up",
+    "decline-crunch",
+    "cable-crunch",
+    "machine-crunch",
+    "cross-body-crunch"
+  ],
+  "steps": [
+    "Sit on a big ball and walk your feet forward until your lower back rests on it.",
+    "Lean back over the ball so your stomach stretches.",
+    "Curl up until your shoulder blades leave the ball.",
+    "Unroll slowly over the curve."
+  ],
+  "comment": "The curve gives a longer movement than the floor does. Hold your feet wide for balance, and closer together when you want a challenge."
+}

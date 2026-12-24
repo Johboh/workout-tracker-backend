@@ -1,0 +1,37 @@
+{
+  "id": "treadmill-walking",
+  "name": "Treadmill Walking",
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Calves",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quads",
+    "Hamstrings",
+    "Hip flexor",
+    "Tibialis anterior"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "calories",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "walking",
+    "hiking",
+    "rucking",
+    "stair-climber"
+  ],
+  "steps": [
+    "Start the belt slowly and find your stride.",
+    "Set a speed at which you can still talk.",
+    "Raise the slope when you want it harder, instead of the speed.",
+    "Walk upright and swing your arms."
+  ],
+  "comment": "Easy to recover from and easy to fit in. A steep slope at a calm pace gets the pulse up without any running. Holding the rails takes away much of the work."
+}

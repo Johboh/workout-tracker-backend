@@ -1,0 +1,32 @@
+{
+  "id": "sandbag-walking-lunge",
+  "name": "Sandbag Walking Lunge",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "distanceM"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-walking-lunge",
+    "walking-lunge",
+    "barbell-walking-lunge",
+    "dumbbell-lunge"
+  ],
+  "steps": [
+    "Lift the sandbag onto your shoulders, or hug it against your chest, and stand tall.",
+    "Take a long step forward and lower yourself until the back knee gently touches the floor or nearly does.",
+    "Push through the front foot, and bring the back leg forward straight into the next step.",
+    "Carry on with alternate legs until you have covered the distance."
+  ],
+  "comment": "Walking lunges with an awkward load, as in Hyrox. Keep your upper body upright and your steps a little apart sideways, like on two rails, to stay balanced. Changing the bag's place on the shoulders between rounds spreads the strain."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "conans-wheel",
+  "name": "Conan's Wheel",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Abs",
+    "Lower Back",
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Quads",
+    "Glutes",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "husafell-stone-carry",
+    "sandbag-carry",
+    "farmers-walk",
+    "yoke-carry",
+    "frame-carry",
+    "suitcase-carry"
+  ],
+  "steps": [
+    "Step up to the arm of the wheel and take it in the crooks of your elbows, hands locked together.",
+    "Stand up with the arm against your chest.",
+    "Walk around the circle with short, quick steps.",
+    "Go until you can't hold it any more, then set it down with bent knees."
+  ],
+  "comment": "A strongman event where the weight squeezes the air out of you. Take short breaths high in your chest. Without the real thing, carry a sandbag or a bar the same way."
+}

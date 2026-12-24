@@ -1,0 +1,30 @@
+{
+  "id": "neck-harness-extension",
+  "name": "Neck Harness Extension",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lying-neck-extension",
+    "lying-neck-curl",
+    "neck-harness-flexion",
+    "prone-neck-bridge-on-bench",
+    "supine-neck-bridge-on-bench"
+  ],
+  "steps": [
+    "Put on the harness with a light weight hanging from the chain.",
+    "Sit or stand leaning forward with your hands on your thighs and a flat back.",
+    "Let your chin sink towards your chest.",
+    "Lift your head until you look straight ahead."
+  ],
+  "comment": "Strengthens the back of the neck for combat sports, racing and contact sports. Only the head moves. High reps and small increases."
+}

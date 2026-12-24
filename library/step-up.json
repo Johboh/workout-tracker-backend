@@ -1,0 +1,36 @@
+{
+  "id": "step-up",
+  "name": "Step-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "step-down",
+    "barbell-step-up",
+    "cable-step-up",
+    "dumbbell-step-up",
+    "bodyweight-reverse-lunge",
+    "box-step-over"
+  ],
+  "steps": [
+    "Stand in front of a box or bench around knee height.",
+    "Place your whole foot on it.",
+    "Lean slightly forward and stand up on that leg.",
+    "Step down slowly and repeat. Finish one side or alternate."
+  ],
+  "comment": "Everyday strength for thighs and glutes. The upper leg should do the work, so don't push off with the lower foot. The higher the box, the more for the glutes."
+}

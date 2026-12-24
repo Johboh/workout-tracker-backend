@@ -1,0 +1,33 @@
+{
+  "id": "cat-cow",
+  "name": "Cat-Cow",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Lats",
+    "Lower Back",
+    "Abs",
+    "Trapezius"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "childs-pose",
+    "puppy-pose",
+    "cobra-pose",
+    "lying-knee-hug",
+    "sphinx-pose",
+    "upper-back-stretch"
+  ],
+  "steps": [
+    "Get on hands and knees.",
+    "Breathe out and round your back towards the ceiling, chin to chest.",
+    "Breathe in, let your stomach sink and look slightly up.",
+    "Move slowly between the two."
+  ],
+  "comment": "Loosens up a stiff back, morning or before training. Let the movement travel through the spine piece by piece. No end position should be forced."
+}

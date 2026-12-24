@@ -1,0 +1,34 @@
+{
+  "id": "smith-machine-lunge",
+  "name": "Smith Machine Lunge",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "barbell-lunge",
+    "dumbbell-reverse-lunge",
+    "dumbbell-bulgarian-split-squat",
+    "dumbbell-lunge",
+    "barbell-curtsy-lunge",
+    "barbell-reverse-lunge"
+  ],
+  "steps": [
+    "Stand under the bar with it across your shoulders and take one foot forward, the other back.",
+    "Unhook and find your balance.",
+    "Lower until the back knee is just above the floor.",
+    "Push up with the front leg. Do all reps before switching."
+  ],
+  "comment": "A lunge on the spot where the machine holds you upright. Set the feet once and leave them there. The front shin should be close to vertical at the bottom."
+}

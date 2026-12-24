@@ -1,0 +1,36 @@
+{
+  "id": "broad-jump-to-box-jump",
+  "name": "Broad Jump to Box Jump",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "suggest": false,
+  "similar": [
+    "lateral-box-jump",
+    "jump-squat",
+    "broad-jump",
+    "box-jump",
+    "jump-lunge",
+    "star-jump"
+  ],
+  "steps": [
+    "Stand a jump's length from a sturdy box.",
+    "Swing your arms and jump forward, landing on both feet just in front of the box.",
+    "Go straight into a jump up onto the box.",
+    "Stand up, then step down."
+  ],
+  "comment": "Links a long jump with a high one, for explosive legs. The contact with the floor between them should be short. Choose a low box until your timing is right."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "front-hold",
+  "name": "Front Hold",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-front-raise",
+    "plate-front-raise",
+    "barbell-front-raise",
+    "cable-front-raise",
+    "lu-raise"
+  ],
+  "steps": [
+    "Stand with a plate, dumbbell or other weight in your hands.",
+    "Raise it straight in front of you to shoulder height.",
+    "Lock your arms and tighten your stomach.",
+    "Hold for as long as your arms stay level."
+  ],
+  "comment": "An endurance test for the front of the shoulders, known from strongman. The seconds count until the weight sinks. Don't lean back to save yourself."
+}

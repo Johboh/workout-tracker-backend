@@ -1,0 +1,53 @@
+{
+  "id": "rowing-machine",
+  "name": "Rowing (Machine)",
+  "aliases": [
+    "Rower",
+    "Indoor Rowing",
+    "Ergometer"
+  ],
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Quads",
+    "Glutes",
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Lower Back",
+    "Trapezius",
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "calories",
+    "time-per-500",
+    "rpm",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "setup": [
+    "damper"
+  ],
+  "similar": [
+    "elliptical",
+    "cycling",
+    "air-bike",
+    "recumbent-bike",
+    "stair-climber",
+    "jump-rope"
+  ],
+  "steps": [
+    "Strap your feet in across the widest part, and set the damper. Somewhere around 3 to 5 suits most people.",
+    "Start with bent knees, upright shins, straight arms and your upper body leaning slightly forward.",
+    "Push with your legs first. When they are nearly straight, swing your upper body back a little, and last pull the handle to your lower ribs.",
+    "Go back in the opposite order: arms out, body forward, then bend your knees and roll up.",
+    "Take about twice as long to roll forward as to push."
+  ],
+  "comment": "Uses nearly the whole body and is gentle on the joints. Most of the power comes from the legs; pulling early with the arms is the commonest mistake. A stronger push gives more speed than a faster stroke rate."
+}

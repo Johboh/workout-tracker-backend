@@ -1,0 +1,35 @@
+{
+  "id": "dumbbell-overhead-march",
+  "name": "Dumbbell Overhead March",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Rear Deltoids",
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Abs",
+    "Obliques",
+    "Lower Back",
+    "Hip flexor"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "plate-overhead-march",
+    "kettlebell-waiters-walk"
+  ],
+  "steps": [
+    "Press two dumbbells overhead and lock your arms.",
+    "Pull your ribs down and squeeze your glutes.",
+    "Lift one knee to hip height, slowly.",
+    "Put the foot down and lift the other, without the weights moving."
+  ],
+  "comment": "Teaches shoulders and trunk to hold steady while the legs move. It should look calm from the outside. If you have to lean back to keep the arms up, take lighter dumbbells."
+}

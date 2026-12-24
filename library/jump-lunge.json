@@ -1,0 +1,34 @@
+{
+  "id": "jump-lunge",
+  "name": "Jump Lunge",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "jump-squat",
+    "broad-jump-to-box-jump",
+    "star-jump",
+    "tuck-jump",
+    "box-jump",
+    "lateral-box-jump"
+  ],
+  "steps": [
+    "Start in a lunge with one foot forward.",
+    "Sink a little, then jump up.",
+    "Switch legs in the air.",
+    "Land softly in a lunge with the other foot in front."
+  ],
+  "comment": "Leg strength and pulse in one. Land with a soft knee and your weight on the front foot. When you start landing hard, do ordinary lunges for the rest."
+}

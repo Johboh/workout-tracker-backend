@@ -1,0 +1,35 @@
+{
+  "id": "lying-spinal-twist",
+  "name": "Lying Spinal Twist",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Lower Back",
+    "Glutes",
+    "Obliques",
+    "Chest",
+    "Front Deltoids",
+    "Middle Deltoids",
+    "Rear Deltoids",
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lying-single-leg-spinal-twist",
+    "thread-the-needle",
+    "seated-spinal-twist",
+    "windmill-stretch"
+  ],
+  "steps": [
+    "Lie face up, knees bent and arms spread wide.",
+    "Let both knees fall to one side.",
+    "Turn your head the other way.",
+    "Breathe for 30 seconds with both shoulders resting, then change sides."
+  ],
+  "comment": "A calm twist for the back, hips and chest, good before bed. A cushion under the knees lets you relax if they don't reach the floor."
+}

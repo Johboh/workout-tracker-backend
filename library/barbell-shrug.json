@@ -1,0 +1,34 @@
+{
+  "id": "barbell-shrug",
+  "name": "Barbell Shrug",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "dumbbell-shrug",
+    "barbell-kelso-shrug",
+    "behind-the-back-barbell-shrug",
+    "cable-shrug",
+    "smith-machine-shrug",
+    "dumbbell-kelso-shrug"
+  ],
+  "steps": [
+    "Stand holding the bar in front of your thighs, hands just outside your legs.",
+    "Keep your arms straight and your chest up.",
+    "Lift your shoulders straight up towards your ears as high as they go.",
+    "Hold the top for a second, then let them down all the way."
+  ],
+  "comment": "Straight up and down is all it takes; rolling the shoulders adds nothing. Use straps if your grip gives out long before your upper back does."
+}

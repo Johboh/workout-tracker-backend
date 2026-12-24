@@ -1,0 +1,30 @@
+{
+  "id": "heros-pose",
+  "name": "Hero's Pose",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Quads",
+    "Tibialis anterior",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "couch-stretch",
+    "kneeling-quad-stretch",
+    "standing-quad-stretch",
+    "foam-roll-quads"
+  ],
+  "steps": [
+    "Kneel with your knees together and your feet slightly apart.",
+    "Sit down between your feet, or on a block or cushion.",
+    "Place your hands on your thighs and sit tall.",
+    "Breathe for half a minute or more."
+  ],
+  "comment": "For the front of the thighs and the ankles. Raise the seat until there is no pain in the knees. Leaning back makes it much stronger."
+}

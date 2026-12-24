@@ -1,0 +1,38 @@
+{
+  "id": "decline-bench-sit-up",
+  "name": "Decline Bench Sit-Up",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques",
+    "Hip flexor"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "sit-up",
+    "crunch",
+    "ghd-sit-up",
+    "hanging-sit-up",
+    "medicine-ball-sit-up-toss",
+    "jackknife-sit-up"
+  ],
+  "steps": [
+    "Hook your feet under the pads of a decline bench and lie back.",
+    "Cross your arms on your chest.",
+    "Curl up until you are sitting.",
+    "Lower slowly, one part of your back at a time."
+  ],
+  "comment": "A sit-up made harder by the slope. Hold a plate against your chest for more. A round back is right here; an arched one puts the work in the hips."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "decline-bench-press",
+  "name": "Decline Bench Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "smith-machine-decline-bench-press",
+    "dumbbell-decline-chest-press",
+    "machine-chest-press",
+    "bar-dip"
+  ],
+  "steps": [
+    "Hook your legs under the pads of a decline bench and lie back.",
+    "Take a grip just outside your shoulders and unrack it with straight arms.",
+    "Lower to the bottom edge of your chest.",
+    "Press straight up to locked arms."
+  ],
+  "comment": "Puts more of the work on the lower chest and less on the front of the shoulders. The bar is hard to get rid of in this position, so use safety bars or a spotter."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "oblique-sit-up",
+  "name": "Oblique Sit-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "oblique-crunch",
+    "heel-touches",
+    "lying-windshield-wiper",
+    "lying-windshield-wiper-with-bent-knees",
+    "russian-twist",
+    "bicycle-crunch"
+  ],
+  "steps": [
+    "Lie with bent knees and your feet fixed, hands by your ears.",
+    "Sit up, turning your torso as you rise.",
+    "Bring one elbow towards the opposite knee.",
+    "Lower and turn to the other side next time."
+  ],
+  "comment": "A sit-up with rotation. Start the turn early, not only at the top. A slow way down keeps it from becoming a race."
+}

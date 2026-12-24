@@ -1,0 +1,41 @@
+{
+  "id": "split-jerk",
+  "name": "Split Jerk",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids",
+    "Glutes",
+    "Quads",
+    "Adductors",
+    "Trapezius",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "power-jerk",
+    "push-press",
+    "jerk",
+    "squat-jerk",
+    "log-press",
+    "circus-dumbbell-press"
+  ],
+  "steps": [
+    "Rest the bar on your shoulders with your feet at hip width.",
+    "Dip straight down, then drive up with your legs.",
+    "Split your feet, one forward and one back, while you punch the bar to locked arms.",
+    "Land with the front shin vertical and the back knee slightly bent.",
+    "Step the front foot back first, then the back foot in."
+  ],
+  "comment": "The most used jerk, since the split gives balance in all directions. Many step too short in front. Mark the landing spots on the floor when you practise."
+}

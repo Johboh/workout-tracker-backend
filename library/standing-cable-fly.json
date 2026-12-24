@@ -1,0 +1,36 @@
+{
+  "id": "standing-cable-fly",
+  "name": "Standing Cable Fly",
+  "aliases": [
+    "Cable Crossover"
+  ],
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-chest-fly",
+    "machine-chest-fly",
+    "pec-deck",
+    "cable-incline-chest-fly",
+    "seated-cable-chest-fly",
+    "high-to-low-cable-fly"
+  ],
+  "steps": [
+    "Set the pulleys at shoulder height and stand in the middle, one foot in front.",
+    "Hold your arms out wide with soft elbows.",
+    "Bring your hands together straight in front of you.",
+    "Squeeze for a moment and open again."
+  ],
+  "comment": "The all-round cable fly, for the whole chest. Unlike dumbbells it is still heavy when the hands meet. Let the arms open only as far as your shoulders feel good."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "pistol-squat",
+  "name": "Pistol Squat",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "skater-squat",
+    "kettlebell-pistol-squat",
+    "bodyweight-bulgarian-split-squat",
+    "step-down"
+  ],
+  "steps": [
+    "Stand on one leg with the other stretched out in front of you.",
+    "Reach your arms forward and sit down slowly on the standing leg.",
+    "Go all the way down with your heel on the floor.",
+    "Drive up without touching down with the other foot."
+  ],
+  "comment": "Strength, balance and ankle mobility all at once. Practise down to a bench, or hold on to a post. A thin plate under the heel helps stiff ankles."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "kneeling-plank",
+  "name": "Kneeling Plank",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "plank",
+    "hollow-hold",
+    "plank-with-leg-raise",
+    "plank-with-shoulder-taps",
+    "dead-bug",
+    "mountain-climbers"
+  ],
+  "steps": [
+    "Rest on your forearms and knees, elbows under your shoulders.",
+    "Bring your hips forward until you are straight from knees to head.",
+    "Tighten your stomach and glutes.",
+    "Hold and breathe."
+  ],
+  "comment": "A plank with a shorter lever. Good for getting the position right. Lift your knees as soon as you can hold this for 40 seconds or so."
+}

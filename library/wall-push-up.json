@@ -1,0 +1,35 @@
+{
+  "id": "wall-push-up",
+  "name": "Wall Push-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "push-up",
+    "push-up-with-feet-in-rings",
+    "archer-push-up",
+    "decline-push-up",
+    "incline-push-up",
+    "kneeling-push-up"
+  ],
+  "steps": [
+    "Stand an arm's length from a wall and place your palms on it at chest height.",
+    "Straighten your body.",
+    "Bend your arms until your face is near the wall.",
+    "Push away again."
+  ],
+  "comment": "The easiest push-up there is, good for starting out or after a break. Step further back to add load, then move on to a table."
+}

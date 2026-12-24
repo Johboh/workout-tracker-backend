@@ -1,0 +1,32 @@
+{
+  "id": "downward-dog",
+  "name": "Downward Dog",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Calves",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "seated-forward-fold",
+    "standing-forward-fold",
+    "bodyweight-good-morning",
+    "toe-touches",
+    "standing-hamstring-stretch",
+    "wall-calf-stretch"
+  ],
+  "steps": [
+    "Start on hands and knees, hands a little in front of your shoulders.",
+    "Lift your knees and push your hips up and back.",
+    "Straighten your arms and press your chest towards your thighs.",
+    "Let your heels sink towards the floor and breathe."
+  ],
+  "comment": "Lengthens calves and hamstrings and opens the shoulders. A straight back matters more than straight legs, so bend your knees as much as you need."
+}

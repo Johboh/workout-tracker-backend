@@ -1,0 +1,34 @@
+{
+  "id": "dumbbell-reverse-lunge",
+  "name": "Dumbbell Reverse Lunge",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-lunge",
+    "dumbbell-bulgarian-split-squat",
+    "barbell-lunge",
+    "dumbbell-curtsy-lunge",
+    "barbell-reverse-lunge",
+    "kettlebell-reverse-lunge"
+  ],
+  "steps": [
+    "Stand tall with a dumbbell in each hand.",
+    "Step back with one leg and set the ball of the foot down.",
+    "Bend both legs until the back knee is close to the floor.",
+    "Press through the front foot and step in again. Change legs."
+  ],
+  "comment": "Gentler on the knees than the forward version and simple to control. Lean a little forward over the front thigh to feel it more in the glutes."
+}

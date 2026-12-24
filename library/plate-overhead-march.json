@@ -1,0 +1,35 @@
+{
+  "id": "plate-overhead-march",
+  "name": "Plate Overhead March",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Rear Deltoids",
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Abs",
+    "Obliques",
+    "Lower Back",
+    "Hip flexor"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-overhead-march",
+    "kettlebell-waiters-walk"
+  ],
+  "steps": [
+    "Press a plate over your head and lock your arms.",
+    "Draw your ribs down.",
+    "Lift one knee to hip height.",
+    "Put it down and lift the other in a calm rhythm."
+  ],
+  "comment": "Stability for shoulders and trunk while the legs move. The plate should point at the same spot in the ceiling all the time. Can be done walking too."
+}

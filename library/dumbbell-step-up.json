@@ -1,0 +1,35 @@
+{
+  "id": "dumbbell-step-up",
+  "name": "Dumbbell Step-Up",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": true,
+  "similar": [
+    "step-up",
+    "barbell-step-up",
+    "cable-step-up",
+    "step-down",
+    "bodyweight-reverse-lunge",
+    "box-step-over"
+  ],
+  "steps": [
+    "Stand in front of a box or bench with a dumbbell in each hand.",
+    "Place one whole foot on the box.",
+    "Press through that foot until you stand tall on top.",
+    "Lower yourself under control and tap the floor. Finish one leg, then do the other."
+  ],
+  "comment": "The dumbbells hang low, which makes the balance easier than with a bar. A box where your thigh is level with the floor is high enough."
+}

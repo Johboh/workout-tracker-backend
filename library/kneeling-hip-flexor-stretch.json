@@ -1,0 +1,31 @@
+{
+  "id": "kneeling-hip-flexor-stretch",
+  "name": "Kneeling Hip Flexor Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hip flexor",
+    "Quads"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "couch-stretch",
+    "lizard-pose",
+    "front-splits",
+    "bench-hip-flexor-stretch",
+    "standing-hip-flexor-stretch",
+    "worlds-greatest-stretch"
+  ],
+  "steps": [
+    "Kneel on one knee with the other foot in front of you.",
+    "Tuck your pelvis under and tighten the glute on the kneeling side.",
+    "Move your weight forward until the front of the hip stretches.",
+    "Hold for 30 seconds and change sides."
+  ],
+  "comment": "The basic stretch for hips that sit all day. The tuck does more than leaning far forward. A pad saves the knee."
+}

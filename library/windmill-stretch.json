@@ -1,0 +1,32 @@
+{
+  "id": "windmill-stretch",
+  "name": "Windmill Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hamstrings",
+    "Obliques",
+    "Lower Back"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "bodyweight-good-morning",
+    "toe-touches",
+    "seated-forward-fold",
+    "standing-forward-fold",
+    "standing-hamstring-stretch",
+    "downward-dog"
+  ],
+  "steps": [
+    "Stand wide with your arms out to the sides.",
+    "Fold forward and reach one hand towards the opposite foot.",
+    "Let the other arm point to the ceiling and look up at it.",
+    "Rise, and do the other side."
+  ],
+  "comment": "Loosens the back of the thighs and the waist together. Go calmly, with soft knees if the hamstrings are tight."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ez-bar-lying-triceps-extension",
+  "name": "EZ-Bar Lying Triceps Extension",
+  "aliases": [
+    "EZ-Bar Skull Crusher"
+  ],
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 10,
+  "similar": [
+    "barbell-lying-triceps-extension",
+    "dumbbell-lying-triceps-extension",
+    "decline-ez-bar-triceps-extension",
+    "barbell-incline-triceps-extension",
+    "smith-machine-skull-crusher",
+    "band-skull-crusher"
+  ],
+  "steps": [
+    "Lie on a bench and hold the angled bar over your chest, hands on the inner slopes.",
+    "Let your upper arms tip slightly back.",
+    "Lower the bar to your hairline or behind it by bending only your elbows.",
+    "Straighten your arms fully."
+  ],
+  "comment": "The same as with a straight bar but with a grip that is easier on the wrists. Sore elbows often settle if you lower the bar a bit further behind the head and go slower."
+}

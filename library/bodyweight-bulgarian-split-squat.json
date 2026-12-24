@@ -1,0 +1,35 @@
+{
+  "id": "bodyweight-bulgarian-split-squat",
+  "name": "Bodyweight Bulgarian Split Squat",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "barbell-bulgarian-split-squat",
+    "dumbbell-bulgarian-split-squat",
+    "pistol-squat",
+    "barbell-lunge",
+    "suspension-split-squat",
+    "dumbbell-lunge"
+  ],
+  "steps": [
+    "Stand in front of a chair or bench and put one foot on it behind you.",
+    "Hop the front foot forward until you have a long stance.",
+    "Bend the front knee and lower yourself straight down.",
+    "Push up through the front heel. Finish the set and change legs."
+  ],
+  "comment": "Makes light work heavy, because almost everything rests on one leg. The rear leg is for balance. Three seconds down makes it harder without any weights."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "wall-prayer-stretch",
+  "name": "Wall Prayer Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Front Deltoids",
+    "Middle Deltoids",
+    "Rear Deltoids",
+    "Lats"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "overhead-palm-stretch",
+    "arm-across-chest-stretch",
+    "thread-the-needle",
+    "puppy-pose",
+    "upper-back-stretch",
+    "shoulder-dislocates"
+  ],
+  "steps": [
+    "Stand a step or two from a wall and put your palms on it at about head height, shoulder width apart.",
+    "Walk back and push your hips away.",
+    "Let your chest sink between your arms.",
+    "Breathe for 30 seconds."
+  ],
+  "comment": "Opens shoulders and lats, which helps in overhead lifts. Bend your knees if the back of your legs stops you. Ribs in, no hard arch."
+}

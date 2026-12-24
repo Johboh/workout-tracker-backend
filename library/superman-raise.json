@@ -1,0 +1,34 @@
+{
+  "id": "superman-raise",
+  "name": "Superman Raise",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lower Back",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "back-extension",
+    "bird-dog",
+    "machine-back-extension",
+    "reverse-hyperextension",
+    "good-morning",
+    "seated-good-morning"
+  ],
+  "steps": [
+    "Lie face down with your arms reaching past your head.",
+    "Look at the floor.",
+    "Raise both ends of your body off the floor at once.",
+    "Hold for a couple of seconds and lower."
+  ],
+  "comment": "For the lower back and glutes, on the floor and without equipment. Think long instead of high. Lift only the opposite arm and leg for an easier start."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "cross-body-crunch",
+  "name": "Cross-Body Crunch",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Obliques",
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Hip flexor"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "russian-twist",
+    "bicycle-crunch",
+    "crunch",
+    "sit-up",
+    "rotary-torso",
+    "oblique-crunch"
+  ],
+  "steps": [
+    "Lie on your back with bent knees and your fingers by your temples.",
+    "Curl up and turn one shoulder towards the opposite knee.",
+    "Bring that knee in to meet it.",
+    "Go back down and do the other side."
+  ],
+  "comment": "A slow relative of the bicycle crunch. Move your shoulder, not only your elbow, or the sides of the stomach get little to do."
+}

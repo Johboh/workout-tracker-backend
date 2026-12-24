@@ -1,0 +1,36 @@
+{
+  "id": "copenhagen-plank",
+  "name": "Copenhagen Plank",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Obliques",
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Abs",
+    "Abductors"
+  ],
+  "fields": [
+    "extraWeight",
+    "bodyweight",
+    "time"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "dynamic-copenhagen-plank",
+    "side-plank",
+    "kneeling-side-plank",
+    "dynamic-side-plank",
+    "side-jackknife",
+    "hip-adduction-machine"
+  ],
+  "steps": [
+    "Get down on one side, propped on your forearm, with your top leg on a bench, supported at the knee or ankle.",
+    "Lift your hips so your body is straight.",
+    "Let the lower leg hang or lift it up to the bench.",
+    "Hold, breathe, and change sides."
+  ],
+  "comment": "Tough for the inner thigh and the sides, and well known for preventing groin injuries. Start with the knee on the bench. The foot makes it far harder."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "belt-squat",
+  "name": "Belt Squat",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "smith-machine-squat",
+    "hack-squat-machine",
+    "squat",
+    "leg-press",
+    "air-squat",
+    "front-squat"
+  ],
+  "steps": [
+    "Put on the belt with the weight hanging between your legs, or hook it to the machine.",
+    "Stand at shoulder width, on two boxes if the weight needs room.",
+    "Squat down between your knees.",
+    "Stand up straight."
+  ],
+  "comment": "Leg training without any load on the back, good when it is tired or sore. You can sit quite upright. Hold on lightly for balance if you need to."
+}

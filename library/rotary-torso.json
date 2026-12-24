@@ -1,0 +1,32 @@
+{
+  "id": "rotary-torso",
+  "name": "Rotary Torso",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Abs",
+    "Obliques"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "russian-twist",
+    "pallof-press",
+    "landmine-rotation",
+    "cross-body-crunch",
+    "cable-high-to-low-wood-chop",
+    "heel-touches"
+  ],
+  "steps": [
+    "Sit with your legs held by the pads and your chest or arms against the support. Set the start so you are slightly turned.",
+    "Sit tall and tighten your stomach.",
+    "Rotate to the other side as far as is comfortable.",
+    "Turn back slowly. Reset the machine and do the other direction."
+  ],
+  "comment": "Trains the rotation of the trunk with a load you can control. Keep the pace low and the weight modest. The spine likes smooth twists, not jerks."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "cossack-squat",
+  "name": "Cossack Squat",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Glutes",
+    "Hip flexor",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "bodyweight-side-lunge",
+    "dumbbell-plie-squat",
+    "sumo-squat",
+    "kettlebell-side-lunge"
+  ],
+  "steps": [
+    "Stand very wide with your toes slightly out.",
+    "Shift your weight to one side and squat down on that leg, heel on the floor.",
+    "Let the other leg straighten and its toes point up.",
+    "Push back to the middle and go to the other side."
+  ],
+  "comment": "Strength and mobility for hips and inner thighs in one. Hold on to something at first, and only go as low as the heel allows."
+}

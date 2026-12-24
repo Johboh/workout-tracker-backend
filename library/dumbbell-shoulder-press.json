@@ -1,0 +1,34 @@
+{
+  "id": "dumbbell-shoulder-press",
+  "name": "Dumbbell Shoulder Press",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "machine-shoulder-press",
+    "overhead-press",
+    "seated-dumbbell-shoulder-press",
+    "arnold-press",
+    "handstand-push-up",
+    "cable-shoulder-press"
+  ],
+  "steps": [
+    "Stand with the dumbbells at your shoulders, forearms vertical.",
+    "Tighten your stomach and glutes.",
+    "Press up until your arms are straight and the dumbbells are over your head.",
+    "Lower to ear or shoulder height."
+  ],
+  "comment": "Each shoulder has to hold its own weight, which shows up weak sides. Start every set by lifting the dumbbells with a little help from your knees, but keep the legs out of the press itself."
+}

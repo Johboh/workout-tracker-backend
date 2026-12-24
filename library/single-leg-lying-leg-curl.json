@@ -1,0 +1,31 @@
+{
+  "id": "single-leg-lying-leg-curl",
+  "name": "Single-Leg Lying Leg Curl",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "lying-leg-curl",
+    "seated-leg-curl",
+    "single-leg-seated-leg-curl",
+    "standing-leg-curl",
+    "nordic-hamstring-curl",
+    "eccentric-nordic-hamstring-curl"
+  ],
+  "steps": [
+    "Lie face down with one heel under the pad, the knee just outside the bench.",
+    "Press your hips down.",
+    "Curl that heel up towards your backside.",
+    "Lower slowly to a nearly straight leg, and do the other side after the set."
+  ],
+  "comment": "Lets each hamstring do its own share. The free leg lies still. If your hip lifts or twists, take one plate less."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "kettlebell-clean",
+  "name": "Kettlebell Clean",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Forearm Flexors",
+    "Trapezius",
+    "Adductors",
+    "Obliques"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "kettlebell-snatch",
+    "kettlebell-swing",
+    "double-kettlebell-clean",
+    "one-arm-kettlebell-swing",
+    "double-kettlebell-snatch",
+    "kettlebell-clean-and-press"
+  ],
+  "steps": [
+    "Stand with the kettlebell a little in front of you, bend at the hips and grip it with one hand.",
+    "Swing it back between your legs.",
+    "Stand up sharply and keep your elbow close to your side as it rises.",
+    "Move your hand around the handle so it settles gently on your forearm at your chest."
+  ],
+  "comment": "The link between the swing and everything overhead. A bruised forearm means the kettlebell is flipping over the hand: loosen the grip and keep it closer to you."
+}

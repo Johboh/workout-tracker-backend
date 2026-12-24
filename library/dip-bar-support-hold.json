@@ -1,0 +1,33 @@
+{
+  "id": "dip-bar-support-hold",
+  "name": "Dip Bar Support Hold",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Triceps",
+    "Front Deltoids",
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Lats",
+    "Trapezius",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "ring-support-hold",
+    "l-sit-hold"
+  ],
+  "steps": [
+    "Jump up on the parallel bars with straight arms.",
+    "Push your shoulders down and lift your chest.",
+    "Tighten your stomach and hold your legs still.",
+    "Hold for time and step down."
+  ],
+  "comment": "Makes shoulders and elbows ready for dips. If your shoulders creep up towards your ears, rest and start again."
+}

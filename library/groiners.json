@@ -1,0 +1,31 @@
+{
+  "id": "groiners",
+  "name": "Groiners",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hip flexor",
+    "Adductors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "yoga-squat",
+    "butterfly-pose",
+    "hip-circles",
+    "90-90-hip-switch",
+    "side-lunge-stretch",
+    "worlds-greatest-stretch"
+  ],
+  "steps": [
+    "Start in a push-up position.",
+    "Jump or step one foot up beside the hand on the same side.",
+    "Let your hips sink for a moment.",
+    "Switch feet and repeat."
+  ],
+  "comment": "Opens the hips and raises the pulse a bit. Step instead of jumping if you are stiff, and try to get the whole front foot down."
+}

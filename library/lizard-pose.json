@@ -1,0 +1,31 @@
+{
+  "id": "lizard-pose",
+  "name": "Lizard Pose",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Quads",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "kneeling-hip-flexor-stretch",
+    "couch-stretch",
+    "front-splits",
+    "bench-hip-flexor-stretch",
+    "standing-hip-flexor-stretch",
+    "worlds-greatest-stretch"
+  ],
+  "steps": [
+    "Start in a long lunge with your hands on the floor inside the front foot.",
+    "Lower the back knee, or keep it lifted for more work.",
+    "Let your hips sink, and go down onto your forearms if you can.",
+    "Breathe for 30 seconds and change sides."
+  ],
+  "comment": "A deep opener for the front of the hip and the thigh. The front foot may turn out slightly. Blocks under your hands make it milder."
+}

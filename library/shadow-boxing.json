@@ -1,0 +1,37 @@
+{
+  "id": "shadow-boxing",
+  "name": "Shadow Boxing",
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Front Deltoids",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Obliques",
+    "Abs",
+    "Quads",
+    "Lats"
+  ],
+  "fields": [
+    "time",
+    "calories",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "jump-rope",
+    "swimming",
+    "rowing-machine",
+    "battle-ropes"
+  ],
+  "steps": [
+    "Stand with one foot in front, knees soft and hands by your chin.",
+    "Throw light, quick punches in the air and bring each hand straight back.",
+    "Turn your hips and shoulders with every punch.",
+    "Keep your feet moving, in rounds of two to three minutes."
+  ],
+  "comment": "Needs no gear and warms up the entire body. Don't snap your elbows straight. A mirror helps you see whether your guard drops."
+}

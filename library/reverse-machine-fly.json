@@ -1,0 +1,37 @@
+{
+  "id": "reverse-machine-fly",
+  "name": "Reverse Machine Fly",
+  "aliases": [
+    "Reverse Pec Deck"
+  ],
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Rear Deltoids",
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "reverse-dumbbell-fly",
+    "face-pull",
+    "reverse-cable-fly",
+    "incline-reverse-dumbbell-fly",
+    "lying-reverse-cable-fly",
+    "seated-reverse-dumbbell-fly"
+  ],
+  "steps": [
+    "Sit facing the backrest with your chest against it and the handles at shoulder height.",
+    "Hold them with nearly straight arms.",
+    "Pull your arms out and back until they are in line with your shoulders.",
+    "Return slowly without the plates touching."
+  ],
+  "comment": "The easiest way to isolate the back of the shoulders. Think wide, not back. Your chest should stay on the pad and your neck relaxed."
+}

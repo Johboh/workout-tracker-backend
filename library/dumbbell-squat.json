@@ -1,0 +1,37 @@
+{
+  "id": "dumbbell-squat",
+  "name": "Dumbbell Squat",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Forearm Flexors",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-goblet-squat",
+    "squat",
+    "front-squat",
+    "goblet-squat",
+    "smith-machine-squat",
+    "belt-squat"
+  ],
+  "steps": [
+    "Let two dumbbells hang at your sides, or rest them on your shoulders.",
+    "Stand at shoulder width.",
+    "Bend hips and knees and go down until your thighs are at least level with the floor.",
+    "Stand up with your chest first."
+  ],
+  "comment": "A squat without a rack. The hands usually get tired first when the weights hang down, so move them to the shoulders or use straps when your legs need more."
+}

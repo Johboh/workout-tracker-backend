@@ -1,0 +1,34 @@
+{
+  "id": "dumbbell-lying-triceps-extension",
+  "name": "Dumbbell Lying Triceps Extension",
+  "aliases": [
+    "Dumbbell Skull Crusher"
+  ],
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "barbell-lying-triceps-extension",
+    "ez-bar-lying-triceps-extension",
+    "barbell-incline-triceps-extension",
+    "decline-ez-bar-triceps-extension",
+    "smith-machine-skull-crusher",
+    "band-skull-crusher"
+  ],
+  "steps": [
+    "Lie on a flat bench with a dumbbell in each hand above your shoulders, arms straight and palms facing each other.",
+    "Keep your upper arms still and bend your elbows, so the weights travel down beside your ears.",
+    "Stop when you feel a good stretch in the back of your arms.",
+    "Straighten your arms to return to the start."
+  ],
+  "comment": "Like the barbell version, but each arm has to do its own share and the neutral grip suits sore wrists or elbows. Watch that the elbows don't slide apart as you tire."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "wall-slides",
+  "name": "Wall Slides",
+  "type": "mobility",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Trapezius",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "arm-circles",
+    "y-raise",
+    "i-raise",
+    "w-raise",
+    "scaption",
+    "cable-y-raise"
+  ],
+  "steps": [
+    "Stand with your back, head and backside against a wall, feet slightly forward.",
+    "Lift your arms to the wall with bent elbows, the backs of your hands against it if you can.",
+    "Slide them up as far as contact lasts.",
+    "Slide down again and pull your elbows in."
+  ],
+  "comment": "Trains the shoulder blades to turn as they should when the arms go up. The lower back wants to leave the wall, and that is what you work against."
+}

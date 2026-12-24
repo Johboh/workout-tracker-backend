@@ -1,0 +1,33 @@
+{
+  "id": "chair-squat",
+  "name": "Chair Squat",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "air-squat",
+    "goblet-squat",
+    "jump-squat",
+    "wall-sit"
+  ],
+  "steps": [
+    "Stand in front of a chair with your feet at hip width.",
+    "Push your hips back and lower yourself towards the seat, arms forward.",
+    "Touch it lightly, or sit for a second.",
+    "Stand up without using your hands."
+  ],
+  "comment": "A safe way to start squatting, or to get going again after a break. A higher seat makes it easier. When it feels simple, just brush the seat instead of sitting."
+}

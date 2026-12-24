@@ -1,0 +1,40 @@
+{
+  "id": "atlas-stone",
+  "name": "Atlas Stone",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quads",
+    "Forearm Flexors",
+    "Biceps",
+    "Rear Deltoids",
+    "Trapezius",
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "suggest": false,
+  "similar": [
+    "deadlift",
+    "over-the-shoulder-ball-toss",
+    "keg-load",
+    "sandbag-load",
+    "tire-flip"
+  ],
+  "steps": [
+    "Stand with the stone between your feet and wrap your hands under it, arms straight.",
+    "Lift it to your lap and squat down with it resting on your thighs.",
+    "Move your arms over the top and hug it to your chest.",
+    "Stand up explosively and roll it onto the platform or over the bar."
+  ],
+  "comment": "The classic strongman lift. Here a rounded upper back is part of the technique. The arms hold and don't curl: a bent arm under a stone risks the biceps. Tacky or grip sleeves help."
+}

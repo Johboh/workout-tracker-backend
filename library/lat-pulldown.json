@@ -1,0 +1,36 @@
+{
+  "id": "lat-pulldown",
+  "name": "Lat Pulldown",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "pull-up",
+    "neutral-grip-lat-pulldown",
+    "reverse-grip-lat-pulldown",
+    "wide-grip-lat-pulldown",
+    "behind-the-neck-lat-pulldown",
+    "machine-lat-pulldown"
+  ],
+  "steps": [
+    "Set the thigh pad so it holds you down. Grip the bar wider than your shoulders with your palms facing away, and sit down.",
+    "Lean back very slightly and lift your chest.",
+    "Draw your shoulders down first, then pull the bar to the top of your chest with your elbows moving towards your ribs.",
+    "Let the bar rise under control until your arms are straight and you feel a stretch along your sides."
+  ],
+  "comment": "Works the same muscles as the pull-up, with a weight you can choose. Leaning far back turns it into a row. Think of pulling with the elbows, and the arms do less of the work."
+}

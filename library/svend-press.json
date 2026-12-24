@@ -1,0 +1,34 @@
+{
+  "id": "svend-press",
+  "name": "Svend Press",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids",
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-chest-fly",
+    "machine-chest-fly",
+    "pec-deck",
+    "standing-cable-fly",
+    "cable-chest-press",
+    "bench-press"
+  ],
+  "steps": [
+    "Stand tall and squeeze one or two light plates between your palms at chest height.",
+    "Press your hands hard together.",
+    "Push the plates straight forward until your arms are long.",
+    "Bring them back to your chest without easing the squeeze."
+  ],
+  "comment": "The squeeze does the work, not the weight, so 5 kilos goes a long way. A good finisher after bench press."
+}

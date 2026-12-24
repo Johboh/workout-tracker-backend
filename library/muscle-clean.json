@@ -1,0 +1,39 @@
+{
+  "id": "muscle-clean",
+  "name": "Muscle Clean",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Quads",
+    "Hamstrings",
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "clean-pull",
+    "power-clean",
+    "clean",
+    "split-clean",
+    "hang-power-clean",
+    "clean-and-jerk"
+  ],
+  "steps": [
+    "Pull the bar from the floor or the hips, close to your body.",
+    "Extend fully with hips and knees.",
+    "Keep your legs straight and pull the bar up with high elbows.",
+    "Turn your elbows under and place the bar on your shoulders without dipping."
+  ],
+  "comment": "A clean without any drop under the bar, used to warm up and to learn a fast turnover. It should be light. As soon as the knees bend to catch it, it is a power clean."
+}

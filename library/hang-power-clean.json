@@ -1,0 +1,38 @@
+{
+  "id": "hang-power-clean",
+  "name": "Hang Power Clean",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors",
+    "Trapezius",
+    "Adductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "power-clean",
+    "clean-pull",
+    "muscle-clean",
+    "split-clean",
+    "clean",
+    "hang-clean"
+  ],
+  "steps": [
+    "Hold the bar at your hips, then tip forward until it hangs just above your knees.",
+    "Jump up and shrug, with the bar close.",
+    "Turn your elbows around and catch it on your shoulders, knees slightly bent.",
+    "Stand tall and lower it to your hips."
+  ],
+  "comment": "A quick exercise for power that is easier to learn than the full clean, since you never squat deep. If you land with your feet very wide, the bar is too heavy to catch high."
+}

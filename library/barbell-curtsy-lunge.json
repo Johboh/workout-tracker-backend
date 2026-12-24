@@ -1,0 +1,35 @@
+{
+  "id": "barbell-curtsy-lunge",
+  "name": "Barbell Curtsy Lunge",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "barbell-lunge",
+    "dumbbell-reverse-lunge",
+    "dumbbell-bulgarian-split-squat",
+    "barbell-reverse-lunge",
+    "dumbbell-lunge",
+    "dumbbell-curtsy-lunge"
+  ],
+  "steps": [
+    "Stand with the bar over your upper back, feet at hip width.",
+    "Step one foot back and across behind the other leg, as in a curtsy.",
+    "Bend both knees until the back one is close to the floor, hips facing forward.",
+    "Push through the front foot to come back up. Change sides."
+  ],
+  "comment": "The crossed step loads the outer side of the glutes more than a straight lunge. Keep the front knee in line with your toes, and take a smaller step across if it wants to cave in."
+}

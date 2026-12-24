@@ -1,0 +1,41 @@
+{
+  "id": "double-kettlebell-clean-and-jerk",
+  "name": "Double Kettlebell Clean & Jerk",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids",
+    "Adductors",
+    "Forearm Flexors",
+    "Trapezius",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "double-kettlebell-clean-and-press",
+    "kettlebell-clean-and-jerk",
+    "clean-and-jerk",
+    "kettlebell-clean-and-press",
+    "clean-and-press",
+    "thruster"
+  ],
+  "steps": [
+    "Clean two kettlebells to your chest with a swing from the hips.",
+    "Pause with your elbows resting against your body and your legs straight.",
+    "Bend your knees a little and drive up.",
+    "Drop under the kettlebells and lock your arms, then straighten your legs.",
+    "Lower them to your chest, then swing them down for the next clean."
+  ],
+  "comment": "A demanding full-body lift where the legs do most of the lifting. Steady breathing makes the difference in long sets. Rest in the chest position, not overhead."
+}

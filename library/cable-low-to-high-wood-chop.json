@@ -1,0 +1,33 @@
+{
+  "id": "cable-low-to-high-wood-chop",
+  "name": "Cable Low-to-High Wood Chop",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Abs"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-high-to-low-wood-chop",
+    "band-high-to-low-wood-chop",
+    "band-low-to-high-wood-chop",
+    "cable-horizontal-wood-chop",
+    "pallof-press",
+    "band-horizontal-wood-chop"
+  ],
+  "steps": [
+    "Set the pulley low and stand sideways to it with your feet wide.",
+    "Bend your knees and take the handle beside your inner knee with both hands.",
+    "Stand up and turn, pulling the handle diagonally up past your opposite shoulder.",
+    "Follow it back down. Change sides after the set."
+  ],
+  "comment": "A rotation that starts in the legs and ends above the shoulder, like a throw. Smooth beats fast. Tighten your stomach before you begin each rep."
+}

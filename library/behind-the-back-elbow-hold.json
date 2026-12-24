@@ -1,0 +1,32 @@
+{
+  "id": "behind-the-back-elbow-hold",
+  "name": "Behind-the-Back Elbow Hold",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Front Deltoids",
+    "Middle Deltoids",
+    "Rear Deltoids"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "wall-chest-stretch",
+    "doorway-stretch",
+    "camel-pose",
+    "chest-stretch-with-clasped-hands",
+    "lying-chest-stretch",
+    "standing-biceps-stretch"
+  ],
+  "steps": [
+    "Stand or sit upright.",
+    "Bring your arms behind your back and take hold of your elbows, or your forearms if you can't reach.",
+    "Pull your shoulders back and lift your chest.",
+    "Breathe calmly for 20 to 30 seconds and swap which arm is on top."
+  ],
+  "comment": "Opens the front of the shoulders and can be done anywhere. Push the elbows gently down for a bit more."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "reverse-grip-triceps-pushdown",
+  "name": "Reverse-Grip Triceps Pushdown",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "triceps-pushdown-with-bar",
+    "triceps-pushdown-with-rope",
+    "machine-triceps-extension",
+    "machine-triceps-press",
+    "crossbody-cable-triceps-extension",
+    "triceps-kickback"
+  ],
+  "steps": [
+    "Hold the bar on the high pulley with your palms facing up, hands at shoulder width.",
+    "Keep your elbows close to your waist.",
+    "Pull the bar down until your arms are straight.",
+    "Go back up slowly."
+  ],
+  "comment": "The underhand grip makes the wrist the weak link, so use much less weight than with palms down. Some find it easier on the elbows. Single handles work too."
+}

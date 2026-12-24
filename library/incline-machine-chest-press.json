@@ -1,0 +1,34 @@
+{
+  "id": "incline-machine-chest-press",
+  "name": "Incline Machine Chest Press",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "incline-bench-press",
+    "incline-dumbbell-press",
+    "smith-machine-incline-bench-press",
+    "reverse-grip-bench-press",
+    "decline-push-up",
+    "landmine-press"
+  ],
+  "steps": [
+    "Adjust the seat so the handles are level with your upper chest.",
+    "Press your shoulder blades into the backrest and take hold.",
+    "Push the handles away and up to straight arms.",
+    "Return until you feel a stretch, without resting the weight."
+  ],
+  "comment": "Targets the upper chest and the front of the shoulders with a fixed path. Safe to take close to failure alone. If your shoulders rise, lower the weight or raise the seat."
+}

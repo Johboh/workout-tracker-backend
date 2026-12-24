@@ -1,0 +1,38 @@
+{
+  "id": "kettlebell-snatch",
+  "name": "Kettlebell Snatch",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Trapezius",
+    "Adductors",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "kettlebell-clean",
+    "kettlebell-swing",
+    "double-kettlebell-snatch",
+    "dumbbell-snatch",
+    "one-arm-kettlebell-swing",
+    "double-kettlebell-clean"
+  ],
+  "steps": [
+    "Bend at the hips and let the kettlebell swing back in one hand, high between your thighs.",
+    "Drive your hips forward and let it climb close to your body.",
+    "As it floats, punch your hand up so it rolls round to the back of your forearm.",
+    "Lock your arm overhead and stand still.",
+    "Let it fall in front of you into the next swing."
+  ],
+  "comment": "A swing that ends overhead, great for power and fitness. It should land without a bang. Learn swings, cleans and presses first."
+}

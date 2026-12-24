@@ -1,0 +1,34 @@
+{
+  "id": "bodyweight-lunge",
+  "name": "Bodyweight Lunge",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "bodyweight-curtsy-lunge",
+    "bodyweight-reverse-lunge",
+    "barbell-lunge",
+    "dumbbell-reverse-lunge",
+    "dumbbell-lunge",
+    "dumbbell-bulgarian-split-squat"
+  ],
+  "steps": [
+    "Stand with your feet at hip width.",
+    "Take a big step forward.",
+    "Lower until both knees are bent to about a right angle.",
+    "Push back to standing and do the other leg."
+  ],
+  "comment": "A basic leg exercise that needs no equipment. Upright body, front heel on the floor. If your balance is poor, step backwards instead."
+}

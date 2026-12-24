@@ -1,0 +1,32 @@
+{
+  "id": "reverse-cable-curl",
+  "name": "Reverse Cable Curl",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Biceps",
+    "Forearm Extensors"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "reverse-barbell-curl",
+    "reverse-dumbbell-curl",
+    "zottman-preacher-curl",
+    "zottman-curl"
+  ],
+  "steps": [
+    "Fasten a straight bar to the low pulley and hold it with your palms down.",
+    "Stand close with your elbows at your sides.",
+    "Bend your arms and lift the bar to chest height with straight wrists.",
+    "Let it down slowly."
+  ],
+  "comment": "Moves the work towards the forearms and the muscles below the biceps. You will need clearly less weight than with your palms up."
+}

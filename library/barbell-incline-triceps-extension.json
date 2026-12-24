@@ -1,0 +1,35 @@
+{
+  "id": "barbell-incline-triceps-extension",
+  "name": "Barbell Incline Triceps Extension",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "barbell-lying-triceps-extension",
+    "dumbbell-lying-triceps-extension",
+    "dumbbell-standing-triceps-extension",
+    "overhead-cable-triceps-extension",
+    "barbell-standing-triceps-extension",
+    "decline-ez-bar-triceps-extension"
+  ],
+  "steps": [
+    "Lie back on a bench set to about 30 to 45 degrees and hold the bar over your shoulders with a narrow overhand grip.",
+    "Angle your upper arms slightly back over your head.",
+    "Bend your elbows and let the bar sink behind your head.",
+    "Straighten your arms without moving your upper arms."
+  ],
+  "comment": "The incline stretches the long part of the triceps more than the flat version. Start lighter than you do lying flat, and stop the set if the elbows complain."
+}

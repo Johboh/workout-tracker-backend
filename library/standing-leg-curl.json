@@ -1,0 +1,31 @@
+{
+  "id": "standing-leg-curl",
+  "name": "Standing Leg Curl",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "lying-leg-curl",
+    "seated-leg-curl",
+    "single-leg-lying-leg-curl",
+    "single-leg-seated-leg-curl",
+    "nordic-hamstring-curl",
+    "eccentric-nordic-hamstring-curl"
+  ],
+  "steps": [
+    "Stand at the machine with your thigh against the support and one heel behind the pad.",
+    "Hold the handles and lean lightly on the rest.",
+    "Curl your heel up towards your backside.",
+    "Lower slowly until the leg is straight."
+  ],
+  "comment": "One hamstring at a time with the hip straight. The thigh stays against the support throughout. Adjust the machine so your knee is at the turning point."
+}

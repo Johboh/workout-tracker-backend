@@ -1,0 +1,31 @@
+{
+  "id": "dumbbell-standing-triceps-extension",
+  "name": "Dumbbell Standing Triceps Extension",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "overhead-cable-triceps-extension",
+    "dumbbell-seated-triceps-extension",
+    "barbell-standing-triceps-extension",
+    "ez-bar-standing-triceps-extension",
+    "barbell-incline-triceps-extension",
+    "machine-overhead-triceps-extension"
+  ],
+  "steps": [
+    "Stand and hold one dumbbell overhead with both hands.",
+    "Brace your stomach and point your elbows forward.",
+    "Bend your elbows and lower it behind your neck.",
+    "Extend until your arms are straight."
+  ],
+  "comment": "Trains the long part of the triceps in a deep stretch. The elbows always want to drift apart. A little is fine, but pull them in when they start pointing sideways."
+}

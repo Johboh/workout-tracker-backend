@@ -1,0 +1,32 @@
+{
+  "id": "ez-bar-standing-triceps-extension",
+  "name": "EZ-Bar Standing Triceps Extension",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 10,
+  "similar": [
+    "dumbbell-standing-triceps-extension",
+    "overhead-cable-triceps-extension",
+    "barbell-standing-triceps-extension",
+    "barbell-incline-triceps-extension",
+    "dumbbell-seated-triceps-extension",
+    "machine-overhead-triceps-extension"
+  ],
+  "steps": [
+    "Stand with the angled bar overhead, hands on the inner bends.",
+    "Keep your elbows pointing forward and close to your head.",
+    "Lower the bar behind your neck until your forearms meet your upper arms.",
+    "Extend to straight arms."
+  ],
+  "comment": "Works the triceps in a stretched position with a comfortable grip. Squeeze your glutes to stop the lower back from arching when it gets heavy."
+}

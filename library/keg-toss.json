@@ -1,0 +1,36 @@
+{
+  "id": "keg-toss",
+  "name": "Keg Toss",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Quads",
+    "Trapezius",
+    "Front Deltoids",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "suggest": false,
+  "similar": [
+    "over-the-shoulder-ball-toss",
+    "medicine-ball-scoop-throw",
+    "medicine-ball-chest-pass"
+  ],
+  "steps": [
+    "Stand with your back to the bar or target and the keg between your feet, one hand at each end.",
+    "Swing it back between your legs.",
+    "Extend your hips explosively and swing it up in front of you.",
+    "Let go when it is above your head and step away as it goes over behind you."
+  ],
+  "comment": "A throw for height that comes from the hips. Long, relaxed arms fly further than bent ones. Check that nobody is behind you."
+}

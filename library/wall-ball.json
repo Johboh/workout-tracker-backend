@@ -1,0 +1,37 @@
+{
+  "id": "wall-ball",
+  "name": "Wall Ball",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Front Deltoids",
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "front-squat",
+    "thruster",
+    "kettlebell-thruster",
+    "devils-press",
+    "medicine-ball-slam",
+    "medicine-ball-rotational-throw"
+  ],
+  "steps": [
+    "Stand an arm's length from the wall, feet about shoulder-width apart, with the ball held under your chin.",
+    "Squat until your hips are below your knees, chest up and elbows under the ball.",
+    "Stand up fast, and use the speed to throw the ball at the target on the wall.",
+    "Catch it with soft arms on its way down, and sink straight into the next squat."
+  ],
+  "comment": "Squat and throw in one: tough on the legs and lungs, well known from Hyrox and CrossFit. Let the legs do the throwing and drop your arms for a moment while the ball is in the air. Standing too far from the wall makes you chase it."
+}

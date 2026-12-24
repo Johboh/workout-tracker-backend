@@ -1,0 +1,37 @@
+{
+  "id": "high-pull",
+  "name": "High Pull",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Trapezius",
+    "Front Deltoids",
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Glutes"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "barbell-upright-row",
+    "kettlebell-sumo-high-pull",
+    "cable-upright-row",
+    "dumbbell-upright-row",
+    "smith-machine-upright-row",
+    "clean-pull"
+  ],
+  "steps": [
+    "Stand holding the bar with your hands a bit wider than your shoulders and let it slide to just above your knees.",
+    "Drive your hips forward and stand up explosively.",
+    "Use the speed to pull the bar up to chest height, elbows high and out.",
+    "Let it down close to your body, bending your knees as it lands."
+  ],
+  "comment": "A mix of a jump and an upright row, for shoulders, upper back and hip power. The hips should start the bar. If the arms do most of the work, take weight off and move faster."
+}

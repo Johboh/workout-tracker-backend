@@ -1,0 +1,32 @@
+{
+  "id": "single-leg-heel-raise",
+  "name": "Single-Leg Heel Raise",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "heel-raise",
+    "seated-calf-raise",
+    "standing-calf-raise",
+    "single-leg-dumbbell-standing-calf-raise",
+    "donkey-calf-raise",
+    "eccentric-heel-drop"
+  ],
+  "steps": [
+    "Stand on one leg with a finger on the wall for balance.",
+    "Rise as high as you can on your toes.",
+    "Pause at the top.",
+    "Lower slowly, and change legs after the set."
+  ],
+  "comment": "A good test of calf strength: around 25 full ones is considered normal. A step gives more range. Compare your sides."
+}

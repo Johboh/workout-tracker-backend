@@ -1,0 +1,41 @@
+{
+  "id": "squat",
+  "name": "Squat",
+  "aliases": [
+    "Back Squat"
+  ],
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "front-squat",
+    "hack-squat-machine",
+    "smith-machine-squat",
+    "leg-press",
+    "sumo-squat",
+    "banded-squat"
+  ],
+  "steps": [
+    "Step under the bar and place it across the muscles of your upper back. Hands evenly on the bar, elbows down.",
+    "Lift it out of the rack, walk back a couple of short steps and stand about shoulder-width with your toes turned out a little.",
+    "Take a deep breath and tighten your whole trunk.",
+    "Bend your hips and knees together and go down between your legs, with your knees over your toes, until your thighs are at least level with the floor.",
+    "Drive up through the middle of your feet until you stand straight."
+  ],
+  "comment": "The classic for strong legs, and heavy work for the trunk as well. Heels that lift or knees that cave in usually mean that the weight or the depth is more than you control today. Set the rack's safety bars just below your lowest position."
+}

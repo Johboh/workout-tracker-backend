@@ -1,0 +1,37 @@
+{
+  "id": "squat-with-chains",
+  "name": "Squat with Chains",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Lower Back",
+    "Calves"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "squat",
+    "front-squat",
+    "smith-machine-squat",
+    "sumo-squat",
+    "banded-squat",
+    "box-squat"
+  ],
+  "steps": [
+    "Attach the chains so that part of each stays on the floor when you stand.",
+    "Take the bar out and wait for the chains to stop swinging.",
+    "Squat to your usual depth.",
+    "Stand up fast against the growing load."
+  ],
+  "comment": "Rewards speed out of the bottom and makes you work to the very top. The swinging chains also ask more of your balance."
+}

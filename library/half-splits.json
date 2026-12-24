@@ -1,0 +1,30 @@
+{
+  "id": "half-splits",
+  "name": "Half Splits",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "standing-hamstring-stretch",
+    "hurdler-stretch",
+    "foam-roll-hamstrings",
+    "seated-forward-fold",
+    "standing-forward-fold",
+    "wide-leg-seated-forward-fold"
+  ],
+  "steps": [
+    "Kneel on one knee and stretch the other leg out in front of you, heel on the floor.",
+    "Put your hands on the floor beside it.",
+    "Move your hips back over the kneeling knee and pull the toes towards you.",
+    "Lean forward with a long back and hold for 30 seconds. Change legs."
+  ],
+  "comment": "Stretches the hamstrings with full control over how much. Lead with the chest. Bending the front knee slightly is fine."
+}

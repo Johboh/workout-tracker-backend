@@ -1,0 +1,34 @@
+{
+  "id": "triceps-pushdown-with-bar",
+  "name": "Triceps Pushdown with Bar",
+  "aliases": [
+    "Triceps Pressdown"
+  ],
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "triceps-pushdown-with-rope",
+    "reverse-grip-triceps-pushdown",
+    "machine-triceps-extension",
+    "machine-triceps-press",
+    "crossbody-cable-triceps-extension",
+    "triceps-kickback"
+  ],
+  "steps": [
+    "Stand close to the high pulley with a short bar, palms down, elbows bent and by your sides.",
+    "Lean forward very slightly.",
+    "Push the bar down until your arms are straight.",
+    "Let it rise until your forearms are just above level."
+  ],
+  "comment": "The standard cable exercise for triceps, and an easy one to learn. The elbows are the hinge: if they travel back and forth, the shoulders are taking part."
+}

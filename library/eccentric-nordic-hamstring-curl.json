@@ -1,0 +1,31 @@
+{
+  "id": "eccentric-nordic-hamstring-curl",
+  "name": "Eccentric Nordic Hamstring Curl",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "nordic-hamstring-curl",
+    "lying-leg-curl",
+    "seated-leg-curl",
+    "bodyweight-leg-curl",
+    "stability-ball-leg-curl",
+    "standing-leg-curl"
+  ],
+  "steps": [
+    "Kneel with your ankles held firmly, body upright.",
+    "Lean forward as slowly as you can with straight hips.",
+    "Catch yourself with your hands when you can't hold any longer.",
+    "Push off with your hands back to kneeling."
+  ],
+  "comment": "Just the lowering, which is the part that protects against injuries. Fight all the way to the floor. Start with two sets of five and expect sore legs."
+}

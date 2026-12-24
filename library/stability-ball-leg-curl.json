@@ -1,0 +1,36 @@
+{
+  "id": "stability-ball-leg-curl",
+  "name": "Stability Ball Leg Curl",
+  "aliases": [
+    "Swiss Ball Leg Curl"
+  ],
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "bodyweight-leg-curl",
+    "lying-leg-curl",
+    "seated-leg-curl",
+    "slider-leg-curl",
+    "nordic-hamstring-curl",
+    "eccentric-nordic-hamstring-curl"
+  ],
+  "steps": [
+    "Lie on your back with your heels on a big exercise ball and your arms on the floor.",
+    "Lift your hips so your body is straight.",
+    "Roll the ball towards you by bending your knees.",
+    "Roll it out again with your hips still up."
+  ],
+  "comment": "Hamstrings plus balance. The hips rise a little as the ball comes in. When it gets easy, do it with one leg."
+}

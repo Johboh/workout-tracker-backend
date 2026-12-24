@@ -1,0 +1,31 @@
+{
+  "id": "band-horizontal-wood-chop",
+  "name": "Band Horizontal Wood Chop",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-horizontal-wood-chop",
+    "cable-high-to-low-wood-chop",
+    "band-high-to-low-wood-chop",
+    "band-low-to-high-wood-chop",
+    "cable-low-to-high-wood-chop",
+    "pallof-press"
+  ],
+  "steps": [
+    "Attach the band at chest height, stand sideways and hold it with both hands in front of your chest.",
+    "Step out until it is tight.",
+    "Turn your torso away from the anchor with nearly straight arms.",
+    "Resist on the way back. Do both sides."
+  ],
+  "comment": "Rotation for the obliques. The hips may follow a little, but the turn should come from the ribs. Move further away to make it harder."
+}

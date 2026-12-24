@@ -1,0 +1,35 @@
+{
+  "id": "monkey-bars",
+  "name": "Monkey Bars",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats",
+    "Forearm Flexors",
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Abs",
+    "Obliques",
+    "Rear Deltoids"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "rope-climb",
+    "towel-pull-up",
+    "arm-over-arm-pull"
+  ],
+  "steps": [
+    "Grip the first bar, one hand beside the other, and hang with your shoulders pulled slightly down.",
+    "Swing gently forward and reach for the next bar with one hand.",
+    "When the grip is firm, let go with the other hand and move it on, either to the same bar or past it to the next.",
+    "Keep an even rhythm to the end, then step or drop down softly with bent knees."
+  ],
+  "comment": "Trains grip, back and coordination all at once. Use the swing instead of fighting it: long stops with bent arms wear out the grip fast. Dry hands, or some chalk, help more than strength."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "smith-machine-shrug",
+  "name": "Smith Machine Shrug",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "barbell-shrug",
+    "dumbbell-shrug",
+    "cable-shrug",
+    "behind-the-back-barbell-shrug",
+    "barbell-kelso-shrug",
+    "dumbbell-kelso-shrug"
+  ],
+  "steps": [
+    "Set the bar at mid-thigh and grip it just outside your legs.",
+    "Unhook and stand straight with your shoulders low.",
+    "Lift them straight up towards your ears.",
+    "Hold for a second and lower fully."
+  ],
+  "comment": "Heavy shrugs without having to carry the bar out of a rack. Can be done with the bar behind you as well. The neck stays long and relaxed."
+}

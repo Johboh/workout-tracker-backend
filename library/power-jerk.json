@@ -1,0 +1,41 @@
+{
+  "id": "power-jerk",
+  "name": "Power Jerk",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids",
+    "Glutes",
+    "Quads",
+    "Adductors",
+    "Trapezius",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "push-press",
+    "jerk",
+    "split-jerk",
+    "squat-jerk",
+    "log-press",
+    "circus-dumbbell-press"
+  ],
+  "steps": [
+    "Hold the bar on your shoulders, feet at hip width and torso upright.",
+    "Dip a little by bending your knees.",
+    "Drive up hard, then drop into a slight bend while you punch your arms straight.",
+    "Land with both feet side by side and the bar locked overhead.",
+    "Straighten your legs."
+  ],
+  "comment": "A jerk without the split. It needs a more precise path, because you have little room for error forwards or back. Dip straight down, as if your back slid along a wall."
+}

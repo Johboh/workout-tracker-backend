@@ -1,0 +1,37 @@
+{
+  "id": "underhand-inverted-row",
+  "name": "Underhand Inverted Row",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats",
+    "Trapezius",
+    "Rear Deltoids"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "inverted-row",
+    "seated-machine-row",
+    "suspension-row",
+    "ring-row",
+    "towel-row"
+  ],
+  "steps": [
+    "Lie under a bar at waist height and grip it with your palms towards your face.",
+    "Straighten your body, heels on the floor.",
+    "Pull your lower chest to the bar with your elbows close.",
+    "Lower until your arms are straight."
+  ],
+  "comment": "A bodyweight row where the biceps get more to do. Bend your knees to make it easier or raise your feet to make it harder. The hips stay up."
+}

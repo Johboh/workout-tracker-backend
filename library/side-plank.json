@@ -1,0 +1,34 @@
+{
+  "id": "side-plank",
+  "name": "Side Plank",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Abs"
+  ],
+  "fields": [
+    "extraWeight",
+    "bodyweight",
+    "time"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "kneeling-side-plank",
+    "dynamic-side-plank",
+    "dumbbell-side-bend",
+    "side-jackknife",
+    "copenhagen-plank",
+    "barbell-side-bend"
+  ],
+  "steps": [
+    "Lie on your side and prop yourself on your forearm, elbow under your shoulder.",
+    "Put your feet on top of each other or one in front of the other.",
+    "Lift your hips until your body is straight.",
+    "Hold, then change sides."
+  ],
+  "comment": "A static exercise for the sides of the stomach and hips. Push up from the shoulder instead of hanging in it. Bent knees make it easier, a raised top leg harder."
+}

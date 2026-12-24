@@ -1,0 +1,35 @@
+{
+  "id": "barbell-lying-triceps-extension",
+  "name": "Barbell Lying Triceps Extension",
+  "aliases": [
+    "Skull Crusher"
+  ],
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "dumbbell-lying-triceps-extension",
+    "barbell-incline-triceps-extension",
+    "ez-bar-lying-triceps-extension",
+    "decline-ez-bar-triceps-extension",
+    "smith-machine-skull-crusher",
+    "band-skull-crusher"
+  ],
+  "steps": [
+    "Lie on a flat bench and hold the bar above your chest with straight arms, hands slightly closer than shoulder width.",
+    "Tilt your arms a little towards your head and keep your upper arms there for the whole set.",
+    "Bend only at the elbows and lower the bar to your forehead or just behind it.",
+    "Straighten your arms again by squeezing your triceps."
+  ],
+  "comment": "Works the triceps through a deep stretch, especially the part along the back of the arm. Keep the elbows pointing at the ceiling rather than flaring out. An angled (EZ) bar is often kinder to the wrists."
+}

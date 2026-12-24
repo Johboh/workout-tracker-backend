@@ -1,0 +1,31 @@
+{
+  "id": "it-band-stretch",
+  "name": "IT Band Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Abductors",
+    "Glutes"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "walking-leg-cradle",
+    "reclined-pigeon-stretch",
+    "pigeon-pose",
+    "figure-four-stretch",
+    "foam-roll-glutes",
+    "foam-roll-it-band"
+  ],
+  "steps": [
+    "Stand up and cross one leg behind the other.",
+    "Reach the arm on the side of the back leg over your head.",
+    "Lean away until the outside of your hip stretches.",
+    "Hold for 20 to 30 seconds and change sides."
+  ],
+  "comment": "For the outer hip and thigh, which often get tight from running. Hold on to a wall for balance, and push the hip out rather than leaning forward."
+}

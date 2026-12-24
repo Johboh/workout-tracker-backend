@@ -1,0 +1,39 @@
+{
+  "id": "pause-deadlift",
+  "name": "Pause Deadlift",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quads",
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "deadlift",
+    "pause-sumo-deadlift",
+    "banded-deadlift",
+    "clean-deadlift",
+    "deficit-deadlift",
+    "sumo-deadlift"
+  ],
+  "steps": [
+    "Set up for your ordinary deadlift.",
+    "Lift the bar and stop it just off the floor, or right below the knees.",
+    "Hold two or three seconds without your back or hips moving.",
+    "Finish the lift and lower as usual."
+  ],
+  "comment": "Teaches you to stay in position over the bar and strengthens the back. Use roughly 60 to 75 percent of your best. If your hips rise in the pause, it is too heavy."
+}

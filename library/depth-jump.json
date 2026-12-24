@@ -1,0 +1,33 @@
+{
+  "id": "depth-jump",
+  "name": "Depth Jump",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes",
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "jump-squat",
+    "box-jump",
+    "broad-jump-to-box-jump",
+    "star-jump",
+    "tuck-jump",
+    "jump-lunge"
+  ],
+  "steps": [
+    "Stand on a low box, about 30 cm to begin with.",
+    "Step off, don't jump.",
+    "The moment your feet touch the floor, bounce up with full force.",
+    "Land softly and walk back for the next."
+  ],
+  "comment": "Trains the legs to turn a landing into a take-off. The time on the ground is the whole point: if you sink deep first, the box is too high. Few jumps, long rests."
+}

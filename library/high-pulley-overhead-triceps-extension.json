@@ -1,0 +1,31 @@
+{
+  "id": "high-pulley-overhead-triceps-extension",
+  "name": "High-Pulley Overhead Triceps Extension",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "overhead-cable-triceps-extension",
+    "dumbbell-standing-triceps-extension",
+    "machine-overhead-triceps-extension",
+    "barbell-incline-triceps-extension",
+    "barbell-standing-triceps-extension",
+    "dumbbell-seated-triceps-extension"
+  ],
+  "steps": [
+    "Fasten a rope to the high pulley, turn away from it and lean forward in a split stance.",
+    "Hold the rope beside your head with bent elbows.",
+    "Straighten your arms forward in the direction you are leaning.",
+    "Return until your forearms touch your biceps."
+  ],
+  "comment": "The lean puts the cable in line with your arms and takes stress off the back. Your body should be still as a plank. Only the elbows open and close."
+}

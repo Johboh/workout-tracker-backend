@@ -1,0 +1,31 @@
+{
+  "id": "cable-horizontal-wood-chop",
+  "name": "Cable Horizontal Wood Chop",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-high-to-low-wood-chop",
+    "band-horizontal-wood-chop",
+    "cable-low-to-high-wood-chop",
+    "band-high-to-low-wood-chop",
+    "band-low-to-high-wood-chop",
+    "pallof-press"
+  ],
+  "steps": [
+    "Put the pulley at chest height and stand sideways to the machine, a step away.",
+    "Hold the handle with both hands, arms almost straight in front of you.",
+    "Rotate your torso away from the machine, with your arms following.",
+    "Return slowly without letting the weight pull you round. Do both sides."
+  ],
+  "comment": "A pure rotation for the obliques. Keep the hands in front of your breastbone; when the arms move ahead of the chest, the shoulders are doing the job."
+}

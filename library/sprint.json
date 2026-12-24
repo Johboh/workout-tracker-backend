@@ -1,0 +1,36 @@
+{
+  "id": "sprint",
+  "name": "Sprint",
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes",
+    "Quads",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hip flexor"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hill-sprint",
+    "running",
+    "treadmill-running",
+    "shuttle-run",
+    "zigzag-run"
+  ],
+  "steps": [
+    "Jog for ten minutes and do a few runs with rising speed.",
+    "Lean forward and push off hard.",
+    "Rise gradually and run tall with relaxed shoulders.",
+    "Let the speed fade out over a good distance. Rest properly before the next."
+  ],
+  "comment": "Full speed takes full rest, so think minutes rather than seconds between runs. Cold hamstrings and sprints don't mix: never skip the warm-up."
+}

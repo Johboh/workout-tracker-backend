@@ -1,0 +1,33 @@
+{
+  "id": "dumbbell-shrug",
+  "name": "Dumbbell Shrug",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "barbell-shrug",
+    "dumbbell-kelso-shrug",
+    "cable-shrug",
+    "smith-machine-shrug",
+    "behind-the-back-barbell-shrug",
+    "barbell-kelso-shrug"
+  ],
+  "steps": [
+    "Stand with a dumbbell in each hand at your sides.",
+    "Let your shoulders sink as low as they go.",
+    "Pull them straight up towards your ears.",
+    "Hold for a second and lower slowly."
+  ],
+  "comment": "With the weights beside you instead of in front, the shoulders can move freely. A longer hold at the top does more than another five kilos lifted halfway."
+}

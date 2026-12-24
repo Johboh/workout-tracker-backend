@@ -1,0 +1,29 @@
+{
+  "id": "cable-hip-adduction",
+  "name": "Cable Hip Adduction",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "hip-adduction-machine",
+    "band-hip-adduction",
+    "dynamic-copenhagen-plank",
+    "copenhagen-plank"
+  ],
+  "steps": [
+    "Fasten a cuff around the ankle closest to the machine and connect it to the low pulley.",
+    "Step out so the cable pulls that leg to the side, and hold on to something.",
+    "Pull the leg in and slightly across in front of the other.",
+    "Let it out again slowly."
+  ],
+  "comment": "For the inner thighs. Standing on one leg takes balance, so keep a firm hold and your hips level. Start light, since these muscles strain easily."
+}

@@ -1,0 +1,39 @@
+{
+  "id": "banded-deadlift",
+  "name": "Banded Deadlift",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quads",
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "deadlift",
+    "clean-deadlift",
+    "deficit-deadlift",
+    "pause-deadlift",
+    "sumo-deadlift",
+    "deadlift-with-chains"
+  ],
+  "steps": [
+    "Lay a band over the bar on each side and anchor it, or stand on it.",
+    "Take your normal deadlift position and pull out the slack.",
+    "Lift the bar and speed up as the band tightens.",
+    "Lock your hips and lower with control, as the band wants to pull it down."
+  ],
+  "comment": "Trains the last part of the lift and teaches you to keep pushing. Start with thin bands and a weight you find easy."
+}

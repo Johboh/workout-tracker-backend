@@ -1,0 +1,32 @@
+{
+  "id": "heel-raise",
+  "name": "Heel Raise",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "seated-calf-raise",
+    "standing-calf-raise",
+    "donkey-calf-raise",
+    "eccentric-heel-drop",
+    "single-leg-heel-raise",
+    "barbell-seated-calf-raise"
+  ],
+  "steps": [
+    "Stand with your feet at hip width, fingertips against a wall.",
+    "Rise up on your toes as high as you can.",
+    "Hold for a second.",
+    "Lower your heels slowly."
+  ],
+  "comment": "Calf training on flat ground, anywhere. When you can do 25 easily, switch to one leg or stand on a step for more range."
+}

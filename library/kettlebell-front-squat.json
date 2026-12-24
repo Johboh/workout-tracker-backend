@@ -1,0 +1,36 @@
+{
+  "id": "kettlebell-front-squat",
+  "name": "Kettlebell Front Squat",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "goblet-squat",
+    "dumbbell-goblet-squat",
+    "front-squat",
+    "landmine-squat",
+    "overhead-squat",
+    "air-squat"
+  ],
+  "steps": [
+    "Hold one or two kettlebells at your chest with your elbows close to your ribs.",
+    "Stand at about shoulder width, toes slightly out.",
+    "Squat between your knees with your chest up.",
+    "Push up through your whole foot."
+  ],
+  "comment": "Trains the legs with an upright torso and gives the stomach plenty to do. With only one kettlebell, resist leaning, and change side between sets."
+}

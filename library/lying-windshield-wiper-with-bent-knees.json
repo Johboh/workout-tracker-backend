@@ -1,0 +1,33 @@
+{
+  "id": "lying-windshield-wiper-with-bent-knees",
+  "name": "Lying Windshield Wiper with Bent Knees",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lying-windshield-wiper",
+    "heel-touches",
+    "oblique-crunch",
+    "oblique-sit-up",
+    "russian-twist",
+    "bicycle-crunch"
+  ],
+  "steps": [
+    "Lie face up, arms spread, your knees bent above your hips.",
+    "Press your shoulders down.",
+    "Let your knees sink to one side together.",
+    "Lift them back to the middle and go to the other side."
+  ],
+  "comment": "The milder wiper, also pleasant as a mobility exercise for the back. Move slowly and keep your knees together."
+}

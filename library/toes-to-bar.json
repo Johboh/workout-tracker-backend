@@ -1,0 +1,35 @@
+{
+  "id": "toes-to-bar",
+  "name": "Toes to Bar",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-knee-raise",
+    "hanging-leg-raise",
+    "lying-leg-raise",
+    "knees-to-elbows",
+    "hanging-pike",
+    "captains-chair-knee-raise"
+  ],
+  "steps": [
+    "Hang from the bar with straight arms.",
+    "Press down on it and lift your legs in front of you.",
+    "Bring your toes all the way up to touch the bar.",
+    "Lower with control."
+  ],
+  "comment": "A full-range stomach exercise that needs supple hamstrings too. Bent knees at the start are fine. The swinging version is quicker but should come after the strict one."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "machine-shoulder-press",
+  "name": "Machine Shoulder Press",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-shoulder-press",
+    "overhead-press",
+    "seated-smith-machine-shoulder-press",
+    "handstand-push-up",
+    "cable-shoulder-press",
+    "seated-dumbbell-shoulder-press"
+  ],
+  "steps": [
+    "Set the seat so the handles start beside your shoulders.",
+    "Sit with your back against the pad and your feet flat.",
+    "Press up to straight arms.",
+    "Lower until your hands are level with your shoulders or ears."
+  ],
+  "comment": "Pressing overhead without balancing the weight, so it is easy to work hard safely. If there are two sets of handles, use whichever feels better on your shoulders."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "zigzag-run",
+  "name": "Zigzag Run",
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Quads",
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Adductors",
+    "Abductors"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "shuttle-run",
+    "running",
+    "hill-sprint",
+    "sprint",
+    "treadmill-running"
+  ],
+  "steps": [
+    "Set out cones in a zigzag, five to ten metres apart.",
+    "Sprint towards the first one.",
+    "Brake with short steps, sink low and push off with the outer foot.",
+    "Accelerate to the next and continue to the end."
+  ],
+  "comment": "Speed with changes of direction, for football, handball and similar sports. The knee stays over the foot in the turn. Warm up well and rest fully between runs."
+}

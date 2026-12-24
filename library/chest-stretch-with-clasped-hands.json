@@ -1,0 +1,31 @@
+{
+  "id": "chest-stretch-with-clasped-hands",
+  "name": "Chest Stretch with Clasped Hands",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Front Deltoids",
+    "Chest"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "doorway-stretch",
+    "lying-chest-stretch",
+    "wall-chest-stretch",
+    "standing-biceps-stretch",
+    "camel-pose",
+    "behind-the-back-elbow-hold"
+  ],
+  "steps": [
+    "Stand straight and lace your fingers together behind your back.",
+    "Straighten your arms and pull your shoulders back.",
+    "Lift your hands away from your body until your chest stretches.",
+    "Breathe calmly for 20 to 30 seconds."
+  ],
+  "comment": "A handy break from the desk, for chest and front shoulders. Can't reach? Hold a towel between your hands."
+}

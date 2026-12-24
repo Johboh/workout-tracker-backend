@@ -1,0 +1,40 @@
+{
+  "id": "frame-carry",
+  "name": "Frame Carry",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Forearm Flexors",
+    "Trapezius",
+    "Obliques",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Lats",
+    "Quads",
+    "Abs",
+    "Lower Back",
+    "Calves"
+  ],
+  "fields": [
+    "weight",
+    "distanceM"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "farmers-walk",
+    "suitcase-carry",
+    "husafell-stone-carry",
+    "yoke-carry",
+    "sandbag-carry",
+    "conans-wheel"
+  ],
+  "steps": [
+    "Stand in the middle of the frame and grip the handles.",
+    "Lift it like a deadlift, with a flat back.",
+    "Walk with short, fast steps and a tight stomach.",
+    "Set it down with bent knees at the end."
+  ],
+  "comment": "A heavy walk with a frame around you, steadier than two separate weights. The grip is usually what ends it. Find the balance point before you go."
+}

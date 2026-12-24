@@ -1,0 +1,37 @@
+{
+  "id": "kettlebell-stiff-legged-deadlift",
+  "name": "Kettlebell Stiff-Legged Deadlift",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "romanian-deadlift",
+    "dumbbell-romanian-deadlift",
+    "stiff-legged-deadlift",
+    "cable-romanian-deadlift",
+    "smith-machine-romanian-deadlift",
+    "deadlift"
+  ],
+  "steps": [
+    "Stand with one or two kettlebells in front of your thighs and your knees almost straight.",
+    "Push your hips back and lower the weight along your legs.",
+    "Stop when the back of your thighs is tight, back flat.",
+    "Come up by squeezing your glutes."
+  ],
+  "comment": "A deep stretch under load for the hamstrings. How far down you go is up to your flexibility, not the floor."
+}

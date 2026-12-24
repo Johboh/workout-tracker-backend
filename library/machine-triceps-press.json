@@ -1,0 +1,31 @@
+{
+  "id": "machine-triceps-press",
+  "name": "Machine Triceps Press",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "triceps-pushdown-with-bar",
+    "triceps-pushdown-with-rope",
+    "machine-triceps-extension",
+    "reverse-grip-triceps-pushdown",
+    "triceps-kickback",
+    "crossbody-cable-triceps-extension"
+  ],
+  "steps": [
+    "Sit upright with the handles beside your hips and your elbows bent behind you.",
+    "Lock yourself in under the belt or pads if there are any.",
+    "Press the handles down until your arms are straight.",
+    "Let them come up until your elbows are bent to about a right angle."
+  ],
+  "comment": "A seated dip with adjustable weight. Good for heavy triceps work without loading sore shoulders too deeply. Keep your shoulders down when you press."
+}

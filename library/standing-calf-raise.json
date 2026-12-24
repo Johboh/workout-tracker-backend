@@ -1,0 +1,31 @@
+{
+  "id": "standing-calf-raise",
+  "name": "Standing Calf Raise",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "seated-calf-raise",
+    "leg-press-calf-raise",
+    "smith-machine-calf-raise",
+    "barbell-standing-calf-raise",
+    "barbell-seated-calf-raise",
+    "donkey-calf-raise"
+  ],
+  "steps": [
+    "Stand with your shoulders under the pads and the balls of your feet on the edge of the platform.",
+    "Straighten your legs to lift the weight.",
+    "Sink your heels as low as they go.",
+    "Rise up on your toes as high as you can and pause."
+  ],
+  "comment": "The main heavy exercise for the big calf muscle, which works best with straight knees. A second at the bottom kills the bounce and makes every plate count."
+}

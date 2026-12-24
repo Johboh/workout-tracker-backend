@@ -1,0 +1,38 @@
+{
+  "id": "air-squat",
+  "name": "Air Squat",
+  "aliases": [
+    "Bodyweight Squat"
+  ],
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "goblet-squat",
+    "chair-squat",
+    "jump-squat",
+    "dumbbell-goblet-squat",
+    "belt-squat",
+    "landmine-squat"
+  ],
+  "steps": [
+    "Stand at shoulder width with your toes turned slightly out.",
+    "Bend hips and knees together, arms coming forward for balance.",
+    "Go down until your hips are lower than your knees, or as deep as you can with your heels down.",
+    "Stand up all the way."
+  ],
+  "comment": "The squat with nothing but yourself. Good for learning, for warming up and for long sets. Let the knees follow the direction of the toes."
+}

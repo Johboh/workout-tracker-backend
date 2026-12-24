@@ -1,0 +1,33 @@
+{
+  "id": "wall-walk",
+  "name": "Wall Walk",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Triceps",
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "handstand-push-up",
+    "overhead-press",
+    "pike-push-up",
+    "frog-stand"
+  ],
+  "steps": [
+    "Lie on your stomach with your feet against a wall and your hands beside your chest.",
+    "Push up and walk your feet up the wall.",
+    "Move your hands closer to it at the same time, as far as you dare.",
+    "Walk back out slowly to the floor."
+  ],
+  "comment": "Shoulder strength and a safe way towards the handstand. Your stomach should be tight so the back doesn't hang. Going halfway up is a fine start."
+}

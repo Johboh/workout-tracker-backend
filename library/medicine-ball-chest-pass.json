@@ -1,0 +1,34 @@
+{
+  "id": "medicine-ball-chest-pass",
+  "name": "Medicine Ball Chest Pass",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-chest-press",
+    "machine-chest-press",
+    "bench-press",
+    "push-up",
+    "lying-machine-chest-press",
+    "barbell-floor-press"
+  ],
+  "steps": [
+    "Hold the ball at your chest and stand facing a wall or a partner.",
+    "Bend your knees a little.",
+    "Push it away explosively until your arms are straight.",
+    "Catch it and bring it back to your chest."
+  ],
+  "comment": "Quick power for chest and triceps. The ball should be light enough to fly fast, two to five kilos for most people. Stand close enough to catch the rebound."
+}

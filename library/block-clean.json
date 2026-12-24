@@ -1,0 +1,41 @@
+{
+  "id": "block-clean",
+  "name": "Block Clean",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Quads",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Forearm Flexors",
+    "Trapezius",
+    "Hamstrings",
+    "Calves"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "clean",
+    "hang-clean",
+    "clean-and-jerk",
+    "clean-pull",
+    "power-clean",
+    "muscle-clean"
+  ],
+  "steps": [
+    "Set the bar on blocks at about the height of your knees. Stand over it with hands just outside your legs, back flat and shoulders over the bar.",
+    "Push through the floor and keep the bar close to your thighs.",
+    "Jump upwards and shrug hard when your hips and knees straighten.",
+    "Pull yourself under the bar and receive it across your shoulders in a full front squat, elbows high.",
+    "Stand up."
+  ],
+  "comment": "The blocks take away the first part of the pull, so you can practise the fast part and the catch. Reset on the blocks before every rep instead of bouncing off them."
+}

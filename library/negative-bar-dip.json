@@ -1,0 +1,34 @@
+{
+  "id": "negative-bar-dip",
+  "name": "Negative Bar Dip",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids",
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "bar-dip",
+    "straight-bar-dip",
+    "ring-dip",
+    "assisted-dip",
+    "bench-dip",
+    "machine-triceps-press"
+  ],
+  "steps": [
+    "Step or jump up so you are on straight arms on the parallel bars.",
+    "Lift your feet and lean forward slightly.",
+    "Lower yourself as slowly as you can, five seconds or longer.",
+    "Put your feet down and step up again."
+  ],
+  "comment": "Only the way down, which you can manage before you can press up. Three to five slow ones per set are enough, as they cause a good deal of soreness."
+}

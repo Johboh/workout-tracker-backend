@@ -1,0 +1,39 @@
+{
+  "id": "trap-bar-jump",
+  "name": "Trap Bar Jump",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Forearm Flexors",
+    "Trapezius"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "jump-squat",
+    "box-jump",
+    "broad-jump-to-box-jump",
+    "lateral-box-jump",
+    "jump-lunge",
+    "star-jump"
+  ],
+  "steps": [
+    "Stand inside a lightly loaded frame and lift it to straight arms.",
+    "Dip quickly into a quarter squat.",
+    "Jump as high as you can with the bar hanging still in your hands.",
+    "Land softly with bent knees and reset before the next one."
+  ],
+  "comment": "Trains explosive legs without the technique of the Olympic lifts. The jump should be nearly as high as without weight; if it isn't, unload. Few reps and long rests."
+}

@@ -1,0 +1,39 @@
+{
+  "id": "jumping-muscle-up",
+  "name": "Jumping Muscle-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Triceps",
+    "Chest",
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids",
+    "Rotator Cuff",
+    "Forearm Flexors",
+    "Rear Deltoids",
+    "Biceps"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "bar-muscle-up",
+    "ring-muscle-up",
+    "banded-muscle-up",
+    "chest-to-bar-pull-up",
+    "straight-bar-dip"
+  ],
+  "steps": [
+    "Stand on a box so the bar or rings are at about head height.",
+    "Hold on, bend your knees and jump.",
+    "Use the jump to pull yourself up, and lean your chest over.",
+    "Press to straight arms.",
+    "Lower yourself slowly down to the box."
+  ],
+  "comment": "Lets you practise the turn of the muscle-up with help from your legs. Use as little jump as you can get away with, and take time on the way down."
+}

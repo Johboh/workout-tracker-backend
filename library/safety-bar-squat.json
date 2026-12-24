@@ -1,0 +1,37 @@
+{
+  "id": "safety-bar-squat",
+  "name": "Safety Bar Squat",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "front-squat",
+    "squat",
+    "overhead-squat",
+    "goblet-squat",
+    "dumbbell-goblet-squat",
+    "smith-machine-squat"
+  ],
+  "steps": [
+    "Place the padded yoke on your shoulders and hold the handles in front of you.",
+    "Unrack, step back and stand at shoulder width.",
+    "Squat down with your chest up; the bar will try to tip you forward.",
+    "Drive up, pushing your upper back into the pads."
+  ],
+  "comment": "A squat that spares shoulders and elbows, and works the upper back hard. It feels like something between a front and a back squat. Don't push up on the handles to cheat your chest upright."
+}

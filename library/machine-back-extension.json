@@ -1,0 +1,32 @@
+{
+  "id": "machine-back-extension",
+  "name": "Machine Back Extension",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Lower Back",
+    "Glutes"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "back-extension",
+    "bird-dog",
+    "superman-raise",
+    "reverse-hyperextension",
+    "good-morning",
+    "floor-back-extension"
+  ],
+  "steps": [
+    "Sit in the machine with the pad across your upper back and your feet on the support.",
+    "Cross your arms or hold the handles.",
+    "Push back against the pad until your body is straight or slightly past.",
+    "Come forward slowly."
+  ],
+  "comment": "An easy way to load the lower back in small steps. Move calmly, without throwing yourself backwards. Start light even if you deadlift a lot."
+}

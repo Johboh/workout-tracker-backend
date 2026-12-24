@@ -1,0 +1,31 @@
+{
+  "id": "sphinx-pose",
+  "name": "Sphinx Pose",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hip flexor",
+    "Abs"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "cobra-pose",
+    "wheel-pose",
+    "camel-pose",
+    "cat-cow",
+    "puppy-pose",
+    "childs-pose"
+  ],
+  "steps": [
+    "Lie on your stomach and rest on your forearms, elbows under your shoulders.",
+    "Let your hips and legs be heavy.",
+    "Lift your chest and push the floor lightly away.",
+    "Breathe slowly for 30 seconds to a minute."
+  ],
+  "comment": "A mild arch for the back that lengthens stomach and hips. Gentler than the cobra. Move your elbows forward if your lower back feels pinched."
+}

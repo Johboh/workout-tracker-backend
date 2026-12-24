@@ -1,0 +1,34 @@
+{
+  "id": "seated-smith-machine-shoulder-press",
+  "name": "Seated Smith Machine Shoulder Press",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "machine-shoulder-press",
+    "dumbbell-shoulder-press",
+    "overhead-press",
+    "handstand-push-up",
+    "seated-dumbbell-shoulder-press",
+    "cable-shoulder-press"
+  ],
+  "steps": [
+    "Place a bench with an upright back so the bar comes down just in front of your face.",
+    "Grip slightly wider than your shoulders and turn the bar to unhook it.",
+    "Lower to chin or collarbone height.",
+    "Press up until your arms are straight."
+  ],
+  "comment": "The rails keep the bar on track, so all your effort goes into pressing. A bench too far forward forces you to lean. Set the stops at chin height when alone."
+}

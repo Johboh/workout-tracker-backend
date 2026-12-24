@@ -1,0 +1,32 @@
+{
+  "id": "plate-front-raise",
+  "name": "Plate Front Raise",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-front-raise",
+    "barbell-front-raise",
+    "front-hold",
+    "cable-front-raise",
+    "lu-raise"
+  ],
+  "steps": [
+    "Hold a weight plate at the sides, in front of your thighs.",
+    "Bend your elbows a little.",
+    "Raise it to eye level.",
+    "Lower slowly."
+  ],
+  "comment": "A front raise with palms facing each other, which is easy on the shoulders. Slow reps with ten kilos beat swinging with twenty."
+}

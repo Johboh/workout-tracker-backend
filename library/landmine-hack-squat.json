@@ -1,0 +1,34 @@
+{
+  "id": "landmine-hack-squat",
+  "name": "Landmine Hack Squat",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hack-squat-machine",
+    "smith-machine-squat",
+    "leg-press",
+    "belt-squat",
+    "pendulum-squat",
+    "v-squat"
+  ],
+  "steps": [
+    "Turn your back to the loaded end of the bar and rest it on one shoulder, or hold a V-handle under it.",
+    "Step your feet forward and lean back into the weight.",
+    "Squat down with your back straight.",
+    "Push up through your feet."
+  ],
+  "comment": "Imitates the hack squat machine using a bar in a corner. The lean makes it all about the thighs. Swap shoulder between sets."
+}

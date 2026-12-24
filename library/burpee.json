@@ -1,0 +1,37 @@
+{
+  "id": "burpee",
+  "name": "Burpee",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Chest",
+    "Quads",
+    "Front Deltoids",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Triceps",
+    "Abs",
+    "Calves"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "burpee-broad-jump",
+    "burpee-over-bar",
+    "devils-press",
+    "mountain-climbers"
+  ],
+  "steps": [
+    "From standing, put your hands on the floor and jump your feet back.",
+    "Lower your chest to the floor.",
+    "Push up and jump your feet in under you.",
+    "Jump straight up with your hands over your head."
+  ],
+  "comment": "The classic for getting the pulse up without equipment. Find a pace you can keep up. Stepping instead of jumping the feet is a good easier version."
+}

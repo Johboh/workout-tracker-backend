@@ -1,0 +1,34 @@
+{
+  "id": "hollow-body-crunch",
+  "name": "Hollow Body Crunch",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "l-sit-hold",
+    "flutter-kicks",
+    "v-sit-hold",
+    "hollow-hold",
+    "crunch",
+    "sit-up"
+  ],
+  "steps": [
+    "Lie face up with no gap under your lower back, arms and legs stretched and slightly lifted.",
+    "Pull your knees and chest towards each other.",
+    "Reach your hands past your knees.",
+    "Open slowly to the stretched position without touching down."
+  ],
+  "comment": "Moves in and out of the hollow hold. The lower back is glued to the floor throughout. Hold your legs higher if it wants to come up."
+}

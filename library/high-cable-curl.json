@@ -1,0 +1,30 @@
+{
+  "id": "high-cable-curl",
+  "name": "High Cable Curl",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "cable-curl-with-bar",
+    "lying-cable-curl",
+    "overhead-cable-curl"
+  ],
+  "steps": [
+    "Set both pulleys at shoulder height or higher and stand in the middle with a handle in each hand.",
+    "Hold your arms straight out to the sides, palms up.",
+    "Curl both hands towards your ears without moving your upper arms.",
+    "Straighten your arms slowly."
+  ],
+  "comment": "The double biceps pose with resistance. Good at the end of a session with light weight and a hard squeeze. Elbows that sink are a sign of too much weight."
+}

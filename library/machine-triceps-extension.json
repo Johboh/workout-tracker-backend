@@ -1,0 +1,31 @@
+{
+  "id": "machine-triceps-extension",
+  "name": "Machine Triceps Extension",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "triceps-pushdown-with-bar",
+    "triceps-pushdown-with-rope",
+    "machine-triceps-press",
+    "reverse-grip-triceps-pushdown",
+    "crossbody-cable-triceps-extension",
+    "triceps-kickback"
+  ],
+  "steps": [
+    "Rest the back of your upper arms on the pad with your elbows at the turning point.",
+    "Hold the handles with bent arms.",
+    "Straighten your arms fully.",
+    "Return slowly until you feel a stretch."
+  ],
+  "comment": "An isolated triceps exercise where the pad does the stabilising. Both arms should finish together. Lean in slightly so the elbows don't lift."
+}

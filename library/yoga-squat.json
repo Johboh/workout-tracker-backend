@@ -1,0 +1,32 @@
+{
+  "id": "yoga-squat",
+  "name": "Yoga Squat",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Adductors",
+    "Glutes",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hip-circles",
+    "90-90-hip-switch",
+    "groiners",
+    "90-90-get-up",
+    "butterfly-pose",
+    "worlds-greatest-stretch"
+  ],
+  "steps": [
+    "Stand a bit wider than your hips with your toes turned out.",
+    "Sink down as deep as you can.",
+    "Put your palms together and press your elbows against the inside of your knees.",
+    "Lift your chest and breathe for 30 seconds or longer."
+  ],
+  "comment": "Opens hips, inner thighs and ankles. Something under your heels, or a low block to sit on, makes it restful."
+}

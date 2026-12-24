@@ -1,0 +1,31 @@
+{
+  "id": "rope-lat-pulldown",
+  "name": "Rope Lat Pulldown",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rotator Cuff",
+    "Rear Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "straight-arm-lat-pulldown",
+    "machine-pullover",
+    "dumbbell-pullover"
+  ],
+  "steps": [
+    "Hang a rope on the high pulley, take a step back and lean forward with straight arms.",
+    "Grip the ends with your palms facing each other.",
+    "Pull the rope down to your thighs with almost straight arms, parting the ends at the bottom.",
+    "Return until your arms are stretched in front of your head."
+  ],
+  "comment": "A straight-arm pull for the lats without help from the biceps. The rope lets your hands go past your hips for a stronger squeeze."
+}

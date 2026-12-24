@@ -1,0 +1,28 @@
+{
+  "id": "wall-calf-stretch",
+  "name": "Wall Calf Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "seated-calf-stretch",
+    "foam-roll-calves",
+    "ankle-rolls",
+    "downward-dog"
+  ],
+  "steps": [
+    "Stand facing a wall with your hands on it, one foot in front of the other.",
+    "Straighten the back leg and press its heel down.",
+    "Lean forward until the calf stretches.",
+    "Hold for 30 seconds and change legs."
+  ],
+  "comment": "For the big calf muscle. Bend the back knee slightly and you reach the deeper one. Both feet point straight at the wall."
+}

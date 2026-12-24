@@ -1,0 +1,32 @@
+{
+  "id": "pallof-press",
+  "name": "Pallof Press",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Obliques",
+    "Abs"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-high-to-low-wood-chop",
+    "rotary-torso",
+    "landmine-rotation",
+    "cable-low-to-high-wood-chop",
+    "band-high-to-low-wood-chop",
+    "band-low-to-high-wood-chop"
+  ],
+  "steps": [
+    "Set the pulley at chest height and stand sideways to it, holding the handle against your breastbone with both hands.",
+    "Step out until the cable pulls you towards the machine, feet at shoulder width.",
+    "Press the handle straight out and hold it for one to three seconds.",
+    "Bring it back to your chest. Do both sides."
+  ],
+  "comment": "The stomach works by not moving: the cable tries to turn you, and you refuse. A step further out or a longer hold makes it harder."
+}

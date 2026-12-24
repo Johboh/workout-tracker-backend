@@ -1,0 +1,36 @@
+{
+  "id": "machine-chest-fly",
+  "name": "Machine Chest Fly",
+  "aliases": [
+    "Machine Fly"
+  ],
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-chest-fly",
+    "pec-deck",
+    "standing-cable-fly",
+    "cable-incline-chest-fly",
+    "dumbbell-incline-chest-fly",
+    "seated-cable-chest-fly"
+  ],
+  "steps": [
+    "Sit with your back against the pad and hold the handles with slightly bent elbows, hands at chest height.",
+    "Lift your chest and pull your shoulders back.",
+    "Bring the handles together in front of you.",
+    "Open slowly until your chest is stretched."
+  ],
+  "comment": "Isolates the chest along a fixed path. Even weight all the way makes it easy to get a good squeeze. Don't let the stack yank your arms back at the end."
+}

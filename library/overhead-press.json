@@ -1,0 +1,40 @@
+{
+  "id": "overhead-press",
+  "name": "Overhead Press",
+  "aliases": [
+    "OHP",
+    "Military Press"
+  ],
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "handstand-push-up",
+    "dumbbell-shoulder-press",
+    "machine-shoulder-press",
+    "seated-barbell-overhead-press",
+    "push-press",
+    "clean-grip-sots-press"
+  ],
+  "steps": [
+    "Hold the bar at the front of your shoulders, hands just outside them and forearms upright.",
+    "Stand with your feet hip-width apart. Tighten your stomach and your backside.",
+    "Move your head back slightly and press the bar straight up, close to your face.",
+    "When it has passed your forehead, bring your head forward again, and lock out with the bar above the middle of your feet.",
+    "Lower it to your shoulders with control."
+  ],
+  "comment": "A standing press that asks as much of the trunk as of the shoulders and triceps. Leaning back to get the bar up loads the lower back; tightening the backside prevents it. The legs stay still, otherwise it is a push press."
+}

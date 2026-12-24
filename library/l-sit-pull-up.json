@@ -1,0 +1,40 @@
+{
+  "id": "l-sit-pull-up",
+  "name": "L-sit Pull-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats",
+    "Hip flexor",
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Rotator Cuff",
+    "Forearm Flexors",
+    "Quads"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "l-sit-hold",
+    "pull-up",
+    "chin-up",
+    "hanging-l-sit",
+    "hanging-l-sit-with-tucked-knees",
+    "negative-pull-up"
+  ],
+  "steps": [
+    "Hang from the bar and raise your legs to hip height, knees locked.",
+    "Tighten your stomach to hold them there.",
+    "Pull yourself up until your chin is above the bar.",
+    "Lower with your legs still raised."
+  ],
+  "comment": "A strict pull-up and a stomach exercise together. No swing is possible. Bend your knees when your legs begin to drop."
+}

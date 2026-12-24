@@ -1,0 +1,31 @@
+{
+  "id": "shoulder-rolls",
+  "name": "Shoulder Rolls",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Front Deltoids",
+    "Middle Deltoids",
+    "Rear Deltoids",
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "arm-circles",
+    "shoulder-dislocates",
+    "wall-slides",
+    "band-pull-apart"
+  ],
+  "steps": [
+    "Stand or sit with relaxed arms.",
+    "Lift your shoulders towards your ears.",
+    "Roll them back and down in a circle.",
+    "Do about ten, then change direction."
+  ],
+  "comment": "Loosens the neck and shoulders between sets or at the desk. Big, slow circles. Let your arms hang like ropes."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "heel-touches",
+  "name": "Heel Touches",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lying-windshield-wiper",
+    "lying-windshield-wiper-with-bent-knees",
+    "oblique-crunch",
+    "oblique-sit-up",
+    "russian-twist",
+    "bicycle-crunch"
+  ],
+  "steps": [
+    "Lie down with your knees up and the soles of your feet flat, a bit apart.",
+    "Lift your head and shoulders slightly.",
+    "Reach along the floor and touch one heel with the hand on the same side.",
+    "Bend over to the other side and touch the other heel."
+  ],
+  "comment": "Simple and surprisingly tough on the sides after twenty reps. Move your feet further away if you reach too easily."
+}

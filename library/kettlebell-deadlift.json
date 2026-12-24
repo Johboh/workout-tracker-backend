@@ -1,0 +1,37 @@
+{
+  "id": "kettlebell-deadlift",
+  "name": "Kettlebell Deadlift",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Forearm Flexors",
+    "Hamstrings",
+    "Quads"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "deadlift",
+    "banded-deadlift",
+    "clean-deadlift",
+    "deficit-deadlift",
+    "dumbbell-deadlift",
+    "pause-deadlift"
+  ],
+  "steps": [
+    "Stand with the kettlebell between your ankles.",
+    "Push your hips back, bend your knees slightly and grip the handle with both hands.",
+    "Lift your chest so your back is flat.",
+    "Stand up by driving your hips forward, then lower it to the same spot."
+  ],
+  "comment": "The place to begin with kettlebells: it teaches the hip movement behind the swing and the clean. You should feel it in the glutes and thighs, not the lower back."
+}

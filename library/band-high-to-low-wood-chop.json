@@ -1,0 +1,33 @@
+{
+  "id": "band-high-to-low-wood-chop",
+  "name": "Band High-to-Low Wood Chop",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Abs"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-high-to-low-wood-chop",
+    "band-low-to-high-wood-chop",
+    "cable-low-to-high-wood-chop",
+    "band-horizontal-wood-chop",
+    "cable-horizontal-wood-chop",
+    "pallof-press"
+  ],
+  "steps": [
+    "Fasten the band above head height and stand sideways to it, feet wide.",
+    "Hold it with both hands up by your inner shoulder.",
+    "Pull down across your body to the outside of the far knee, turning your torso.",
+    "Go back up slowly. Do both sides."
+  ],
+  "comment": "Diagonal work for the sides of the stomach. Bend your knees as you come down. The band pulls hardest at the end, so slow down there rather than bounce."
+}

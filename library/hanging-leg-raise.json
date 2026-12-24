@@ -1,0 +1,35 @@
+{
+  "id": "hanging-leg-raise",
+  "name": "Hanging Leg Raise",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-knee-raise",
+    "lying-leg-raise",
+    "captains-chair-leg-raise",
+    "captains-chair-knee-raise",
+    "hanging-oblique-knee-raise",
+    "hanging-pike"
+  ],
+  "steps": [
+    "Take an overhand grip on a bar and hang with long arms, legs together and shoulders active.",
+    "Lift your legs in front of you with your knees as straight as you can manage.",
+    "Continue until they are at least level with the floor, and curl your hips up towards the bar if you can.",
+    "Take your time on the way down and come to rest without swinging."
+  ],
+  "comment": "A demanding exercise for the stomach and the front of the hips. Swinging makes it easier and does less for you. Bend your knees more when you can no longer control the way down."
+}

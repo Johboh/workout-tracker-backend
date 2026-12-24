@@ -1,0 +1,31 @@
+{
+  "id": "single-leg-seated-leg-curl",
+  "name": "Single-Leg Seated Leg Curl",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "seated-leg-curl",
+    "lying-leg-curl",
+    "single-leg-lying-leg-curl",
+    "standing-leg-curl",
+    "nordic-hamstring-curl",
+    "eccentric-nordic-hamstring-curl"
+  ],
+  "steps": [
+    "Sit with your knee at the turning point, one leg on top of the pad and the thigh support down.",
+    "Sit back against the rest.",
+    "Pull your heel down and under the seat.",
+    "Let the leg straighten slowly. Repeat with the other."
+  ],
+  "comment": "The seated version works the hamstrings from a stretched position, one at a time here. Pull your toes up for a stronger start."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "chest-to-bar-pull-up",
+  "name": "Chest-to-Bar Pull-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Rotator Cuff",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "pull-up",
+    "chin-up",
+    "negative-pull-up",
+    "ring-pull-up",
+    "neutral-grip-pull-up",
+    "lat-pulldown"
+  ],
+  "steps": [
+    "Hang from the bar with a grip slightly wider than your shoulders.",
+    "Pull hard and lean back a little.",
+    "Keep going until the bar meets your chest, below the collarbones.",
+    "Lower to straight arms."
+  ],
+  "comment": "A pull-up with a longer finish, which asks more from the upper back. Do them when you can manage around ten ordinary ones. Drive your elbows down behind you."
+}

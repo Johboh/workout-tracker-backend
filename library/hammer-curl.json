@@ -1,0 +1,33 @@
+{
+  "id": "hammer-curl",
+  "name": "Hammer Curl",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-curl",
+    "incline-dumbbell-curl",
+    "zottman-curl",
+    "barbell-curl",
+    "cable-curl-with-bar",
+    "incline-hammer-curl"
+  ],
+  "steps": [
+    "Stand with a dumbbell in each hand, palms facing your thighs.",
+    "Keep that grip and your elbows close to your body.",
+    "Curl up until your thumbs are near your shoulders.",
+    "Lower to straight arms."
+  ],
+  "comment": "The thumbs-up grip brings in more of the muscle below the biceps and the top of the forearm. You can usually go somewhat heavier than in a normal curl."
+}

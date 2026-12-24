@@ -1,0 +1,35 @@
+{
+  "id": "hanging-windshield-wiper",
+  "name": "Hanging Windshield Wiper",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Obliques",
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors",
+    "Hip flexor"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-knee-raise",
+    "hanging-leg-raise",
+    "hanging-oblique-knee-raise",
+    "lying-leg-raise",
+    "hanging-pike",
+    "knees-to-elbows"
+  ],
+  "steps": [
+    "Hang from the bar and lift your straight legs until your feet are near your hands.",
+    "Tighten your lats to hold your trunk almost level.",
+    "Lower your legs to one side in an arc.",
+    "Bring them up and over to the other side."
+  ],
+  "comment": "For those who already handle toes to bar with ease. Begin with bent knees and small arcs. Grip and lats hold you up while the obliques do the turning."
+}

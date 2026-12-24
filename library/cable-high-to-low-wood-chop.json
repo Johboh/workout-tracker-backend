@@ -1,0 +1,33 @@
+{
+  "id": "cable-high-to-low-wood-chop",
+  "name": "Cable High-to-Low Wood Chop",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Abs"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-low-to-high-wood-chop",
+    "band-high-to-low-wood-chop",
+    "band-low-to-high-wood-chop",
+    "cable-horizontal-wood-chop",
+    "pallof-press",
+    "band-horizontal-wood-chop"
+  ],
+  "steps": [
+    "Set the pulley high and stand with your side to it, feet wide.",
+    "Take the handle with both hands over your inner shoulder, arms nearly straight.",
+    "Turn your torso and pull diagonally down to the outside of the opposite knee.",
+    "Control it back up. Finish the reps, then face the other way."
+  ],
+  "comment": "For the sides of the stomach. The arms are only the link between the cable and the trunk. Let the back foot turn so the knee isn't twisted."
+}

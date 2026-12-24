@@ -1,0 +1,31 @@
+{
+  "id": "couch-stretch",
+  "name": "Couch Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hip flexor",
+    "Quads"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "kneeling-hip-flexor-stretch",
+    "kneeling-quad-stretch",
+    "lizard-pose",
+    "standing-quad-stretch",
+    "front-splits",
+    "heros-pose"
+  ],
+  "steps": [
+    "Kneel facing away from a couch or wall and move one knee close to it, with the shin pointing up along it.",
+    "Put your other foot in front of you.",
+    "Raise your upper body and squeeze the glute of the rear leg.",
+    "Hold for 30 to 60 seconds and change sides."
+  ],
+  "comment": "A strong stretch for the front of the thigh and hip, made for people who sit a lot. Move the knee away from the wall if it is too much."
+}

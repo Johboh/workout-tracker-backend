@@ -1,0 +1,33 @@
+{
+  "id": "banded-lateral-walk",
+  "name": "Banded Lateral Walk",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Abductors"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hip-abduction-machine",
+    "band-hip-abduction",
+    "seated-band-hip-abduction",
+    "banded-side-kick",
+    "cable-hip-abduction",
+    "clamshell"
+  ],
+  "steps": [
+    "Put a short band around your ankles, or above your knees for an easier version.",
+    "Bend your knees and hips slightly.",
+    "Step to the side, then follow with the other foot without letting the band go slack.",
+    "Take 10 to 20 steps and go back the other way."
+  ],
+  "comment": "Burns the outside of the hips and makes a fine warm-up for squats and running. Stay at the same height and don't let your feet drag or your knees fall in."
+}

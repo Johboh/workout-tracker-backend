@@ -1,0 +1,37 @@
+{
+  "id": "neutral-grip-pull-up",
+  "name": "Neutral-Grip Pull-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Rotator Cuff",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "pull-up",
+    "chin-up",
+    "negative-pull-up",
+    "ring-pull-up",
+    "close-grip-chin-up",
+    "chest-to-bar-pull-up"
+  ],
+  "steps": [
+    "Hang from two parallel handles with your palms facing each other.",
+    "Pull your shoulders down.",
+    "Pull up until your chin is above your hands.",
+    "Lower to straight arms."
+  ],
+  "comment": "The grip most shoulders and elbows like best. Somewhere between a pull-up and a chin-up in difficulty. Don't cut the bottom short."
+}

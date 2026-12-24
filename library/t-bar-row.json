@@ -1,0 +1,39 @@
+{
+  "id": "t-bar-row",
+  "name": "T-Bar Row",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Lats",
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "barbell-row",
+    "seated-machine-row",
+    "chest-supported-dumbbell-row",
+    "close-grip-seated-cable-row",
+    "pendlay-row",
+    "dumbbell-row"
+  ],
+  "steps": [
+    "Stand astride a bar that is fixed at one end, with a handle under it near the plates.",
+    "Bend forward with a flat back and soft knees.",
+    "Pull the handle to your stomach, elbows close.",
+    "Lower until your arms and upper back are stretched out."
+  ],
+  "comment": "A heavy row for the thickness of the back, a bit easier to keep steady than a free bar. Small plates give a longer pull. Let your legs hold still rather than pump the weight up."
+}

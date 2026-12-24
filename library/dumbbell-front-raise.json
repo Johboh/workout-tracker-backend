@@ -1,0 +1,32 @@
+{
+  "id": "dumbbell-front-raise",
+  "name": "Dumbbell Front Raise",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "barbell-front-raise",
+    "plate-front-raise",
+    "cable-front-raise",
+    "front-hold",
+    "lu-raise"
+  ],
+  "steps": [
+    "Stand with the dumbbells in front of your thighs, palms towards you.",
+    "Raise one or both with nearly straight arms.",
+    "Stop at shoulder height.",
+    "Lower slowly without letting them swing back past your legs."
+  ],
+  "comment": "Aims at the front of the shoulders. Turn the palms towards each other if you feel a pinch. If you press a lot already, one or two light sets do the job."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "truck-pull",
+  "name": "Truck Pull",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Hamstrings",
+    "Lats",
+    "Biceps"
+  ],
+  "fields": [
+    "weight",
+    "distanceM"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "sled-push",
+    "sled-pull",
+    "backward-sled-drag",
+    "arm-over-arm-pull"
+  ],
+  "steps": [
+    "Put on the harness, lean far forward and hold the rope if there is one.",
+    "Take short steps and push with your whole foot to get it rolling.",
+    "Stay low and keep a steady rhythm.",
+    "Continue to the line without stopping."
+  ],
+  "comment": "Strongman's best-known show event. The start decides it: patience until the wheels move, then never let them stop. Shoes with good grip are half the battle."
+}

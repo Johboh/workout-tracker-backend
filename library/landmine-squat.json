@@ -1,0 +1,36 @@
+{
+  "id": "landmine-squat",
+  "name": "Landmine Squat",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "goblet-squat",
+    "dumbbell-goblet-squat",
+    "front-squat",
+    "kettlebell-front-squat",
+    "overhead-squat",
+    "air-squat"
+  ],
+  "steps": [
+    "Hold the end of the bar at your chest with both hands.",
+    "Stand at shoulder width and lean slightly towards it.",
+    "Squat until your elbows reach your knees.",
+    "Stand up by pressing the floor away."
+  ],
+  "comment": "An easy squat on the back, since the bar leads you into the right position. You can go deep and upright. A good step after goblet squats."
+}

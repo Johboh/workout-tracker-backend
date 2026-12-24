@@ -1,0 +1,36 @@
+{
+  "id": "decline-dumbbell-fly",
+  "name": "Decline Dumbbell Fly",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "dumbbell-chest-fly",
+    "machine-chest-fly",
+    "standing-cable-fly",
+    "pec-deck",
+    "dumbbell-incline-chest-fly",
+    "cable-incline-chest-fly"
+  ],
+  "steps": [
+    "Lock your legs on a bench that slopes down and hold the dumbbells over your chest, palms facing in.",
+    "Soften your elbows and keep them like that.",
+    "Open your arms until your chest stretches.",
+    "Bring the dumbbells together in a wide arc."
+  ],
+  "comment": "Aims at the lower part of the chest. Have someone hand you the dumbbells, or start with them on your thighs, as getting into position is awkward."
+}

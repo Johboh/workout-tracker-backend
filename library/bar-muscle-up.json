@@ -1,0 +1,40 @@
+{
+  "id": "bar-muscle-up",
+  "name": "Bar Muscle-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats",
+    "Triceps",
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff",
+    "Front Deltoids"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "jumping-muscle-up",
+    "ring-muscle-up",
+    "banded-muscle-up",
+    "chest-to-bar-pull-up",
+    "straight-bar-dip"
+  ],
+  "steps": [
+    "Hang from a bar with an overhand grip, thumbs on the same side as your fingers if you prefer.",
+    "Swing slightly and pull explosively, aiming the bar at your lower chest or stomach.",
+    "When you are at the top, lean forward and roll your elbows over the bar.",
+    "Press yourself up to straight arms.",
+    "Lower with control into the next rep."
+  ],
+  "comment": "A pull-up and a dip joined by a quick turn. Strength in high pull-ups and deep dips comes first. If one elbow goes over before the other, train the pull more."
+}

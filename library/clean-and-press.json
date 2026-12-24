@@ -1,0 +1,42 @@
+{
+  "id": "clean-and-press",
+  "name": "Clean & Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids",
+    "Forearm Flexors",
+    "Adductors",
+    "Trapezius",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "clean-and-jerk",
+    "double-kettlebell-clean-and-press",
+    "thruster",
+    "double-kettlebell-clean-and-jerk",
+    "kettlebell-clean-and-press",
+    "kettlebell-clean-and-jerk"
+  ],
+  "steps": [
+    "Lift the bar from the floor close to your legs, back flat.",
+    "When it passes your knees, extend sharply and catch it on your shoulders with bent knees.",
+    "Stand tall and take a breath.",
+    "Press the bar overhead with straight legs until your arms lock.",
+    "Lower it to your shoulders, then to the floor."
+  ],
+  "comment": "One lift that covers most of the body. The press decides how much you can use, so the clean should feel easy. If you need a push from the legs to get it up, it is a push press."
+}

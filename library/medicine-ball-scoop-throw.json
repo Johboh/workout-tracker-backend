@@ -1,0 +1,36 @@
+{
+  "id": "medicine-ball-scoop-throw",
+  "name": "Medicine Ball Scoop Throw",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Lower Back",
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "kettlebell-swing",
+    "keg-toss",
+    "over-the-shoulder-ball-toss",
+    "cable-pull-through",
+    "kettlebell-snatch",
+    "kettlebell-clean"
+  ],
+  "steps": [
+    "Stand with the ball held low between your knees, hips back.",
+    "Keep your arms long.",
+    "Extend your hips and knees explosively and throw the ball up and forward, or backwards over your head.",
+    "Collect the ball and set up again before the next throw."
+  ],
+  "comment": "A simple way to train hip power without catching a bar. Use a light ball and throw it as far as you can, with plenty of room around you."
+}

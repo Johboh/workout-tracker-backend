@@ -1,0 +1,35 @@
+{
+  "id": "jumping-jacks",
+  "name": "Jumping Jacks",
+  "type": "mobility",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Middle Deltoids",
+    "Calves",
+    "Abductors",
+    "Adductors",
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "side-leg-swings",
+    "high-knees",
+    "walking-leg-cradle",
+    "carioca",
+    "floor-get-up",
+    "forward-leg-swings"
+  ],
+  "steps": [
+    "Start upright, feet together and arms down.",
+    "Jump your feet apart and swing your arms up over your head.",
+    "Jump back to the start.",
+    "Find a rhythm and go on."
+  ],
+  "comment": "The simplest way to get warm. Half a minute to a minute does it. Step from side to side instead if you want to avoid the jumps."
+}

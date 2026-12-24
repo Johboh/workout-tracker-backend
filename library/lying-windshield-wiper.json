@@ -1,0 +1,33 @@
+{
+  "id": "lying-windshield-wiper",
+  "name": "Lying Windshield Wiper",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lying-windshield-wiper-with-bent-knees",
+    "heel-touches",
+    "oblique-crunch",
+    "oblique-sit-up",
+    "russian-twist",
+    "bicycle-crunch"
+  ],
+  "steps": [
+    "Lie face up with your arms spread like wings and your straight legs pointing up.",
+    "Tighten your stomach.",
+    "Lower both legs to one side until just above the floor.",
+    "Bring them up and over to the other side."
+  ],
+  "comment": "Rotation for the sides of the stomach. Both shoulders stay on the floor; if one lifts, you have gone too far."
+}

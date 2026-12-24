@@ -1,0 +1,34 @@
+{
+  "id": "seated-kettlebell-press",
+  "name": "Seated Kettlebell Press",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "kettlebell-press",
+    "one-arm-dumbbell-press",
+    "kettlebell-push-press",
+    "kettlebell-seesaw-press",
+    "double-kettlebell-press",
+    "bottoms-up-kettlebell-press"
+  ],
+  "steps": [
+    "Sit on a bench or on the floor with one or two kettlebells at your chest.",
+    "Sit up tall and tighten your stomach.",
+    "Press until your arms are straight.",
+    "Lower to your chest with control."
+  ],
+  "comment": "Without the legs there is nowhere to borrow power from. On the floor it is even stricter, since there is nothing to lean on."
+}

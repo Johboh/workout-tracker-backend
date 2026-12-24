@@ -1,0 +1,31 @@
+{
+  "id": "walking-leg-cradle",
+  "name": "Walking Leg Cradle",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Abductors",
+    "Glutes"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "it-band-stretch",
+    "pigeon-pose",
+    "reclined-pigeon-stretch",
+    "figure-four-stretch",
+    "foam-roll-glutes",
+    "standing-knee-to-chest"
+  ],
+  "steps": [
+    "Stand on one leg and lift the other shin in front of you, one hand on the knee and one on the ankle.",
+    "Pull the shin up towards your chest, as if rocking a baby.",
+    "Rise tall on the standing leg for a second.",
+    "Let go, step forward and do the other leg."
+  ],
+  "comment": "A walking warm-up for the outside of the hips and the glutes. Lift the shin, not just the foot, so the knee isn't twisted."
+}

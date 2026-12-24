@@ -1,0 +1,35 @@
+{
+  "id": "pin-bench-press",
+  "name": "Pin Bench Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "bench-press",
+    "dumbbell-chest-press",
+    "machine-chest-press",
+    "pause-bench-press",
+    "bench-press-with-chains",
+    "feet-up-bench-press"
+  ],
+  "steps": [
+    "Set the safety pins so the bar rests just above your chest, or at the height where you usually stall.",
+    "Lie down and get tight underneath it.",
+    "Press the bar from the pins until your arms are straight.",
+    "Lower it onto the pins and let it settle before you go again."
+  ],
+  "comment": "Starts from a dead stop, which builds force at one exact height. Don't bounce the bar on the pins: it saves effort where you wanted the work, and wears on both bar and rack."
+}

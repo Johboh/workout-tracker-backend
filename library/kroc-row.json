@@ -1,0 +1,37 @@
+{
+  "id": "kroc-row",
+  "name": "Kroc Row",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Lats",
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-row",
+    "one-arm-cable-row",
+    "kettlebell-row",
+    "meadows-row",
+    "landmine-one-arm-row",
+    "smith-machine-one-arm-row"
+  ],
+  "steps": [
+    "Stand with one hand on a rack or bench and lean forward, a heavy dumbbell in the other.",
+    "Let the shoulder stretch at the bottom.",
+    "Row it up hard towards your hip, with a little help from the body.",
+    "Lower it without dropping, and keep going for a long set."
+  ],
+  "comment": "A heavy, high-rep one-arm row for upper back and grip, usually 15 reps or more. Some body movement is part of it, but the back should stay flat. Straps are allowed."
+}

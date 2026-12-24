@@ -1,0 +1,34 @@
+{
+  "id": "side-jackknife",
+  "name": "Side Jackknife",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "side-plank",
+    "kneeling-side-plank",
+    "bicycle-crunch",
+    "dynamic-side-plank",
+    "heel-touches",
+    "lying-windshield-wiper"
+  ],
+  "steps": [
+    "Lie on your side with your legs together, the lower arm on the floor and the upper hand behind your head.",
+    "Tighten your waist.",
+    "Lift your legs and your upper body towards each other.",
+    "Lower slowly. Change sides after the set."
+  ],
+  "comment": "A side crunch where both ends move. If it is too hard, keep the legs down and lift only the upper body."
+}

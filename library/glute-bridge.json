@@ -1,0 +1,35 @@
+{
+  "id": "glute-bridge",
+  "name": "Glute Bridge",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quads",
+    "Adductors"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "single-leg-hip-thrust",
+    "hip-thrust",
+    "barbell-glute-bridge",
+    "single-leg-glute-bridge",
+    "banded-glute-bridge",
+    "hip-thrust-machine"
+  ],
+  "steps": [
+    "Lie on your back with bent knees and your feet flat on the floor, close to your hips.",
+    "Tighten your stomach.",
+    "Push through your heels and lift your hips until knees, hips and shoulders line up.",
+    "Squeeze your glutes and lower."
+  ],
+  "comment": "The simplest way to train the glutes. If your hamstrings cramp, move your feet closer. Put a weight on your hips when 20 reps are easy."
+}

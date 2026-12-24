@@ -1,0 +1,34 @@
+{
+  "id": "smith-machine-reverse-grip-bench-press",
+  "name": "Smith Machine Reverse-Grip Bench Press",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "machine-chest-press",
+    "bench-press",
+    "smith-machine-bench-press",
+    "dumbbell-chest-press",
+    "reverse-grip-bench-press",
+    "lying-machine-chest-press"
+  ],
+  "steps": [
+    "Lie on a bench so the bar meets your chest low down, and take it with your palms towards your face.",
+    "Unhook with your thumbs around the bar.",
+    "Lower with your elbows close to your body.",
+    "Press up until your arms are straight."
+  ],
+  "comment": "The rails remove the biggest worry with this grip, that the bar rolls out of your hands. It favours the upper chest. Go light until your wrists get used to it."
+}

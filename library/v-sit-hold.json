@@ -1,0 +1,34 @@
+{
+  "id": "v-sit-hold",
+  "name": "V-sit Hold",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "l-sit-hold",
+    "hollow-hold",
+    "hanging-l-sit-with-tucked-knees",
+    "flutter-kicks",
+    "hollow-body-crunch",
+    "hanging-l-sit"
+  ],
+  "steps": [
+    "Sit on the floor and lean back slightly.",
+    "Lift your straight legs so your body forms a V.",
+    "Reach your arms towards your feet.",
+    "Hold, with a long back and open chest."
+  ],
+  "comment": "Balance on your backside while the stomach works. Bend your knees until you can keep your back straight. A short, tidy hold is worth more than a long slumped one."
+}

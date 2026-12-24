@@ -1,0 +1,36 @@
+{
+  "id": "star-jump",
+  "name": "Star Jump",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Abductors",
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "jump-squat",
+    "tuck-jump",
+    "broad-jump-to-box-jump",
+    "jump-lunge",
+    "lateral-box-jump",
+    "box-jump"
+  ],
+  "steps": [
+    "Squat down slightly with your arms in front of you.",
+    "Jump up as high as you can.",
+    "Throw your arms and legs out to the sides, like a star.",
+    "Bring them together and land softly."
+  ],
+  "comment": "A jumping jack with real power behind it. Works well in short intervals of ten to twenty seconds."
+}

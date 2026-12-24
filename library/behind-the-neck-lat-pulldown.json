@@ -1,0 +1,36 @@
+{
+  "id": "behind-the-neck-lat-pulldown",
+  "name": "Behind-the-Neck Lat Pulldown",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lat-pulldown",
+    "neutral-grip-lat-pulldown",
+    "reverse-grip-lat-pulldown",
+    "wide-grip-lat-pulldown",
+    "pull-up",
+    "machine-lat-pulldown"
+  ],
+  "steps": [
+    "Take the bar wide, palms forward, and lock your thighs in under the pads.",
+    "Lean slightly forward from the hips with a straight back.",
+    "Bring the bar down at the back of your head to around ear level.",
+    "Let it rise slowly until your arms are straight."
+  ],
+  "comment": "Trains the lats much like the front version but needs more from the shoulders. Don't push your head forward to make room. If it feels tight, pull to the chest instead."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "machine-lat-pulldown",
+  "name": "Machine Lat Pulldown",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lat-pulldown",
+    "close-grip-lat-pulldown",
+    "v-bar-lat-pulldown",
+    "pull-up",
+    "neutral-grip-lat-pulldown",
+    "reverse-grip-lat-pulldown"
+  ],
+  "steps": [
+    "Adjust the thigh pad and sit down with the handles in a wide grip.",
+    "Lift your chest and let your shoulders stretch up.",
+    "Pull the handles down beside your shoulders.",
+    "Let them rise slowly until your arms are straight."
+  ],
+  "comment": "The path is fixed, so you can concentrate on pulling with the back. Plate-loaded versions let each arm work alone. Drive the elbows down and in towards your ribs."
+}

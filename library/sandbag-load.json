@@ -1,0 +1,38 @@
+{
+  "id": "sandbag-load",
+  "name": "Sandbag Load",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quads",
+    "Biceps",
+    "Forearm Flexors",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "suggest": false,
+  "similar": [
+    "atlas-stone",
+    "keg-load",
+    "deadlift",
+    "over-the-shoulder-ball-toss",
+    "tire-flip"
+  ],
+  "steps": [
+    "Stand over the sandbag with your feet on both sides of it.",
+    "Dig your hands under and pull it tight to your body.",
+    "Lift it to your lap and get your arms further around it.",
+    "Stand up and roll it over the bar or onto the platform."
+  ],
+  "comment": "Strength for things without handles. The lap position is your friend: take a breath there. A rounded upper back is hard to avoid, so start light."
+}

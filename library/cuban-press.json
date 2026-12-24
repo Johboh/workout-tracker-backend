@@ -1,0 +1,36 @@
+{
+  "id": "cuban-press",
+  "name": "Cuban Press",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Middle Deltoids",
+    "Rear Deltoids",
+    "Trapezius",
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-shoulder-press",
+    "overhead-press",
+    "machine-shoulder-press",
+    "push-press",
+    "arnold-press",
+    "handstand-push-up"
+  ],
+  "steps": [
+    "Stand with light dumbbells in front of you and pull your elbows out and up to shoulder height, forearms hanging down.",
+    "Keep your elbows where they are and rotate your forearms up until they point at the ceiling.",
+    "Press overhead until your arms are straight.",
+    "Go back the same way, one part at a time."
+  ],
+  "comment": "Three movements in one for the shoulders and the small muscles that rotate them. Mostly used as a warm-up. The rotation is the weak link and decides the weight."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "cable-hip-abduction",
+  "name": "Cable Hip Abduction",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Abductors"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "hip-abduction-machine",
+    "band-hip-abduction",
+    "seated-band-hip-abduction",
+    "banded-side-kick",
+    "clamshell",
+    "banded-lateral-walk"
+  ],
+  "steps": [
+    "Put a cuff on your outer ankle, connected to the low pulley, and stand with your other side towards the machine.",
+    "Hold on for support and stand tall.",
+    "Lift the outer leg straight out to the side, toes pointing forward.",
+    "Lower it slowly until the feet meet."
+  ],
+  "comment": "Trains the side of the hip, which keeps you steady when you walk and run. The movement is small. Leaning over to lift higher only fools you."
+}

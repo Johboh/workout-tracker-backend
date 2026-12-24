@@ -1,0 +1,34 @@
+{
+  "id": "plank-with-leg-raise",
+  "name": "Plank with Leg Raise",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "extraWeight",
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "plank",
+    "hollow-hold",
+    "plank-with-shoulder-taps",
+    "kneeling-plank",
+    "dead-bug",
+    "mountain-climbers"
+  ],
+  "steps": [
+    "Hold a plank on your forearms with a tight stomach.",
+    "Lift one leg a few centimetres.",
+    "Hold for a second.",
+    "Put it down and lift the other."
+  ],
+  "comment": "With only three points on the floor the plank gets harder, and the glutes join in. Lift from the hip without arching your back."
+}

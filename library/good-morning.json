@@ -1,0 +1,36 @@
+{
+  "id": "good-morning",
+  "name": "Good Morning",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "romanian-deadlift",
+    "dumbbell-romanian-deadlift",
+    "band-good-morning",
+    "stiff-legged-deadlift",
+    "deadlift",
+    "reverse-hyperextension"
+  ],
+  "steps": [
+    "Stand with a light bar over your upper back and your feet at hip width.",
+    "Bend your knees slightly and keep them that way.",
+    "Push your hips straight back and lean forward with a flat back until you feel the stretch behind your thighs.",
+    "Bring your hips forward to stand up."
+  ],
+  "comment": "Builds the back of the thighs, the glutes and the lower back. The bar sits far from your hips, so a little weight feels like a lot. Add it in small steps."
+}

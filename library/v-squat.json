@@ -1,0 +1,36 @@
+{
+  "id": "v-squat",
+  "name": "V Squat",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "smith-machine-squat",
+    "reverse-v-squat",
+    "hack-squat-machine",
+    "leg-press",
+    "pendulum-squat",
+    "belt-squat"
+  ],
+  "steps": [
+    "Stand with your back against the pad and your shoulders under the supports, feet at shoulder width on the plate.",
+    "Release the lock and stand tall.",
+    "Bend hips and knees and sink as deep as you can with a flat back.",
+    "Push up through your heels and the balls of your feet."
+  ],
+  "comment": "The machine moves in an arc, so your hips travel back as in an ordinary squat. Kinder to the knees than a hack squat for many. High feet give more to the glutes."
+}

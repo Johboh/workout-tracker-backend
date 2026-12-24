@@ -1,0 +1,36 @@
+{
+  "id": "banded-hip-thrust",
+  "name": "Banded Hip Thrust",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Abductors",
+    "Quads"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "hip-thrust",
+    "glute-bridge",
+    "hip-thrust-machine",
+    "smith-machine-hip-thrust",
+    "barbell-glute-bridge",
+    "single-leg-hip-thrust"
+  ],
+  "steps": [
+    "Put a short band just above your knees and set up with your shoulders on the bench and the bar on your hips.",
+    "Push your knees out against the band until they are over your feet.",
+    "Lift your hips to full height, still pressing outwards.",
+    "Hold briefly and come down without letting your knees fall in."
+  ],
+  "comment": "The band adds work for the outside of the hips and stops the knees from caving. Use somewhat less weight than without it, so you can keep the pressure outwards."
+}

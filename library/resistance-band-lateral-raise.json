@@ -1,0 +1,33 @@
+{
+  "id": "resistance-band-lateral-raise",
+  "name": "Resistance Band Lateral Raise",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-lateral-raise",
+    "cable-lateral-raise",
+    "machine-lateral-raise",
+    "crucifix-hold",
+    "scaption",
+    "lu-raise"
+  ],
+  "steps": [
+    "Stand on the band with one or both feet and hold an end in each hand.",
+    "Bend your elbows slightly.",
+    "Raise your arms out to the sides to shoulder height.",
+    "Lower them slowly against the pull."
+  ],
+  "comment": "For the side of the shoulders. It gets heavy fast near the top, so use a thin band. If you have to shrug, stand on it with only one foot."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "smith-machine-squat",
+  "name": "Smith Machine Squat",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hack-squat-machine",
+    "leg-press",
+    "squat",
+    "front-squat",
+    "belt-squat",
+    "v-squat"
+  ],
+  "steps": [
+    "Put the bar at shoulder height, get under it and rest it on your upper back muscles.",
+    "Place your feet slightly in front of the bar and unhook.",
+    "Squat until your thighs are level with the floor or lower.",
+    "Push up and keep your heels down."
+  ],
+  "comment": "A squat with fixed balance, so the legs can be worked close to their limit. Feet far forward gives more glutes but slides your lower back into the bar. Find a middle way."
+}

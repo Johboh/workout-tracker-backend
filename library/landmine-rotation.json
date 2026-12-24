@@ -1,0 +1,34 @@
+{
+  "id": "landmine-rotation",
+  "name": "Landmine Rotation",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Abs",
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "pallof-press",
+    "rotary-torso",
+    "russian-twist",
+    "cable-high-to-low-wood-chop",
+    "cross-body-crunch",
+    "band-high-to-low-wood-chop"
+  ],
+  "steps": [
+    "Hold the end of the bar with both hands in front of your face, arms nearly straight.",
+    "Stand wide with soft knees.",
+    "Swing the bar in an arc down to one hip.",
+    "Bring it up and over to the other side."
+  ],
+  "comment": "The trunk brakes and turns the bar. The arms keep their shape while the hips follow. Start with the empty bar, which weighs more than you expect."
+}

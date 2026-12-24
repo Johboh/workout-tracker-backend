@@ -1,0 +1,39 @@
+{
+  "id": "block-power-snatch",
+  "name": "Block Power Snatch",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "power-snatch",
+    "hang-power-snatch",
+    "muscle-snatch",
+    "snatch-pull",
+    "split-snatch",
+    "snatch"
+  ],
+  "steps": [
+    "Put the bar on blocks around knee height and grip it wide, so it sits in the crease of your hips when you stand.",
+    "Start with a flat back and your shoulders slightly ahead of the bar.",
+    "Push up, brush the bar past your hips and extend fully.",
+    "Pull under and catch the bar overhead on straight arms, knees only slightly bent.",
+    "Stand up before you lower it."
+  ],
+  "comment": "A short, quick snatch where you never sink into a full squat. Good for speed and for days when your hips feel stiff. Keep the bar close, since a wide loop forward is the most common miss."
+}

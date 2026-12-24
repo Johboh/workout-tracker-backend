@@ -1,0 +1,33 @@
+{
+  "id": "worlds-greatest-stretch",
+  "name": "World's Greatest Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hip flexor",
+    "Hamstrings",
+    "Adductors",
+    "Obliques"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "groiners",
+    "90-90-hip-switch",
+    "kneeling-hip-flexor-stretch",
+    "hip-circles",
+    "front-splits",
+    "lizard-pose"
+  ],
+  "steps": [
+    "Take a long step forward from standing and put both hands on the floor inside the front foot.",
+    "Sink your hips and drop the nearest elbow towards the floor.",
+    "Turn your chest and reach that arm up to the ceiling.",
+    "Put the hand down, straighten the front leg for a moment, and change sides."
+  ],
+  "comment": "Hips, hamstrings and upper back in one movement, which makes it a good warm-up when time is short. Three to five on each side will do."
+}

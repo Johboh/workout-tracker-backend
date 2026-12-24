@@ -1,0 +1,37 @@
+{
+  "id": "shuttle-run",
+  "name": "Shuttle Run",
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Quads",
+    "Glutes",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Abductors"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "running",
+    "zigzag-run",
+    "hill-sprint",
+    "sprint",
+    "treadmill-running"
+  ],
+  "steps": [
+    "Mark two lines, for example 10 or 20 metres apart.",
+    "Sprint from one to the other.",
+    "Bend your knees, touch the line and turn.",
+    "Run back, and go on for the planned number of lengths."
+  ],
+  "comment": "The turns cost as much as the running. Slow down with several short steps instead of one long one, and alternate which side you turn to."
+}

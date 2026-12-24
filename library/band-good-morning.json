@@ -1,0 +1,34 @@
+{
+  "id": "band-good-morning",
+  "name": "Band Good Morning",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "good-morning",
+    "dumbbell-romanian-deadlift",
+    "romanian-deadlift",
+    "cable-romanian-deadlift",
+    "kettlebell-stiff-legged-deadlift",
+    "smith-machine-romanian-deadlift"
+  ],
+  "steps": [
+    "Stand on a long band at hip width and loop the other end over the back of your neck and shoulders.",
+    "Bend your knees slightly.",
+    "Push your hips back and lean forward with a flat back.",
+    "Stand up by driving your hips forward."
+  ],
+  "comment": "A light way to warm up the back of the body or collect extra reps. Pad the neck with a towel if the band chafes."
+}

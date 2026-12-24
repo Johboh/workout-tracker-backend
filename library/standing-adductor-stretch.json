@@ -1,0 +1,30 @@
+{
+  "id": "standing-adductor-stretch",
+  "name": "Standing Adductor Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "butterfly-pose",
+    "frog-pose",
+    "side-lunge-stretch",
+    "wide-leg-seated-forward-fold",
+    "groiners",
+    "yoga-squat"
+  ],
+  "steps": [
+    "Stand wide with your toes turned out.",
+    "Sink until your thighs are close to level.",
+    "Put your hands or elbows on the inside of your knees and press them gently out.",
+    "Hold for 20 to 30 seconds, or rock slowly from side to side."
+  ],
+  "comment": "Opens the inner thighs while the legs do a bit of work. Drop one shoulder forward to stretch the back as well."
+}

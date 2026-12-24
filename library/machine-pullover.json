@@ -1,0 +1,30 @@
+{
+  "id": "machine-pullover",
+  "name": "Machine Pullover",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Chest"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "straight-arm-lat-pulldown",
+    "rope-lat-pulldown",
+    "dumbbell-pullover"
+  ],
+  "steps": [
+    "Adjust the seat so your shoulders line up with the turning point, and fasten the belt.",
+    "Place your elbows on the pads or hold the bar over your head.",
+    "Pull down in an arc until the bar is at your stomach.",
+    "Let your arms go back up to a full stretch."
+  ],
+  "comment": "One of the few exercises that loads the lats without tiring the biceps. Press with your elbows. Keep the lower back against the pad on the way up."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "lying-dumbbell-curl",
+  "name": "Lying Dumbbell Curl",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-curl",
+    "incline-dumbbell-curl",
+    "incline-hammer-curl",
+    "drag-curl",
+    "bayesian-curl"
+  ],
+  "steps": [
+    "Lie on your back on a flat, preferably high, bench and let your arms hang down beside it.",
+    "Turn your palms up.",
+    "Curl the dumbbells up while your upper arms stay hanging.",
+    "Lower slowly to a full stretch."
+  ],
+  "comment": "Even more stretch than on an incline bench, so go light and take care on the first reps. If the dumbbells reach the floor, raise the bench on something stable."
+}

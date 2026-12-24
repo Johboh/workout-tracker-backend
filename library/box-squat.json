@@ -1,0 +1,37 @@
+{
+  "id": "box-squat",
+  "name": "Box Squat",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "squat",
+    "front-squat",
+    "smith-machine-squat",
+    "sumo-squat",
+    "banded-squat",
+    "pause-squat"
+  ],
+  "steps": [
+    "Put a box behind you that brings your thighs to about level with the floor when you sit on it.",
+    "Carry the bar as in a normal squat, push your hips back and sit down slowly.",
+    "Rest on the box for a moment without rocking or losing the tension in your back.",
+    "Drive your feet into the floor and stand up."
+  ],
+  "comment": "Teaches you to sit back and to start from a stop, and gives you the same depth every time. Never drop onto the box: with a bar on your back your spine takes the bump."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "behind-the-neck-press",
+  "name": "Behind-the-Neck Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "snatch-grip-behind-the-neck-press",
+    "bradford-press",
+    "sots-press",
+    "overhead-press",
+    "push-press",
+    "dumbbell-shoulder-press"
+  ],
+  "steps": [
+    "Start with the bar across your upper back, as for a squat, and grip it wider than your shoulders.",
+    "Stand tall with your stomach braced and your elbows under the bar.",
+    "Press straight up until your arms are locked.",
+    "Lower slowly until the bar is just above your shoulders, or to ear height if that is where they allow it."
+  ],
+  "comment": "Trains the front and side of the shoulders. It asks for good shoulder mobility: if you must push your head far forward to make room, use an ordinary overhead press."
+}

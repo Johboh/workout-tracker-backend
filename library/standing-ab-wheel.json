@@ -1,0 +1,32 @@
+{
+  "id": "standing-ab-wheel",
+  "name": "Standing Ab Wheel",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "kneeling-ab-wheel",
+    "plank",
+    "suspension-fallout",
+    "barbell-rollout"
+  ],
+  "steps": [
+    "Stand with your feet at hip width, bend down and place the wheel in front of your toes.",
+    "Tuck your pelvis and tighten everything.",
+    "Roll out slowly until your body is almost level with the floor.",
+    "Pull back with your stomach to where you started."
+  ],
+  "comment": "Among the hardest stomach exercises. Roll towards a wall to limit the range, and move it further away over time. Master long roll-outs on your knees first."
+}

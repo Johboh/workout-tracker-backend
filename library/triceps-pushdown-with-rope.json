@@ -1,0 +1,31 @@
+{
+  "id": "triceps-pushdown-with-rope",
+  "name": "Triceps Pushdown with Rope",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "triceps-pushdown-with-bar",
+    "reverse-grip-triceps-pushdown",
+    "machine-triceps-extension",
+    "machine-triceps-press",
+    "crossbody-cable-triceps-extension",
+    "triceps-kickback"
+  ],
+  "steps": [
+    "Attach a rope to the high pulley and hold the ends with your thumbs up.",
+    "Pin your elbows to your sides.",
+    "Push down and spread the ends of the rope at the bottom.",
+    "Come back up without letting the elbows move."
+  ],
+  "comment": "The rope lets the hands separate for an extra hard squeeze. It takes a bit less weight than the bar. Stand tall instead of hanging over the rope."
+}

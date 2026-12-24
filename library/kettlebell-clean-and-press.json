@@ -1,0 +1,41 @@
+{
+  "id": "kettlebell-clean-and-press",
+  "name": "Kettlebell Clean & Press",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids",
+    "Forearm Flexors",
+    "Adductors",
+    "Trapezius",
+    "Obliques",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "double-kettlebell-clean-and-press",
+    "kettlebell-clean-and-jerk",
+    "kettlebell-clean",
+    "double-kettlebell-clean-and-jerk",
+    "clean-and-press",
+    "kettlebell-snatch"
+  ],
+  "steps": [
+    "Swing the kettlebell back and clean it to your chest.",
+    "Settle with your forearm vertical and your body tight.",
+    "Press until your arm is straight beside your ear.",
+    "Lower it to your chest, then back down between your legs."
+  ],
+  "comment": "A complete exercise with a single weight: hips and back below, shoulder and arm above. Keep your legs straight in the press. If you need them, the next step is the push press."
+}

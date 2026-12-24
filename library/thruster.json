@@ -1,0 +1,42 @@
+{
+  "id": "thruster",
+  "name": "Thruster",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings",
+    "Calves",
+    "Middle Deltoids",
+    "Triceps",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "kettlebell-thruster",
+    "clean-and-jerk",
+    "front-squat",
+    "devils-press",
+    "clean-and-press",
+    "ground-to-overhead"
+  ],
+  "steps": [
+    "Hold the bar as for a front squat, elbows high.",
+    "Squat down until your hips are below your knees.",
+    "Drive up hard and let the speed carry the bar off your shoulders.",
+    "Press it to locked arms in the same movement.",
+    "Bring it back to your shoulders on the way into the next squat."
+  ],
+  "comment": "A front squat and a press in one, and a quick way to get out of breath. Breathe out at the top of every rep. Pressing before the legs are straight wastes their power."
+}

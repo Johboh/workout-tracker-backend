@@ -1,0 +1,41 @@
+{
+  "id": "clean",
+  "name": "Clean",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings",
+    "Calves",
+    "Forearm Flexors",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "block-clean",
+    "hang-clean",
+    "clean-and-jerk",
+    "clean-pull",
+    "power-clean",
+    "muscle-clean"
+  ],
+  "steps": [
+    "Stand with the bar over the middle of your feet, grip just outside your legs, back flat and chest up.",
+    "Push the floor away and keep the bar close until it is past your knees.",
+    "Bring your hips forward and jump: hips, knees and ankles straight, shoulders shrugging.",
+    "Drop under the bar into a front squat, whip your elbows around and catch it on your shoulders.",
+    "Stand up with your elbows high."
+  ],
+  "comment": "The first half of the clean and jerk, and a full-body power exercise. The arms only guide the bar; the legs throw it. Learn it light, ideally with someone watching."
+}

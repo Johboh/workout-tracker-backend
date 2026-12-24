@@ -1,0 +1,38 @@
+{
+  "id": "block-clean-pull",
+  "name": "Block Clean Pull",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "clean-pull",
+    "clean-deadlift",
+    "snatch-pull",
+    "snatch-grip-deadlift",
+    "trap-bar-jump",
+    "high-pull"
+  ],
+  "steps": [
+    "Set the bar on blocks at about knee height and take your clean grip, chest up and shoulders over the bar.",
+    "Push with your legs and let the bar stay in contact with your thighs.",
+    "Straighten hips, knees and ankles explosively and shrug at the top, with straight arms.",
+    "Let the bar come down to the blocks under control."
+  ],
+  "comment": "Builds the power behind the clean without the catch, so you can go heavier than you can clean. If your elbows bend before the hips are straight, the speed leaks away."
+}

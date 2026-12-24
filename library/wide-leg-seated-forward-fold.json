@@ -1,0 +1,31 @@
+{
+  "id": "wide-leg-seated-forward-fold",
+  "name": "Wide-Leg Seated Forward Fold",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hamstrings",
+    "Adductors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "butterfly-pose",
+    "standing-hamstring-stretch",
+    "frog-pose",
+    "half-splits",
+    "hurdler-stretch",
+    "standing-adductor-stretch"
+  ],
+  "steps": [
+    "Sit with your legs wide apart and your toes pointing up.",
+    "Sit tall, on a cushion if needed.",
+    "Walk your hands forward and lean from the hips.",
+    "Stop where the stretch is firm and breathe for 30 seconds or more."
+  ],
+  "comment": "For the inner thighs and the hamstrings at once. The knees should not roll inwards. A long back counts for more than a low chest."
+}

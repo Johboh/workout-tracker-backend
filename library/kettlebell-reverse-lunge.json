@@ -1,0 +1,34 @@
+{
+  "id": "kettlebell-reverse-lunge",
+  "name": "Kettlebell Reverse Lunge",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-reverse-lunge",
+    "barbell-lunge",
+    "dumbbell-bulgarian-split-squat",
+    "dumbbell-lunge",
+    "barbell-reverse-lunge",
+    "bodyweight-reverse-lunge"
+  ],
+  "steps": [
+    "Hold the kettlebell at your chest with both hands, or one in each hand by your sides.",
+    "Step back and set down the ball of your foot.",
+    "Lower until the back knee nearly touches the floor.",
+    "Drive through the front leg to stand up. Switch legs."
+  ],
+  "comment": "A knee-friendly lunge. Holding the weight in front helps you stay upright, and holding it low helps your balance. Take a step long enough to keep the front heel down."
+}

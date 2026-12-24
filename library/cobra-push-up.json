@@ -1,0 +1,35 @@
+{
+  "id": "cobra-push-up",
+  "name": "Cobra Push-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Triceps",
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids",
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "close-grip-push-up",
+    "incline-close-grip-push-up",
+    "kneeling-close-grip-push-up",
+    "push-up",
+    "wall-push-up",
+    "plank-to-push-up"
+  ],
+  "steps": [
+    "Lie face down, legs relaxed, with your hands beside your chest.",
+    "Press with your arms and lift your chest up.",
+    "Go on until your arms are straight or almost, with your hips staying low.",
+    "Lower slowly."
+  ],
+  "comment": "Trains the triceps and chest while the back gets a gentle arch. Easier than an ordinary push-up. Let the hips stay heavy, and go only as high as your back likes."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "side-neck-stretch",
+  "name": "Side Neck Stretch",
+  "aliases": [
+    "Ear to Shoulder Stretch"
+  ],
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "neck-stretch-with-clasped-hands",
+    "neck-circles",
+    "neck-nods",
+    "neck-turns"
+  ],
+  "steps": [
+    "Sit or stand tall with your shoulders low.",
+    "Tilt your head so one ear moves towards the shoulder.",
+    "Rest your hand on your head for a little more weight.",
+    "Breathe calmly for 20 seconds and do the other side."
+  ],
+  "comment": "For the side of the neck, where desk work tends to settle. Don't pull. Reaching the other hand towards the floor increases the stretch."
+}

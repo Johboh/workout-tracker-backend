@@ -1,0 +1,38 @@
+{
+  "id": "rucking",
+  "name": "Rucking",
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Glutes",
+    "Quads",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Lower Back",
+    "Hamstrings",
+    "Abs"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "calories",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "walking",
+    "hiking",
+    "treadmill-walking",
+    "stair-climber"
+  ],
+  "steps": [
+    "Pack a rucksack so the weight sits high and close to your back.",
+    "Tighten the straps and stand tall.",
+    "Walk briskly with steps of normal length.",
+    "Loosen up your shoulders now and then."
+  ],
+  "comment": "Walking with a load: more effort without the pounding of a run. Begin with around a tenth of your body weight, and add either distance or weight, not both at once."
+}

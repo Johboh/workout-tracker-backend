@@ -1,0 +1,44 @@
+{
+  "id": "air-bike",
+  "name": "Air Bike",
+  "aliases": [
+    "Assault Bike",
+    "Fan Bike"
+  ],
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Front Deltoids",
+    "Triceps",
+    "Lats"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "calories",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "cycling",
+    "elliptical",
+    "recumbent-bike",
+    "stair-climber",
+    "rowing-machine",
+    "ski-erg"
+  ],
+  "steps": [
+    "Set the saddle so your knee is slightly bent at the lowest point.",
+    "Hold the handles and put your feet on the pedals.",
+    "Push and pull with your arms while you pedal.",
+    "Adjust the effort with your speed: the fan gives more resistance the faster you go."
+  ],
+  "comment": "Works arms and legs together, which makes it one of the toughest machines for short intervals. Start calmer than you want to. Rest your feet on the pegs to use only your arms."
+}

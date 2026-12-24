@@ -1,0 +1,37 @@
+{
+  "id": "front-squat",
+  "name": "Front Squat",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "overhead-squat",
+    "squat",
+    "safety-bar-squat",
+    "goblet-squat",
+    "dumbbell-goblet-squat",
+    "smith-machine-squat"
+  ],
+  "steps": [
+    "Rest the bar in the groove at the front of your shoulders, fingertips under it and elbows pointing forward, or cross your arms over it.",
+    "Step back from the rack and stand at about shoulder width.",
+    "Squat straight down between your knees with an upright torso.",
+    "Go as deep as you can with your heels down, then drive up with your elbows first."
+  ],
+  "comment": "The front position makes you stay upright, so the thighs work more and the hips a little less than in a back squat. When the elbows drop, the bar rolls forward: end the set there."
+}

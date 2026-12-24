@@ -1,0 +1,35 @@
+{
+  "id": "towel-row",
+  "name": "Towel Row",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats",
+    "Trapezius",
+    "Rear Deltoids"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "inverted-row",
+    "seated-machine-row",
+    "suspension-row",
+    "underhand-inverted-row",
+    "ring-row"
+  ],
+  "steps": [
+    "Wrap a towel around a post and hold both ends, feet close to the post.",
+    "Lean back with straight arms and a straight body.",
+    "Pull your chest towards the post, elbows close.",
+    "Lean back slowly."
+  ],
+  "comment": "A row for home when you have no bar. Move your feet closer to the post to get more load. Test that the towel and the post hold before you lean out."
+}

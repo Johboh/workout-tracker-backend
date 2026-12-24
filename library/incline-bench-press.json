@@ -1,0 +1,38 @@
+{
+  "id": "incline-bench-press",
+  "name": "Incline Bench Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "incline-dumbbell-press",
+    "reverse-grip-bench-press",
+    "smith-machine-incline-bench-press",
+    "incline-machine-chest-press",
+    "decline-push-up",
+    "landmine-press"
+  ],
+  "steps": [
+    "Set the bench to about 30 degrees and lie back with your eyes under the bar.",
+    "Pull your shoulder blades together and grip the bar slightly wider than your shoulders.",
+    "Lower it to your upper chest, just below the collarbones.",
+    "Press it up until it is over your shoulders again."
+  ],
+  "comment": "Moves more of the bench press to the upper chest and front shoulders. A steeper bench turns it into a shoulder press. Expect to lift a good bit less than on the flat bench."
+}

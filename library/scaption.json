@@ -1,0 +1,35 @@
+{
+  "id": "scaption",
+  "name": "Scaption",
+  "aliases": [
+    "Scapular Plane Raise"
+  ],
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-lateral-raise",
+    "cable-lateral-raise",
+    "lu-raise",
+    "machine-lateral-raise",
+    "resistance-band-lateral-raise",
+    "kettlebell-halo"
+  ],
+  "steps": [
+    "Stand with light dumbbells at your sides, thumbs pointing up.",
+    "Raise your arms diagonally, about halfway between straight ahead and straight out to the side.",
+    "Stop at shoulder height or slightly above.",
+    "Lower with control."
+  ],
+  "comment": "Follows the natural plane of the shoulder blade, which often feels better than a pure side or front raise. A good choice when other raises pinch."
+}

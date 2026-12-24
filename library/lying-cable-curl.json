@@ -1,0 +1,30 @@
+{
+  "id": "lying-cable-curl",
+  "name": "Lying Cable Curl",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "cable-curl-with-bar",
+    "high-cable-curl",
+    "overhead-cable-curl"
+  ],
+  "steps": [
+    "Lie on your back with your feet against the machine and take a bar from the low pulley, arms along your body.",
+    "Rest your upper arms on the floor.",
+    "Curl the bar up to your chest or shoulders.",
+    "Lower until your arms are straight."
+  ],
+  "comment": "With your back and upper arms on the floor there is no swing at all. Bend your knees if the cable rubs against your legs."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "floor-back-extension",
+  "name": "Floor Back Extension",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "back-extension",
+    "seated-good-morning",
+    "machine-back-extension",
+    "bird-dog",
+    "superman-raise",
+    "jefferson-curl"
+  ],
+  "steps": [
+    "Lie on your stomach with your hands by your temples or along your body.",
+    "Look down at the floor.",
+    "Lift your chest a few centimetres using your lower back.",
+    "Hold for a second and lower."
+  ],
+  "comment": "An easy exercise for the lower back that can be done anywhere. High is not the aim. The feet stay on the floor, and the neck in line with the back."
+}

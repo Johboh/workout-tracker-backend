@@ -1,0 +1,38 @@
+{
+  "id": "keg-load",
+  "name": "Keg Load",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quads",
+    "Biceps",
+    "Forearm Flexors",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "suggest": false,
+  "similar": [
+    "atlas-stone",
+    "sandbag-load",
+    "deadlift",
+    "over-the-shoulder-ball-toss",
+    "tire-flip"
+  ],
+  "steps": [
+    "Tip the keg slightly and take the top edge with one hand and the bottom edge with the other.",
+    "Pull it onto your thighs.",
+    "Hug it close, stand up and drive your hips forward.",
+    "Slide it onto the platform."
+  ],
+  "comment": "If the keg is partly filled, the contents move and make it feel heavier than it is. Hold it close to your body from beginning to end."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "machine-chest-press",
+  "name": "Machine Chest Press",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-chest-press",
+    "bench-press",
+    "lying-machine-chest-press",
+    "smith-machine-bench-press",
+    "smith-machine-reverse-grip-bench-press",
+    "push-up"
+  ],
+  "steps": [
+    "Set the seat so the handles are level with the middle of your chest.",
+    "Sit with your shoulder blades back and feet on the floor.",
+    "Press until your arms are straight.",
+    "Let the handles back until you feel your chest stretch."
+  ],
+  "comment": "Simple to learn and safe to push hard. If the start feels awkward, many machines have a foot pedal that brings the handles forward. Wrists straight, elbows slightly below your shoulders."
+}

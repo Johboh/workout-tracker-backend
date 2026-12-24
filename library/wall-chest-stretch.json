@@ -1,0 +1,32 @@
+{
+  "id": "wall-chest-stretch",
+  "name": "Wall Chest Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Front Deltoids",
+    "Middle Deltoids",
+    "Chest"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "doorway-stretch",
+    "lying-chest-stretch",
+    "chest-stretch-with-clasped-hands",
+    "standing-biceps-stretch",
+    "behind-the-back-elbow-hold",
+    "camel-pose"
+  ],
+  "steps": [
+    "Stand beside a wall and place your palm on it behind you, arm straight at shoulder height.",
+    "Turn your feet and body slowly away from the wall.",
+    "Stop when your chest and shoulder stretch.",
+    "Hold for 20 to 30 seconds and change arms."
+  ],
+  "comment": "Stretches one side of the chest at a time. Bend the elbow if you feel it in the biceps or the hand. Keep the shoulder low."
+}

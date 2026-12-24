@@ -1,0 +1,36 @@
+{
+  "id": "broad-jump",
+  "name": "Broad Jump",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "bodyweight",
+    "distanceM"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lateral-bound",
+    "broad-jump-to-box-jump",
+    "burpee-broad-jump",
+    "hurdle-hops",
+    "lateral-box-jump",
+    "sprint-bounding"
+  ],
+  "steps": [
+    "Stand at hip width and swing your arms back as you bend your knees and hips.",
+    "Throw your arms forward and jump as far as you can.",
+    "Bring your legs forward in the air.",
+    "Land on both feet with bent knees and stay there."
+  ],
+  "comment": "Trains and measures explosive legs. Rest well between jumps so each one counts. Land quietly; if you fall forwards, jump a little shorter."
+}

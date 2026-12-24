@@ -1,0 +1,34 @@
+{
+  "id": "zottman-preacher-curl",
+  "name": "Zottman Preacher Curl",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Biceps",
+    "Forearm Extensors"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "reverse-barbell-curl",
+    "reverse-dumbbell-curl",
+    "reverse-cable-curl",
+    "barbell-preacher-curl",
+    "dumbbell-preacher-curl",
+    "zottman-curl"
+  ],
+  "steps": [
+    "Sit at a preacher bench with a dumbbell in each hand, palms up.",
+    "Curl the dumbbells until your forearms are close to vertical.",
+    "Turn your palms down at the top.",
+    "Lower slowly in that position, then turn your palms up again at the bottom."
+  ],
+  "comment": "Works the biceps on the way up and the forearms on the way down. Choose the weight after the lowering part, which is the harder one."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "slider-leg-curl",
+  "name": "Slider Leg Curl",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lying-leg-curl",
+    "seated-leg-curl",
+    "bodyweight-leg-curl",
+    "stability-ball-leg-curl",
+    "glute-ham-raise",
+    "nordic-hamstring-curl"
+  ],
+  "steps": [
+    "Lie face up, heels on sliders or towels.",
+    "Lift your hips high.",
+    "Slide your feet out slowly until your legs are almost straight, without dropping your hips.",
+    "Pull your heels back in under you."
+  ],
+  "comment": "A leg curl for a smooth floor. If you can't pull in, let the hips down at the end and start over from the top. One leg at a time is the next level."
+}

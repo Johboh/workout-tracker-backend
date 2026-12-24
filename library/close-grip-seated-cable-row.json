@@ -1,0 +1,39 @@
+{
+  "id": "close-grip-seated-cable-row",
+  "name": "Close-Grip Seated Cable Row",
+  "aliases": [
+    "Seated Cable Row"
+  ],
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Lats",
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "seated-machine-row",
+    "one-arm-cable-row",
+    "wide-grip-seated-cable-row",
+    "barbell-row",
+    "t-bar-row"
+  ],
+  "steps": [
+    "Sit with your feet on the plate, knees slightly bent, and hold the narrow handle with straight arms.",
+    "Sit up tall with your chest out.",
+    "Pull the handle to your stomach, elbows close to your sides.",
+    "Squeeze your shoulder blades together, then let your arms and upper back stretch forward."
+  ],
+  "comment": "A steady row for the middle of the back and the lats. The reach forward should come from the shoulders. Rocking back and forth at the hips only moves the weight, not the muscles."
+}

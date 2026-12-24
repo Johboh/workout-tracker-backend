@@ -1,0 +1,30 @@
+{
+  "id": "arm-circles",
+  "name": "Arm Circles",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Middle Deltoids",
+    "Front Deltoids",
+    "Rear Deltoids"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "shoulder-rolls",
+    "shoulder-dislocates",
+    "wall-slides",
+    "band-pull-apart"
+  ],
+  "steps": [
+    "Stand with your arms out to the sides.",
+    "Make small circles with straight arms.",
+    "Let them grow until you use the whole range.",
+    "Change direction."
+  ],
+  "comment": "Warms up the shoulders in half a minute. Good before pressing or swimming. Stand still and let the shoulders do the moving."
+}

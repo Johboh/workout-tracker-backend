@@ -1,0 +1,43 @@
+{
+  "id": "ski-erg",
+  "name": "Ski Erg",
+  "aliases": [
+    "Ski Machine"
+  ],
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Lats",
+    "Triceps",
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques",
+    "Glutes",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "calories",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "elliptical",
+    "cross-country-skiing",
+    "rowing-machine",
+    "cycling",
+    "air-bike",
+    "recumbent-bike"
+  ],
+  "steps": [
+    "Stand facing the machine with your feet hip-width apart. Hold the handles a bit above head height with your arms slightly bent.",
+    "Rise tall, onto your toes if you like.",
+    "Pull down by tightening your stomach and folding at the hips, while your arms drive the handles down past your thighs.",
+    "Straighten up and let your arms swing back up in one smooth movement."
+  ],
+  "comment": "Full-body endurance with the upper body in charge. Use your body weight and stomach for the pull; with the arms alone you will tire within minutes. A calm way back up gives you the rest you need for the next pull."
+}

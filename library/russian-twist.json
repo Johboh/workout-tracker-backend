@@ -1,0 +1,36 @@
+{
+  "id": "russian-twist",
+  "name": "Russian Twist",
+  "aliases": [
+    "Seated Twist"
+  ],
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Obliques"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "cross-body-crunch",
+    "rotary-torso",
+    "oblique-crunch",
+    "oblique-sit-up",
+    "landmine-rotation",
+    "heel-touches"
+  ],
+  "steps": [
+    "Sit with bent knees and lean back until your stomach has to hold you. Raise your feet if you can.",
+    "Clasp your hands at chest height, or hold a weight.",
+    "Rotate your ribs one way.",
+    "Rotate the other way without falling back."
+  ],
+  "comment": "Also called the Russian twist. The shoulders should turn and not only the arms. Keep your back long; if it rounds, sit up a bit."
+}

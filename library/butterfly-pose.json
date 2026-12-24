@@ -1,0 +1,30 @@
+{
+  "id": "butterfly-pose",
+  "name": "Butterfly Pose",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "frog-pose",
+    "standing-adductor-stretch",
+    "side-lunge-stretch",
+    "wide-leg-seated-forward-fold",
+    "groiners",
+    "yoga-squat"
+  ],
+  "steps": [
+    "Sit on the floor and put the soles of your feet together, knees out to the sides.",
+    "Hold your feet and sit up tall.",
+    "Let your knees sink towards the floor.",
+    "Lean forward with a long back if you want more, and breathe."
+  ],
+  "comment": "Opens the inner thighs. Pressing on the knees isn't needed; weight and time do it. Sit on a cushion if your back rounds."
+}

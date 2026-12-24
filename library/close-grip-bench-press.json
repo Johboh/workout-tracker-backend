@@ -1,0 +1,34 @@
+{
+  "id": "close-grip-bench-press",
+  "name": "Close-Grip Bench Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Triceps",
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "smith-machine-close-grip-bench-press",
+    "board-press",
+    "bar-dip",
+    "close-grip-push-up",
+    "jm-press"
+  ],
+  "steps": [
+    "Lie on the bench and take the bar with a grip as wide as your shoulders.",
+    "Pull your shoulder blades back and unrack the bar over your shoulders.",
+    "Lower it to the bottom of your chest with your elbows close to your sides.",
+    "Press until your arms are straight."
+  ],
+  "comment": "Shifts the bench press towards the triceps. Shoulder width is narrow enough. Going closer mostly bends your wrists and makes the bar wobble."
+}

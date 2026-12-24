@@ -1,0 +1,32 @@
+{
+  "id": "machine-glute-kickback",
+  "name": "Machine Glute Kickback",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-glute-kickback",
+    "standing-machine-glute-kickback",
+    "donkey-kick",
+    "fire-hydrants"
+  ],
+  "steps": [
+    "Stand or kneel in the machine with your chest supported and one foot on the plate.",
+    "Tighten your stomach.",
+    "Press the plate back until the hip is straight.",
+    "Bring it forward slowly without letting the stack rest. Swap legs after the set."
+  ],
+  "comment": "Works one glute at a time. Push through the heel. The movement ends when the thigh is in line with your body, before the lower back starts to arch."
+}

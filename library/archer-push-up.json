@@ -1,0 +1,36 @@
+{
+  "id": "archer-push-up",
+  "name": "Archer Push-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "push-up",
+    "decline-push-up",
+    "incline-push-up",
+    "kneeling-push-up",
+    "parallette-push-up",
+    "ring-push-up"
+  ],
+  "steps": [
+    "Get into a push-up position with your hands far apart, fingers pointing outwards.",
+    "Lower your chest towards one hand while the other arm straightens out to the side.",
+    "Push back up to the middle.",
+    "Go down to the other side next time."
+  ],
+  "comment": "A step on the way to the one-arm push-up, since most of your weight lands on one arm. The body stays in one line. Do them on your knees first if you need to."
+}

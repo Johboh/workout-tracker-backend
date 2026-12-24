@@ -1,0 +1,29 @@
+{
+  "id": "standing-side-bend",
+  "name": "Standing Side Bend",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Lats",
+    "Obliques"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "foam-roll-lats",
+    "windmill-stretch",
+    "it-band-stretch",
+    "foam-roll-it-band"
+  ],
+  "steps": [
+    "Stand at hip width and stretch one arm over your head.",
+    "Reach up first, then over to the side.",
+    "Stop when the whole side is stretched.",
+    "Breathe for 15 to 20 seconds and change."
+  ],
+  "comment": "For the lats and the sides of the stomach. Imagine standing between two panes of glass, so you don't lean forward or back."
+}

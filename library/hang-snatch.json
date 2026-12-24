@@ -1,0 +1,40 @@
+{
+  "id": "hang-snatch",
+  "name": "Hang Snatch",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings",
+    "Forearm Flexors",
+    "Trapezius",
+    "Calves"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "snatch",
+    "block-snatch",
+    "power-snatch",
+    "snatch-balance",
+    "hang-power-snatch",
+    "snatch-pull"
+  ],
+  "steps": [
+    "Take a wide grip, stand up with the bar and lower it to above your knees.",
+    "Drive up with hips and knees, bar close to your body.",
+    "Pull yourself under into a deep squat with the bar locked overhead.",
+    "Get steady at the bottom, then stand."
+  ],
+  "comment": "Lets you practise the turnover and the deep catch many times without the tiring pull from the floor. If the bar lands in front of you, you probably jumped before your hips had met it."
+}

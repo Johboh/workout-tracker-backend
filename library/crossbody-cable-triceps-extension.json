@@ -1,0 +1,31 @@
+{
+  "id": "crossbody-cable-triceps-extension",
+  "name": "Crossbody Cable Triceps Extension",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "triceps-pushdown-with-bar",
+    "triceps-pushdown-with-rope",
+    "triceps-kickback",
+    "reverse-grip-triceps-pushdown",
+    "machine-triceps-extension",
+    "machine-triceps-press"
+  ],
+  "steps": [
+    "Set two pulleys to head height or a little above. Take the left cable with your right hand and the right one with your left, without handles if you can.",
+    "Start with your arms crossed in front of your chest and your elbows out.",
+    "Straighten your arms down and out to the sides.",
+    "Go back until your forearms cross again."
+  ],
+  "comment": "The cables run in line with the upper arms, which many elbows like. Only the forearms should move. One arm at a time works just as well."
+}

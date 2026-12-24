@@ -1,0 +1,34 @@
+{
+  "id": "plank",
+  "name": "Plank",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "extraWeight",
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "kneeling-ab-wheel",
+    "plank-with-leg-raise",
+    "kneeling-plank",
+    "hollow-hold",
+    "plank-with-shoulder-taps",
+    "dead-bug"
+  ],
+  "steps": [
+    "Support yourself on your forearms and toes, with your elbows right below your shoulders.",
+    "Lift your hips until your head, hips and heels are in line.",
+    "Tighten your stomach and backside, and pull your elbows towards your toes without moving them.",
+    "Hold the position and keep breathing calmly."
+  ],
+  "comment": "Trains the trunk to stay stiff, which helps in almost every other lift. Stop when your hips begin to sink: a shorter hold in good form is worth more than a long one with a sagging back. A plate on the back makes it harder."
+}

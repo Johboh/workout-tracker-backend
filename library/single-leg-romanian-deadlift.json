@@ -1,0 +1,36 @@
+{
+  "id": "single-leg-romanian-deadlift",
+  "name": "Single-Leg Romanian Deadlift",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Trapezius",
+    "Abductors",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "dumbbell-romanian-deadlift",
+    "single-leg-kettlebell-deadlift",
+    "b-stance-romanian-deadlift"
+  ],
+  "steps": [
+    "Stand on one leg with the bar in front of your thighs and that knee slightly bent.",
+    "Lean forward and let your free leg lift behind you as a counterweight.",
+    "Lower until you feel the stretch behind your thigh, back flat and hips level.",
+    "Bring your hips forward to stand up. Finish one leg before the other."
+  ],
+  "comment": "Trains the back of the thigh and hip stability. Fix your eyes on a point on the floor for balance. The usual fault is that the hip of the free leg opens outwards."
+}

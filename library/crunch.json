@@ -1,0 +1,34 @@
+{
+  "id": "crunch",
+  "name": "Crunch",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "sit-up",
+    "stability-ball-crunch",
+    "decline-crunch",
+    "cable-crunch",
+    "machine-crunch",
+    "decline-bench-sit-up"
+  ],
+  "steps": [
+    "Lie on your back with bent knees and your hands by your ears or on your chest.",
+    "Press your lower back down.",
+    "Curl your head and shoulders up, ribs towards hips.",
+    "Hold for a moment and lower slowly."
+  ],
+  "comment": "A small movement: the lower back never leaves the floor. Don't pull on your neck. Breathing out on the way up gives a better squeeze."
+}

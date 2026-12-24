@@ -1,0 +1,43 @@
+{
+  "id": "elliptical",
+  "name": "Elliptical",
+  "aliases": [
+    "Cross Trainer"
+  ],
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Front Deltoids",
+    "Biceps",
+    "Triceps"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "calories",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "cycling",
+    "air-bike",
+    "recumbent-bike",
+    "skating",
+    "stair-climber",
+    "rowing-machine"
+  ],
+  "steps": [
+    "Step onto the pedals and take the moving handles.",
+    "Start pedalling forward in a smooth movement.",
+    "Push with your heels and use your arms as well.",
+    "Set resistance and incline for the effort you are after."
+  ],
+  "comment": "Easy on the joints, since your feet never leave the pedals. Stand upright instead of hanging on the handles. Go backwards now and then to give the thighs something new."
+}

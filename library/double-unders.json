@@ -1,0 +1,26 @@
+{
+  "id": "double-unders",
+  "name": "Double-Unders",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "jump-rope",
+    "hurdle-hops"
+  ],
+  "steps": [
+    "Hold the rope with your elbows close and your hands slightly in front of you.",
+    "Jump straight up, a bit higher than with ordinary skipping.",
+    "Spin the rope twice under your feet with a flick of the wrists.",
+    "Land lightly on your toes and go again."
+  ],
+  "comment": "Good for calves, rhythm and fitness. The wrists make the speed, not the arms. Start by putting one double between singles."
+}

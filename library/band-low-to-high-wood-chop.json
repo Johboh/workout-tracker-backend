@@ -1,0 +1,33 @@
+{
+  "id": "band-low-to-high-wood-chop",
+  "name": "Band Low-to-High Wood Chop",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Abs"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-high-to-low-wood-chop",
+    "band-high-to-low-wood-chop",
+    "cable-low-to-high-wood-chop",
+    "band-horizontal-wood-chop",
+    "cable-horizontal-wood-chop",
+    "pallof-press"
+  ],
+  "steps": [
+    "Fasten the band near the floor and stand with your side to it.",
+    "Bend down and take it with both hands beside your inner knee.",
+    "Rise and rotate, pulling it up past your far shoulder.",
+    "Lower along the same line. Change side after the set."
+  ],
+  "comment": "A diagonal lift that joins legs, trunk and shoulders. The power comes from the ground up. Straight arms make it harder, bent arms easier."
+}

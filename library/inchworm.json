@@ -1,0 +1,31 @@
+{
+  "id": "inchworm",
+  "name": "Inchworm",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Front Deltoids",
+    "Abs"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "mountain-climbers",
+    "plank-with-shoulder-taps",
+    "bear-crawl",
+    "floor-get-up",
+    "high-knees",
+    "carioca"
+  ],
+  "steps": [
+    "Stand up straight, bend down and put your hands on the floor.",
+    "Walk out on your hands to a push-up position.",
+    "Tighten your stomach for a moment.",
+    "Walk your feet towards your hands with small steps, and stand up."
+  ],
+  "comment": "A full-body warm-up for shoulders, stomach and the back of the legs. Bend your knees at the start if the floor is far away."
+}

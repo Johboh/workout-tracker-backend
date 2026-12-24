@@ -1,0 +1,34 @@
+{
+  "id": "lying-machine-chest-press",
+  "name": "Lying Machine Chest Press",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "machine-chest-press",
+    "dumbbell-chest-press",
+    "bench-press",
+    "smith-machine-bench-press",
+    "smith-machine-reverse-grip-bench-press",
+    "push-up"
+  ],
+  "steps": [
+    "Lie on the bench with the handles in line with the middle of your chest.",
+    "Pull your shoulder blades together and take a firm grip.",
+    "Press up until your arms are straight.",
+    "Lower until the handles are near your chest."
+  ],
+  "comment": "Feels like a bench press but the machine holds the balance, so you can push hard without a spotter. Load both sides the same. On most models each arm works on its own."
+}

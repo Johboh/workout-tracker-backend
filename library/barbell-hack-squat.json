@@ -1,0 +1,39 @@
+{
+  "id": "barbell-hack-squat",
+  "name": "Barbell Hack Squat",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Adductors",
+    "Forearm Flexors",
+    "Lower Back",
+    "Trapezius",
+    "Calves"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "smith-machine-squat",
+    "hack-squat-machine",
+    "jefferson-squat",
+    "leg-press",
+    "v-squat",
+    "reverse-v-squat"
+  ],
+  "steps": [
+    "Stand with the bar on the floor right behind your heels, feet at hip width.",
+    "Keep your back straight, squat down and take the bar behind you, palms facing back.",
+    "Push the floor away and stand up, letting the bar slide close along the back of your legs.",
+    "Straighten knees and hips at the same time, then lower the same way."
+  ],
+  "comment": "An old lift that puts most of the work on the front of the thighs. Small plates under the heels help if your ankles are stiff, and straps help if the grip gives up first."
+}

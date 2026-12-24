@@ -1,0 +1,29 @@
+{
+  "id": "tib-bar-raise",
+  "name": "Tib Bar Raise",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Tibialis anterior"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "tibialis-raise",
+    "tibialis-band-pull",
+    "kettlebell-tibialis-raise",
+    "heel-walk"
+  ],
+  "steps": [
+    "Sit on a bench or box with straight legs and the bar over the top of your feet.",
+    "Let your toes sink away from you.",
+    "Pull them up towards your shins.",
+    "Hold briefly and lower slowly."
+  ],
+  "comment": "Loads the muscle on the front of the shin. Fasten the straps tightly. Start with the bar alone and go for 15 to 20 reps."
+}

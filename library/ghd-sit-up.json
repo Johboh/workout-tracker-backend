@@ -1,0 +1,35 @@
+{
+  "id": "ghd-sit-up",
+  "name": "GHD Sit-Up",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-sit-up",
+    "jackknife-sit-up",
+    "medicine-ball-sit-up-toss",
+    "sit-up",
+    "decline-bench-sit-up",
+    "crunch"
+  ],
+  "steps": [
+    "Sit on the machine with your hips just past the pad and your feet locked.",
+    "Cross your arms or hold them out in front of you.",
+    "Lean back until your body is level, or further if you are used to it.",
+    "Straighten your knees sharply and sit up."
+  ],
+  "comment": "A sit-up with a very long range. It makes beginners extremely sore, so start with a few reps and stop at level. Leave deep reps for later."
+}

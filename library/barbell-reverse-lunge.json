@@ -1,0 +1,35 @@
+{
+  "id": "barbell-reverse-lunge",
+  "name": "Barbell Reverse Lunge",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "barbell-lunge",
+    "dumbbell-reverse-lunge",
+    "dumbbell-bulgarian-split-squat",
+    "barbell-curtsy-lunge",
+    "dumbbell-lunge",
+    "kettlebell-reverse-lunge"
+  ],
+  "steps": [
+    "Stand with the bar on your upper back.",
+    "Take a long step backwards and land on the ball of your foot.",
+    "Lower until the back knee is just off the floor.",
+    "Pull yourself up with the front leg and bring the back foot in again. Swap legs."
+  ],
+  "comment": "Stepping back is easier on the knees than stepping forward, and easier to balance. Think of the front leg as the one doing the work; the back one is only there for support."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "zercher-squat",
+  "name": "Zercher Squat",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "front-squat",
+    "overhead-squat",
+    "goblet-squat",
+    "dumbbell-goblet-squat",
+    "zombie-squat",
+    "safety-bar-squat"
+  ],
+  "steps": [
+    "Set the bar at waist height and lift it with the inside of your elbows, hands together.",
+    "Step back and stand at shoulder width.",
+    "Squat until your elbows are between or just above your knees.",
+    "Stand up with your chest leading."
+  ],
+  "comment": "The low front position works thighs, glutes and upper back and lets you stay fairly upright. It hurts the arms at first, so use a pad or a towel around the bar."
+}

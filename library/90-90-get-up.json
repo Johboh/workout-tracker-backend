@@ -1,0 +1,33 @@
+{
+  "id": "90-90-get-up",
+  "name": "90-90 Get-Up",
+  "type": "mobility",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Adductors",
+    "Abductors",
+    "Glutes",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "90-90-hip-switch",
+    "hip-circles",
+    "yoga-squat",
+    "groiners",
+    "worlds-greatest-stretch",
+    "lizard-pose"
+  ],
+  "steps": [
+    "Sit with both knees bent at right angles, one leg in front of you and the other out to the side.",
+    "Lean over the front leg and push down with both knees.",
+    "Lift your hips until you are kneeling upright.",
+    "Sit down again slowly. Finish the reps, then switch legs."
+  ],
+  "comment": "Strengthens the hips in positions they seldom visit. Reach your arms forward to make it easier. Skip it if the front knee hurts."
+}

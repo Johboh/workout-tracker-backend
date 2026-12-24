@@ -1,0 +1,41 @@
+{
+  "id": "snatch",
+  "name": "Snatch",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings",
+    "Trapezius",
+    "Forearm Flexors",
+    "Calves"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "block-snatch",
+    "hang-snatch",
+    "power-snatch",
+    "snatch-balance",
+    "snatch-pull",
+    "split-snatch"
+  ],
+  "steps": [
+    "Stand over the bar with a wide grip, back flat, chest up.",
+    "Push it off the floor and keep it close as it passes your knees.",
+    "Let the bar meet your hips and extend with full force.",
+    "Pull yourself under it and receive it in a deep squat, arms locked overhead.",
+    "Balance, then stand up."
+  ],
+  "comment": "The most technical of the Olympic lifts: floor to overhead in one movement. Learn it in pieces from the hang and with a light bar. Missing forwards usually means the bar swung away from you."
+}

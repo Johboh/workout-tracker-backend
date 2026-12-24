@@ -1,0 +1,33 @@
+{
+  "id": "backward-sled-drag",
+  "name": "Backward Sled Drag",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Calves",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "distanceM"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "sled-push",
+    "truck-pull",
+    "sled-pull",
+    "arm-over-arm-pull"
+  ],
+  "steps": [
+    "Fasten a strap to the sled and hold it, or clip it to a belt, facing the sled.",
+    "Lean back a little with bent knees.",
+    "Walk backwards with short steps, pushing off through the balls of your feet.",
+    "Keep the strap tight for the whole distance."
+  ],
+  "comment": "Burns the front of the thighs with hardly any soreness afterwards, and is often kind to sore knees. Check that the path behind you is clear."
+}

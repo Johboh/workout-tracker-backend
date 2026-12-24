@@ -1,0 +1,42 @@
+{
+  "id": "barbell-row",
+  "name": "Barbell Row",
+  "aliases": [
+    "Bent-Over Row"
+  ],
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Lats",
+    "Trapezius",
+    "Rear Deltoids"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Lower Back",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "t-bar-row",
+    "seated-machine-row",
+    "chest-supported-dumbbell-row",
+    "close-grip-seated-cable-row",
+    "incline-barbell-row",
+    "pendlay-row"
+  ],
+  "steps": [
+    "Stand with the bar over the middle of your feet, bend at the hips and grip it a bit wider than your legs.",
+    "Lift it from the floor and stay bent over, back flat, knees soft.",
+    "Pull the bar to your stomach, leading with your elbows.",
+    "Squeeze your shoulder blades together, then lower until your arms are straight."
+  ],
+  "comment": "The basic free-weight row for the whole back. The usual fault is to rise a little with every rep. Choose a weight that lets your torso stay where it started."
+}

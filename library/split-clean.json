@@ -1,0 +1,39 @@
+{
+  "id": "split-clean",
+  "name": "Split Clean",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quads",
+    "Adductors",
+    "Forearm Flexors",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "clean-pull",
+    "power-clean",
+    "clean",
+    "muscle-clean",
+    "hang-power-clean",
+    "clean-and-jerk"
+  ],
+  "steps": [
+    "Pull the bar from the floor as in a clean.",
+    "Extend explosively and shrug.",
+    "Drop under the bar with one foot forward and one back, and catch it on your shoulders.",
+    "Stand up by bringing the front foot back, then the rear one forward."
+  ],
+  "comment": "The old way of cleaning, still useful if deep squats don't suit your knees or hips. Practise both legs in front so you don't get lopsided."
+}

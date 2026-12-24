@@ -1,0 +1,31 @@
+{
+  "id": "lying-chest-stretch",
+  "name": "Lying Chest Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "doorway-stretch",
+    "chest-stretch-with-clasped-hands",
+    "wall-chest-stretch",
+    "standing-biceps-stretch",
+    "camel-pose",
+    "behind-the-back-elbow-hold"
+  ],
+  "steps": [
+    "Lie face down and stretch one arm sideways, palm down.",
+    "Put the other hand on the floor by your chest.",
+    "Roll slowly towards the outstretched arm's side by pushing with that hand.",
+    "Stop when the chest and front shoulder stretch. Hold for 30 seconds and change."
+  ],
+  "comment": "The weight of the body does the stretching, so ease into it. Move the arm slightly higher or lower to find the tight spot."
+}

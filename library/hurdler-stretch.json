@@ -1,0 +1,30 @@
+{
+  "id": "hurdler-stretch",
+  "name": "Hurdler Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "standing-hamstring-stretch",
+    "half-splits",
+    "foam-roll-hamstrings",
+    "seated-forward-fold",
+    "standing-forward-fold",
+    "wide-leg-seated-forward-fold"
+  ],
+  "steps": [
+    "Sit with one leg straight in front of you and the other bent, its sole against your inner thigh.",
+    "Sit up and turn your chest towards the straight leg.",
+    "Lean forward from the hips and reach for your foot.",
+    "Hold for about 30 seconds and change legs."
+  ],
+  "comment": "Stretches one hamstring at a time. The back stays long. How far your hands get is of no importance."
+}

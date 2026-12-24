@@ -1,0 +1,30 @@
+{
+  "id": "band-skull-crusher",
+  "name": "Band Skull Crusher",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "barbell-lying-triceps-extension",
+    "dumbbell-lying-triceps-extension",
+    "smith-machine-skull-crusher",
+    "barbell-incline-triceps-extension",
+    "decline-ez-bar-triceps-extension",
+    "ez-bar-lying-triceps-extension"
+  ],
+  "steps": [
+    "Anchor a band low behind your head and lie down on your back or on a bench.",
+    "Hold the ends with your upper arms pointing at the ceiling.",
+    "Let your hands come back beside your ears.",
+    "Straighten your arms against the band."
+  ],
+  "comment": "A lying triceps exercise that travels well. The band is hardest near the end, so hold the straight position briefly."
+}

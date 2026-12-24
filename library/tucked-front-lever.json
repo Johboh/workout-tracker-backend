@@ -1,0 +1,33 @@
+{
+  "id": "tucked-front-lever",
+  "name": "Tucked Front Lever",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats",
+    "Rear Deltoids",
+    "Abs",
+    "Obliques",
+    "Forearm Flexors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "front-lever",
+    "skin-the-cat",
+    "dragon-flag",
+    "back-lever"
+  ],
+  "steps": [
+    "Hang from the bar and pull your knees to your chest.",
+    "Press down with straight arms and lean back.",
+    "Raise your hips to the height of your shoulders, back level.",
+    "Hold there."
+  ],
+  "comment": "The first step towards a front lever. Straight arms are what make it count. When you reach 15 to 20 seconds, move your knees a little away from your chest."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "hip-circles",
+  "name": "Hip Circles",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Glutes",
+    "Hip flexor",
+    "Adductors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "90-90-hip-switch",
+    "yoga-squat",
+    "groiners",
+    "90-90-get-up",
+    "worlds-greatest-stretch",
+    "lizard-pose"
+  ],
+  "steps": [
+    "Stand on one leg, holding on to something if needed.",
+    "Lift the other knee to hip height in front of you.",
+    "Move it out to the side and down in a circle.",
+    "Do some in each direction, then change legs."
+  ],
+  "comment": "Oils the hip joint before squats or running. Large and slow. The standing hip gets balance training into the bargain."
+}

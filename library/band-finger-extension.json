@@ -1,0 +1,29 @@
+{
+  "id": "band-finger-extension",
+  "name": "Band Finger Extension",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Forearm Extensors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "barbell-wrist-extension",
+    "dumbbell-wrist-extension",
+    "reverse-barbell-curl",
+    "wrist-roller"
+  ],
+  "steps": [
+    "Put a rubber band around all five fingertips.",
+    "Start with your fingers gathered.",
+    "Spread them as wide as you can.",
+    "Close them slowly against the pull."
+  ],
+  "comment": "Balances all the gripping that lifting and climbing involve. Easy to do in front of a screen. When 25 reps feel simple, double the band."
+}

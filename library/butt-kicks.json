@@ -1,0 +1,30 @@
+{
+  "id": "butt-kicks",
+  "name": "Butt Kicks",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "forward-leg-swings",
+    "high-knees",
+    "carioca",
+    "inchworm",
+    "walking-leg-cradle",
+    "floor-get-up"
+  ],
+  "steps": [
+    "Stand with your feet at hip width.",
+    "Jog on the spot or slowly forward.",
+    "Bring your heels up towards your backside with each step.",
+    "Go on for 20 to 30 seconds."
+  ],
+  "comment": "Gets the back of the thighs warm and the legs quick before running. The knees point down. Stay light on the balls of your feet."
+}

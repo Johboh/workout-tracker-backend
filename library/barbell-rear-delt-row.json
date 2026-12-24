@@ -1,0 +1,37 @@
+{
+  "id": "barbell-rear-delt-row",
+  "name": "Barbell Rear Delt Row",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors",
+    "Biceps",
+    "Rotator Cuff",
+    "Lats",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "dumbbell-rear-delt-row",
+    "machine-rear-delt-row",
+    "face-pull",
+    "cable-rear-delt-row"
+  ],
+  "steps": [
+    "Hold the bar with a grip wider than your shoulders and bend forward until your torso is close to level.",
+    "Let your arms hang and keep your back flat.",
+    "Pull the bar towards your upper chest with your elbows pointing out to the sides.",
+    "Squeeze the back of your shoulders, then lower under control."
+  ],
+  "comment": "Elbows out and a high pull are what separate this from an ordinary row. It takes much less weight than one; when the bar starts landing at your stomach, take some off."
+}

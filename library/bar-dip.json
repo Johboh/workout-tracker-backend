@@ -1,0 +1,37 @@
+{
+  "id": "bar-dip",
+  "name": "Bar Dip",
+  "aliases": [
+    "Parallel Bar Dip"
+  ],
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids",
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "negative-bar-dip",
+    "straight-bar-dip",
+    "ring-dip",
+    "assisted-dip",
+    "close-grip-bench-press",
+    "machine-chest-press"
+  ],
+  "steps": [
+    "Jump up on the parallel bars and support yourself on straight arms, shoulders down.",
+    "Lean forward a little and bend your elbows.",
+    "Sink until your upper arms are about level with the floor, or slightly deeper.",
+    "Press up until your arms are straight."
+  ],
+  "comment": "A tough press for chest, shoulders and triceps. More lean gives more chest. Deep is good only as long as your shoulders feel fine; hang weight from a belt when it gets easy."
+}

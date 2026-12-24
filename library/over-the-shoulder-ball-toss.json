@@ -1,0 +1,39 @@
+{
+  "id": "over-the-shoulder-ball-toss",
+  "name": "Over-the-Shoulder Ball Toss",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Forearm Flexors",
+    "Hamstrings",
+    "Quads",
+    "Adductors",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "atlas-stone",
+    "deadlift",
+    "keg-load",
+    "sandbag-load",
+    "keg-toss",
+    "medicine-ball-scoop-throw"
+  ],
+  "steps": [
+    "Stand over a heavy ball or sandbag and get your hands under it with your chest close.",
+    "Lift it to your lap or straight up along your body.",
+    "Extend your hips hard and throw it over one shoulder.",
+    "Turn around and do it over the other shoulder."
+  ],
+  "comment": "Heavy, simple work for hips and back. The hips give the height; the arms steer. Look behind you before you let go."
+}

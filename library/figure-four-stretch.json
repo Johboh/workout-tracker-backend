@@ -1,0 +1,31 @@
+{
+  "id": "figure-four-stretch",
+  "name": "Figure-Four Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lying-knee-hug",
+    "seated-spinal-twist",
+    "standing-knee-to-chest",
+    "lying-single-leg-knee-hug",
+    "foam-roll-glutes",
+    "it-band-stretch"
+  ],
+  "steps": [
+    "Lie on your back with bent knees and place one ankle over the opposite knee.",
+    "Take hold behind the lower thigh.",
+    "Pull it towards your chest until the glute stretches.",
+    "Hold for 30 seconds and change sides."
+  ],
+  "comment": "Releases tight glutes without any load on the back. Push the crossed knee lightly away with your elbow for more."
+}

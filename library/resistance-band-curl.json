@@ -1,0 +1,33 @@
+{
+  "id": "resistance-band-curl",
+  "name": "Resistance Band Curl",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "barbell-curl",
+    "dumbbell-curl",
+    "hammer-curl",
+    "incline-dumbbell-curl",
+    "cable-curl-with-bar",
+    "drag-curl"
+  ],
+  "steps": [
+    "Stand on the middle of the band and hold the ends with palms up.",
+    "Keep your elbows at your sides.",
+    "Curl your hands to your shoulders.",
+    "Lower slowly until your arms are straight."
+  ],
+  "comment": "A biceps curl for travel or home. The band is light at first and hard at the top. Stand with your feet wider to shorten it and add resistance."
+}

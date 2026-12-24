@@ -1,0 +1,36 @@
+{
+  "id": "glute-ham-raise",
+  "name": "Glute Ham Raise",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Lower Back",
+    "Adductors",
+    "Glutes"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lying-leg-curl",
+    "seated-leg-curl",
+    "slider-leg-curl",
+    "bodyweight-leg-curl",
+    "stability-ball-leg-curl",
+    "eccentric-nordic-hamstring-curl"
+  ],
+  "steps": [
+    "Set the footplate so your knees sit just behind the big pad, and lock your feet.",
+    "Start with your body upright from the knees.",
+    "Straighten your knees slowly and lower yourself until your body is level with the floor.",
+    "Pull with the back of your thighs to come up again, hips straight."
+  ],
+  "comment": "One of the hardest hamstring exercises. Push off with your hands or a band if you can't yet do the way up. Bending at the hips makes it easier but takes the point away."
+}

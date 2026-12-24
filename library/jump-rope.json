@@ -1,0 +1,37 @@
+{
+  "id": "jump-rope",
+  "name": "Jump Rope",
+  "aliases": [
+    "Skipping"
+  ],
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Quads",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "time",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "double-unders",
+    "shadow-boxing",
+    "rowing-machine",
+    "hurdle-hops",
+    "battle-ropes",
+    "swimming"
+  ],
+  "steps": [
+    "Hold the handles at hip height with your elbows close to your body.",
+    "Turn the rope with your wrists.",
+    "Jump on your toes, just high enough for it to pass.",
+    "Find an even rhythm and count time or jumps."
+  ],
+  "comment": "Fitness and springy calves with a tool that fits in a pocket. The rope is the right length if the handles reach your armpits when you stand on it. Build up slowly if your shins are sensitive."
+}

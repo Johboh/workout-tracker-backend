@@ -1,0 +1,34 @@
+{
+  "id": "dumbbell-frog-pump",
+  "name": "Dumbbell Frog Pump",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Abductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "frog-pump",
+    "glute-bridge",
+    "barbell-glute-bridge",
+    "banded-glute-bridge",
+    "single-leg-glute-bridge",
+    "single-leg-hip-thrust"
+  ],
+  "steps": [
+    "Lie on your back, let your knees fall out to the sides so your soles meet, and rest a dumbbell on your hips.",
+    "Bring your heels as close as is comfortable.",
+    "Tuck your chin and push the outer edges of your feet down to lift your hips.",
+    "Squeeze your glutes hard for a moment, then lower."
+  ],
+  "comment": "A short movement that keeps the glutes working all the time. Meant for many reps, 15 to 30 or more. Hold the dumbbell so it doesn't roll towards your stomach."
+}

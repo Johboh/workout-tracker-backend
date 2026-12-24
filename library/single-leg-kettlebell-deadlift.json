@@ -1,0 +1,35 @@
+{
+  "id": "single-leg-kettlebell-deadlift",
+  "name": "Single-Leg Kettlebell Deadlift",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Trapezius",
+    "Abductors",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "single-leg-romanian-deadlift",
+    "dumbbell-romanian-deadlift",
+    "b-stance-romanian-deadlift"
+  ],
+  "steps": [
+    "Stand on one leg with the kettlebell in the opposite hand.",
+    "Bend at the hip and let your free leg lift behind you.",
+    "Lower the weight towards the floor with a flat back and level hips.",
+    "Push the standing foot into the floor and stand up. Finish, then change."
+  ],
+  "comment": "Balance, hamstrings and glutes in one exercise. Holding it on the opposite side is a bit easier than on the same side. Touch the floor with the free foot whenever you need to."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "barbell-standing-triceps-extension",
+  "name": "Barbell Standing Triceps Extension",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "dumbbell-standing-triceps-extension",
+    "overhead-cable-triceps-extension",
+    "barbell-incline-triceps-extension",
+    "ez-bar-standing-triceps-extension",
+    "dumbbell-seated-triceps-extension",
+    "machine-overhead-triceps-extension"
+  ],
+  "steps": [
+    "Stand with your feet at hip width and press the bar overhead with a narrow overhand grip.",
+    "Tighten your stomach and glutes so your lower back stays still.",
+    "Bend your elbows and lower the bar behind your head, upper arms close to your ears.",
+    "Straighten your arms until the bar is above you again."
+  ],
+  "comment": "Trains the triceps with the arms overhead, where its long part is most stretched. Do it seated with back support if you find yourself arching."
+}

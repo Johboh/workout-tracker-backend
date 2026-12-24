@@ -1,0 +1,33 @@
+{
+  "id": "bodyweight-leg-curl",
+  "name": "Bodyweight Leg Curl",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "stability-ball-leg-curl",
+    "lying-leg-curl",
+    "seated-leg-curl",
+    "slider-leg-curl",
+    "nordic-hamstring-curl",
+    "eccentric-nordic-hamstring-curl"
+  ],
+  "steps": [
+    "Lie face up, legs straight, your heels on something that slides or in low straps.",
+    "Lift your hips so your body is straight.",
+    "Pull your heels towards your backside with your hips high.",
+    "Slide out again slowly."
+  ],
+  "comment": "Hamstring work without a machine: towels on a smooth floor are enough. Begin with only the way out if pulling in is too hard. The hips want to drop, so don't let them."
+}

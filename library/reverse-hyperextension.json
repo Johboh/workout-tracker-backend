@@ -1,0 +1,33 @@
+{
+  "id": "reverse-hyperextension",
+  "name": "Reverse Hyperextension",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "back-extension",
+    "good-morning",
+    "machine-back-extension",
+    "superman-raise",
+    "jefferson-curl",
+    "seated-good-morning"
+  ],
+  "steps": [
+    "Lie face down on the bench so your hips are right at its end and your legs hang, ankles in the strap.",
+    "Hold the handles.",
+    "Lift your legs behind you until your body is one straight line.",
+    "Lower them with control."
+  ],
+  "comment": "Loads glutes, hamstrings and lower back while the upper body rests. Squeeze to lift instead of swinging. A small swing under the bench is fine with the pendulum type."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "push-press",
+  "name": "Push Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids",
+    "Trapezius",
+    "Glutes",
+    "Quads",
+    "Adductors",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "power-jerk",
+    "jerk",
+    "split-jerk",
+    "overhead-press",
+    "dumbbell-shoulder-press",
+    "machine-shoulder-press"
+  ],
+  "steps": [
+    "Stand with the bar on your shoulders and your elbows slightly in front.",
+    "Bend your knees a few centimetres with your torso upright.",
+    "Drive up with your legs and press as the bar leaves your shoulders.",
+    "Finish with straight arms and straight legs, then lower to your shoulders with soft knees."
+  ],
+  "comment": "The legs give the bar a start, so you can use more than in a strict press. The knees bend only once: bending them again to get under the bar makes it a jerk."
+}

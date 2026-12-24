@@ -1,0 +1,36 @@
+{
+  "id": "hip-abduction-machine",
+  "name": "Hip Abduction Machine",
+  "aliases": [
+    "Abductor Machine"
+  ],
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Abductors"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "band-hip-abduction",
+    "seated-band-hip-abduction",
+    "cable-hip-abduction",
+    "banded-lateral-walk",
+    "banded-side-kick",
+    "clamshell"
+  ],
+  "steps": [
+    "Sit down with the pads on the outside of your knees and your back against the rest.",
+    "Hold the handles.",
+    "Press your knees apart as far as you can.",
+    "Pause, then let them come together slowly without the plates touching."
+  ],
+  "comment": "For the outside of the hips. Leaning forward shifts the work further back on the glutes. High reps with a slow return do more than heavy jerks."
+}

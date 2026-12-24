@@ -1,0 +1,34 @@
+{
+  "id": "smith-machine-hip-thrust",
+  "name": "Smith Machine Hip Thrust",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Quads"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hip-thrust",
+    "hip-thrust-machine",
+    "glute-bridge",
+    "banded-hip-thrust",
+    "single-leg-hip-thrust",
+    "barbell-glute-bridge"
+  ],
+  "steps": [
+    "Place a bench beside the bar, sit with your upper back against it and slide your hips under the padded bar.",
+    "Plant your feet so your shins are vertical at the top.",
+    "Unhook and push your hips up until they are straight.",
+    "Squeeze and lower without resting."
+  ],
+  "comment": "Quick to set up and very stable, so heavy sets feel safe. Have the bar in the crease of your hips. Look forward, not up at the ceiling."
+}

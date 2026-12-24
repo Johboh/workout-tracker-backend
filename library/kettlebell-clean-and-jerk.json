@@ -1,0 +1,41 @@
+{
+  "id": "kettlebell-clean-and-jerk",
+  "name": "Kettlebell Clean & Jerk",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids",
+    "Adductors",
+    "Forearm Flexors",
+    "Trapezius",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "double-kettlebell-clean-and-jerk",
+    "kettlebell-clean-and-press",
+    "clean-and-jerk",
+    "double-kettlebell-clean-and-press",
+    "clean-and-press",
+    "thruster"
+  ],
+  "steps": [
+    "Clean the kettlebell to your chest and stand straight.",
+    "Dip quickly by bending your knees.",
+    "Drive up so it leaves your chest.",
+    "Bend your knees again to get under it and lock your arm.",
+    "Stand tall, lower it to your chest and swing it down."
+  ],
+  "comment": "Leg power brings it overhead, so you can use more than you can press. Good for long conditioning sets. Change arms before your technique suffers."
+}

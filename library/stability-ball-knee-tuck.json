@@ -1,0 +1,38 @@
+{
+  "id": "stability-ball-knee-tuck",
+  "name": "Stability Ball Knee Tuck",
+  "aliases": [
+    "Swiss Ball Knee Tuck"
+  ],
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques",
+    "Front Deltoids"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-knee-raise",
+    "lying-leg-raise",
+    "suspension-reverse-crunch",
+    "flutter-kicks",
+    "jackknife-sit-up",
+    "reverse-crunch"
+  ],
+  "steps": [
+    "Get into a push-up position, shins resting on a big ball.",
+    "Brace so your body is straight.",
+    "Roll the ball forward by pulling your knees to your chest.",
+    "Push it back until your legs are straight."
+  ],
+  "comment": "Stomach and shoulders work together to keep the ball from wandering. Slow down before you add reps."
+}

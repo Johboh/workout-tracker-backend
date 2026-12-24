@@ -1,0 +1,33 @@
+{
+  "id": "machine-crunch",
+  "name": "Machine Crunch",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "crunch",
+    "sit-up",
+    "cable-crunch",
+    "decline-crunch",
+    "stability-ball-crunch",
+    "cross-body-crunch"
+  ],
+  "steps": [
+    "Sit down, hook your feet in if there is a support, and hold the handles by your head or put the pad against your chest.",
+    "Breathe out and curl your ribs towards your hips.",
+    "Squeeze when you are fully bent.",
+    "Return slowly to upright."
+  ],
+  "comment": "A stomach exercise you can load step by step. The back should round. If you fold at the hips with a straight back, the hip muscles do the lifting."
+}

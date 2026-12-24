@@ -1,0 +1,36 @@
+{
+  "id": "jefferson-curl",
+  "name": "Jefferson Curl",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Lower Back",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "good-morning",
+    "reverse-hyperextension",
+    "seated-good-morning",
+    "back-extension",
+    "superman-raise",
+    "machine-back-extension"
+  ],
+  "steps": [
+    "Stand on a box or step with straight legs and a very light bar in your hands.",
+    "Tuck your chin and roll down one vertebra at a time, letting the bar pull your arms down.",
+    "Go as low as feels comfortable and breathe there.",
+    "Roll up again from the bottom, head last."
+  ],
+  "comment": "A slow, loaded stretch for the back and the back of the thighs. Here the back is supposed to round, so begin with an empty bar or less and add weight over months. Leave it out if your back is sore."
+}

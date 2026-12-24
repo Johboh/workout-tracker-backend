@@ -1,0 +1,37 @@
+{
+  "id": "incline-reverse-dumbbell-fly",
+  "name": "Incline Reverse Dumbbell Fly",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Rear Deltoids",
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "reverse-dumbbell-fly",
+    "reverse-machine-fly",
+    "seated-reverse-dumbbell-fly",
+    "face-pull",
+    "reverse-cable-fly",
+    "lying-reverse-cable-fly"
+  ],
+  "steps": [
+    "Lie face down on a bench set to about 30 degrees with your arms hanging and palms facing each other.",
+    "Bend your elbows slightly.",
+    "Open your arms sideways until the dumbbells are level with your shoulders.",
+    "Pause and lower."
+  ],
+  "comment": "For the back of the shoulders, with the bench keeping you honest. Move from the shoulder and leave the shoulder blades fairly still, or the upper back takes over."
+}

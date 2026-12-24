@@ -1,0 +1,32 @@
+{
+  "id": "sissy-squat",
+  "name": "Sissy Squat",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "leg-extension",
+    "reverse-nordic-curl",
+    "spanish-squat",
+    "poliquin-step-up",
+    "single-leg-leg-extension",
+    "standing-cable-leg-extension"
+  ],
+  "steps": [
+    "Hold on to something with one hand and rise up on your toes.",
+    "Push your knees forward and lean back so knees, hips and shoulders stay in line.",
+    "Go down as deep as your knees allow.",
+    "Straighten your legs to come up."
+  ],
+  "comment": "Isolates the front of the thigh without a machine. The strain on the knees is high, so go halfway and slow for the first weeks."
+}

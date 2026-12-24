@@ -1,0 +1,30 @@
+{
+  "id": "barbell-wrist-extension",
+  "name": "Barbell Wrist Extension",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Forearm Extensors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "band-finger-extension",
+    "dumbbell-wrist-extension",
+    "reverse-barbell-curl",
+    "wrist-roller"
+  ],
+  "steps": [
+    "Rest your forearms on your thighs or a bench with palms down and your hands hanging over the edge.",
+    "Hold a light bar and let your wrists drop.",
+    "Lift the backs of your hands towards the ceiling.",
+    "Lower with control."
+  ],
+  "comment": "For the top side of the forearms, which gets far less work than the gripping side. An empty bar is often enough to begin with."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ez-bar-prone-incline-curl",
+  "name": "EZ-Bar Prone Incline Curl",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 10,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "barbell-preacher-curl",
+    "barbell-prone-incline-curl",
+    "dumbbell-preacher-curl",
+    "spider-curl",
+    "cable-preacher-curl",
+    "machine-biceps-curl"
+  ],
+  "steps": [
+    "Lie face down on an incline bench so your arms hang freely in front of it.",
+    "Grip the angled bar with palms up and slightly inwards.",
+    "Curl up without letting your elbows move forward or back.",
+    "Lower slowly to a full stretch."
+  ],
+  "comment": "A strict curl with an easier wrist position than a straight bar. If the bar hits the bench, move further up so your arms clear the edge."
+}

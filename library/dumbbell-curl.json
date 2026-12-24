@@ -1,0 +1,33 @@
+{
+  "id": "dumbbell-curl",
+  "name": "Dumbbell Curl",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "incline-dumbbell-curl",
+    "hammer-curl",
+    "barbell-curl",
+    "drag-curl",
+    "cable-curl-with-bar",
+    "lying-dumbbell-curl"
+  ],
+  "steps": [
+    "Stand with a dumbbell in each hand, arms straight.",
+    "Keep your elbows by your sides and turn your palms up as you lift.",
+    "Curl until the dumbbells are in front of your shoulders.",
+    "Lower slowly, letting your palms turn back."
+  ],
+  "comment": "The simplest biceps exercise, and one where you can fix differences between your arms. Lift both together or take turns, as long as your upper body stays still."
+}

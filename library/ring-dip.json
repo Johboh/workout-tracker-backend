@@ -1,0 +1,35 @@
+{
+  "id": "ring-dip",
+  "name": "Ring Dip",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Chest",
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "bar-dip",
+    "negative-bar-dip",
+    "straight-bar-dip",
+    "bench-dip",
+    "assisted-dip",
+    "machine-triceps-press"
+  ],
+  "steps": [
+    "Support yourself on the rings with straight arms, the rings close to your sides and turned out slightly.",
+    "Lean forward a little, and bend your elbows to lower yourself. Keep the rings against your body.",
+    "Go down until your shoulders are about level with your elbows, or as low as your shoulders allow without pain.",
+    "Press back up to straight arms and steady the rings before the next rep."
+  ],
+  "comment": "Harder than dips on bars, because you also have to keep the rings from sliding apart. Make sure you can hold the top position steadily for some 20 seconds before you add reps, and build up the depth gradually."
+}

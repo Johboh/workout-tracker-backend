@@ -1,0 +1,38 @@
+{
+  "id": "l-sit-hold",
+  "name": "L-Sit Hold",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques",
+    "Quads",
+    "Chest",
+    "Front Deltoids",
+    "Triceps"
+  ],
+  "fields": [
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "v-sit-hold",
+    "hanging-l-sit",
+    "hanging-l-sit-with-tucked-knees",
+    "hollow-hold",
+    "flutter-kicks",
+    "hollow-body-crunch"
+  ],
+  "steps": [
+    "Sit between two parallettes or on the floor with your hands beside your hips.",
+    "Press down until your arms are straight and your hips lift.",
+    "Raise your legs with your knees locked.",
+    "Hold them level with the floor."
+  ],
+  "comment": "Stomach, hips and arms all have to work at once. Learn it with tucked knees first. Push your shoulders down hard; that is what lifts you."
+}

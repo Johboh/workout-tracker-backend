@@ -1,0 +1,35 @@
+{
+  "id": "cable-rear-delt-row",
+  "name": "Cable Rear Delt Row",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Rear Deltoids",
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "face-pull",
+    "reverse-dumbbell-fly",
+    "reverse-machine-fly",
+    "reverse-cable-fly",
+    "lying-reverse-cable-fly",
+    "band-pull-apart"
+  ],
+  "steps": [
+    "Set the pulley to chest height or a bit above and hold a rope or bar, palms down.",
+    "Sit or stand with straight arms and a tall chest.",
+    "Pull towards your upper chest with your elbows out at shoulder height.",
+    "Squeeze the back of your shoulders and let it out slowly."
+  ],
+  "comment": "A row that favours the back of the shoulders. High elbows are the key. When they drop, the lats take over."
+}

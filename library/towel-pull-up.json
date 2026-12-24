@@ -1,0 +1,37 @@
+{
+  "id": "towel-pull-up",
+  "name": "Towel Pull-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats",
+    "Forearm Flexors"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "pull-up",
+    "rope-climb",
+    "chin-up",
+    "negative-pull-up",
+    "ring-pull-up",
+    "neutral-grip-pull-up"
+  ],
+  "steps": [
+    "Hang a towel over the bar for each hand, or one that you hold on both ends.",
+    "Hang with straight arms and squeeze hard.",
+    "Pull up until your chin is level with your hands.",
+    "Lower slowly."
+  ],
+  "comment": "A pull-up where the hands usually give up before the back. Mix it with ordinary ones so that your lats also get enough work."
+}

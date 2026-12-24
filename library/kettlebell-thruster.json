@@ -1,0 +1,40 @@
+{
+  "id": "kettlebell-thruster",
+  "name": "Kettlebell Thruster",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings",
+    "Calves",
+    "Middle Deltoids",
+    "Triceps",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "thruster",
+    "front-squat",
+    "wall-ball",
+    "devils-press",
+    "clean-and-press"
+  ],
+  "steps": [
+    "Hold one or two kettlebells at your chest.",
+    "Squat until your hips are below your knees.",
+    "Drive up fast.",
+    "Use the speed to press overhead until your arms are straight.",
+    "Lower to your chest as you go down into the next rep."
+  ],
+  "comment": "Squat and press in one flowing movement that gets the pulse up quickly. One breath per rep: in on the way down, out at the top."
+}

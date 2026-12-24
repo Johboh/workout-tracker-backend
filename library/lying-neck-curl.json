@@ -1,0 +1,30 @@
+{
+  "id": "lying-neck-curl",
+  "name": "Lying Neck Curl",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lying-neck-extension",
+    "neck-harness-extension",
+    "neck-harness-flexion",
+    "prone-neck-bridge-on-bench",
+    "supine-neck-bridge-on-bench"
+  ],
+  "steps": [
+    "Lie face up on a bench so your head is free beyond the edge, and place a small plate on a towel on your forehead.",
+    "Hold it with your hands.",
+    "Nod your chin down.",
+    "Lower until your head is level with your body."
+  ],
+  "comment": "For the front of the neck. Begin without weight and add one kilo at a time. Slow, 15 to 25 reps."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "swimming",
+  "name": "Swimming",
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Lats",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Chest",
+    "Rear Deltoids",
+    "Rotator Cuff",
+    "Glutes"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "calories",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "rowing-machine",
+    "shadow-boxing",
+    "jump-rope",
+    "battle-ropes"
+  ],
+  "steps": [
+    "Start with a few easy lengths.",
+    "Lie flat in the water with your head in line with your back.",
+    "Pull the water back with your hand and forearm and breathe out under the surface.",
+    "Swim at your planned pace, and mix strokes if you like."
+  ],
+  "comment": "A full-body activity with no load on the joints. Technique counts for more than strength: long, calm strokes take you further. Rest at the edge between intervals."
+}

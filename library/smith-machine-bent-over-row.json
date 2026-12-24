@@ -1,0 +1,38 @@
+{
+  "id": "smith-machine-bent-over-row",
+  "name": "Smith Machine Bent Over Row",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Lats",
+    "Trapezius",
+    "Rear Deltoids"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Lower Back",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "seated-machine-row",
+    "barbell-row",
+    "t-bar-row",
+    "chest-supported-dumbbell-row",
+    "dumbbell-row",
+    "pendlay-row"
+  ],
+  "steps": [
+    "Set the bar at knee height, stand close to it and bend forward with a flat back.",
+    "Grip a bit wider than your knees and unhook.",
+    "Pull the bar to your stomach.",
+    "Lower until your arms are straight."
+  ],
+  "comment": "The rails guide the bar so you can think about your back. Try standing slightly further back or closer until the pull meets your stomach, not your chest or hips."
+}

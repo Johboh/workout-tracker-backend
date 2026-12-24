@@ -1,0 +1,34 @@
+{
+  "id": "hanging-oblique-knee-raise",
+  "name": "Hanging Oblique Knee Raise",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Hip flexor",
+    "Obliques",
+    "Abs"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-knee-raise",
+    "hanging-leg-raise",
+    "lying-leg-raise",
+    "captains-chair-knee-raise",
+    "captains-chair-leg-raise",
+    "hanging-windshield-wiper"
+  ],
+  "steps": [
+    "Hang from a bar or in arm straps.",
+    "Lift your knees up and to one side, towards your armpit.",
+    "Pause at the top.",
+    "Lower and go to the other side."
+  ],
+  "comment": "Hanging knee raises with a twist for the sides of the stomach. The hips should turn, not only the legs. Wait until the swing stops before the next rep."
+}

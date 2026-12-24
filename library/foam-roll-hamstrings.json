@@ -1,0 +1,30 @@
+{
+  "id": "foam-roll-hamstrings",
+  "name": "Foam Roll Hamstrings",
+  "type": "mobility",
+  "equipment": "other",
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "standing-hamstring-stretch",
+    "half-splits",
+    "hurdler-stretch",
+    "seated-forward-fold",
+    "standing-forward-fold",
+    "wide-leg-seated-forward-fold"
+  ],
+  "steps": [
+    "Sit with the roller under your thighs and your hands on the floor behind you.",
+    "Lift your hips.",
+    "Roll slowly from just above the knees to the sitting bones.",
+    "Turn your legs in and out to reach the sides. Go on for 30 to 60 seconds."
+  ],
+  "comment": "The pressure is mild here, so cross one leg over the other to do one side at a time."
+}

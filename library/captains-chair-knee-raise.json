@@ -1,0 +1,35 @@
+{
+  "id": "captains-chair-knee-raise",
+  "name": "Captain's Chair Knee Raise",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-knee-raise",
+    "hanging-leg-raise",
+    "lying-leg-raise",
+    "captains-chair-leg-raise",
+    "hanging-oblique-knee-raise",
+    "knees-to-elbows"
+  ],
+  "steps": [
+    "Support yourself on your forearms in the stand with your back against the pad and your legs hanging.",
+    "Press your shoulders down.",
+    "Pull your knees up towards your chest and let your pelvis roll up at the end.",
+    "Lower slowly without swinging."
+  ],
+  "comment": "Easier to hold than hanging from a bar, so the stomach decides when you stop. The little curl of the hips at the top is the part that matters most."
+}

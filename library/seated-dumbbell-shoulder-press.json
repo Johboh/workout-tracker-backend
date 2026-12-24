@@ -1,0 +1,34 @@
+{
+  "id": "seated-dumbbell-shoulder-press",
+  "name": "Seated Dumbbell Shoulder Press",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-shoulder-press",
+    "machine-shoulder-press",
+    "overhead-press",
+    "handstand-push-up",
+    "arnold-press",
+    "seated-smith-machine-shoulder-press"
+  ],
+  "steps": [
+    "Sit on a bench with the back support almost upright and kick the dumbbells up to your shoulders with your knees.",
+    "Rest your back against the pad, feet flat on the floor.",
+    "Press until your arms are straight.",
+    "Lower until the dumbbells are level with your ears or shoulders."
+  ],
+  "comment": "The support lets you use a bit more weight than standing and concentrate on the shoulders. One notch down from vertical is usually more comfortable than straight up."
+}

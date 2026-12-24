@@ -1,0 +1,34 @@
+{
+  "id": "skater-squat",
+  "name": "Skater Squat",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Adductors"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "pistol-squat",
+    "bodyweight-bulgarian-split-squat",
+    "step-down",
+    "kettlebell-pistol-squat"
+  ],
+  "steps": [
+    "Balance on one foot and bend the other leg behind you.",
+    "Reach your arms forward and lean slightly.",
+    "Lower until the back knee touches a pad on the floor.",
+    "Press up through the standing foot. Finish the set and change legs."
+  ],
+  "comment": "A one-legged squat that is easier to balance than a pistol. Stack pads to shorten the way down. The back foot doesn't push."
+}

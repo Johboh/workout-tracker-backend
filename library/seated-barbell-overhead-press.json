@@ -1,0 +1,35 @@
+{
+  "id": "seated-barbell-overhead-press",
+  "name": "Seated Barbell Overhead Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "overhead-press",
+    "dumbbell-shoulder-press",
+    "machine-shoulder-press",
+    "push-press",
+    "handstand-push-up",
+    "clean-grip-sots-press"
+  ],
+  "steps": [
+    "Sit on a bench with an upright back support, feet flat.",
+    "Take the bar from the rack just outside your shoulders and hold it at your collarbones.",
+    "Press it up close to your face until your arms are straight over your head.",
+    "Lower to the start."
+  ],
+  "comment": "With back support and no legs involved, the shoulders are left to do the work. Keep your backside on the seat; if a big arch creeps in, you are turning it into an incline press."
+}

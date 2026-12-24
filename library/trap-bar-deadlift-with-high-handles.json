@@ -1,0 +1,39 @@
+{
+  "id": "trap-bar-deadlift-with-high-handles",
+  "name": "Trap Bar Deadlift with High Handles",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Trapezius",
+    "Adductors",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "trap-bar-deadlift-with-low-handles",
+    "deadlift",
+    "deadlift-with-chains",
+    "banded-deadlift",
+    "clean-deadlift",
+    "deficit-deadlift"
+  ],
+  "steps": [
+    "Step inside the frame and turn it so the raised handles are up.",
+    "Grip the middle of the handles, chest up and back flat.",
+    "Push the floor away and stand up straight.",
+    "Lower by bending hips and knees together."
+  ],
+  "comment": "The easiest deadlift to learn: the weight hangs beside you, not in front, and the start is higher. Good for tall people and stiff hips. Find the middle of the handles or the frame will tip."
+}

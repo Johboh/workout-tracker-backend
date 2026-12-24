@@ -1,0 +1,35 @@
+{
+  "id": "step-down",
+  "name": "Step-Down",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "step-up",
+    "pistol-squat",
+    "barbell-step-up",
+    "cable-step-up",
+    "dumbbell-step-up",
+    "skater-squat"
+  ],
+  "steps": [
+    "Stand on a box or step with one foot near the edge and the other hanging free.",
+    "Bend the standing knee slowly.",
+    "Lower until your free heel touches the floor lightly.",
+    "Straighten the leg to rise again. Do the other leg after the set."
+  ],
+  "comment": "Teaches control on the way down, useful for knees that hurt in stairs. The hip should not drop and the knee not fall in. Choose a lower step if they do."
+}

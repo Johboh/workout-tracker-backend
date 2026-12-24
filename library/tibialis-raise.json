@@ -1,0 +1,29 @@
+{
+  "id": "tibialis-raise",
+  "name": "Tibialis Raise",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Tibialis anterior"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "heel-walk",
+    "kettlebell-tibialis-raise",
+    "tib-bar-raise",
+    "tibialis-band-pull"
+  ],
+  "steps": [
+    "Lean back against a wall with straight legs, heels a step away from it.",
+    "Lift your toes and the front of your feet as high as you can.",
+    "Pause.",
+    "Lower them slowly."
+  ],
+  "comment": "For the muscle on the front of the shin. Move your feet further from the wall to make it harder. Two sets of 20 to 25 are a good start for runners."
+}

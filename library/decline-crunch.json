@@ -1,0 +1,37 @@
+{
+  "id": "decline-crunch",
+  "name": "Decline Crunch",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "crunch",
+    "sit-up",
+    "stability-ball-crunch",
+    "cable-crunch",
+    "machine-crunch",
+    "cross-body-crunch"
+  ],
+  "steps": [
+    "Hook your legs on a bench that slopes down and lie back.",
+    "Cross your arms or hold your hands by your temples.",
+    "Curl your shoulders off the bench by bringing your ribs towards your hips.",
+    "Lower slowly without resting at the bottom."
+  ],
+  "comment": "Heavier than on the floor thanks to the slope. Your lower back stays on the bench: if you come all the way up, it's a sit-up."
+}

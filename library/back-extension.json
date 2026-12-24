@@ -1,0 +1,38 @@
+{
+  "id": "back-extension",
+  "name": "Back Extension",
+  "aliases": [
+    "Hyperextension"
+  ],
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "machine-back-extension",
+    "superman-raise",
+    "reverse-hyperextension",
+    "bird-dog",
+    "good-morning",
+    "seated-good-morning"
+  ],
+  "steps": [
+    "Adjust the pad so it ends just below your hip bones and hook your feet in.",
+    "Cross your arms over your chest, or hold a weight there.",
+    "Bend forward at the hips with a flat back until you feel your hamstrings.",
+    "Raise your torso until your body is in a straight line."
+  ],
+  "comment": "Trains the lower back, the glutes and the back of the thighs. Stop at the straight line: bending further back only squeezes the spine."
+}

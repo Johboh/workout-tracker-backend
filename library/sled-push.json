@@ -1,0 +1,36 @@
+{
+  "id": "sled-push",
+  "name": "Sled Push",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Glutes",
+    "Quads",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Abs",
+    "Obliques",
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "distanceM"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "truck-pull",
+    "sled-pull",
+    "backward-sled-drag",
+    "arm-over-arm-pull"
+  ],
+  "steps": [
+    "Put your hands on the sled's poles and lean forward, body in a straight line.",
+    "Tighten your stomach.",
+    "Push off with long, powerful steps, on the balls of your feet.",
+    "Keep it moving until the end."
+  ],
+  "comment": "Leg power and fitness with little risk. Low hands make it heavier for the thighs. Starting it is the worst part, so don't stop halfway."
+}

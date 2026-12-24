@@ -1,0 +1,29 @@
+{
+  "id": "dumbbell-wrist-extension",
+  "name": "Dumbbell Wrist Extension",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Forearm Extensors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "barbell-wrist-extension",
+    "band-finger-extension",
+    "reverse-barbell-curl",
+    "wrist-roller"
+  ],
+  "steps": [
+    "Lay your forearm on your thigh or a bench with the palm down and the hand hanging free.",
+    "Hold a light dumbbell and let your wrist bend down.",
+    "Raise the back of your hand as high as it goes.",
+    "Lower slowly over a few seconds."
+  ],
+  "comment": "For the outer side of the forearm. The slow way down is often used to build up elbows that are sore from gripping or racket sports. Start very light."
+}

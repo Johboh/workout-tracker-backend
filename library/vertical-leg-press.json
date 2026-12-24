@@ -1,0 +1,36 @@
+{
+  "id": "vertical-leg-press",
+  "name": "Vertical Leg Press",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "leg-press",
+    "hack-squat-machine",
+    "seated-leg-press",
+    "squat",
+    "single-leg-leg-press",
+    "single-leg-seated-leg-press"
+  ],
+  "steps": [
+    "Lie on your back under the platform with your hips below it and your feet flat against it.",
+    "Press up and release the catches.",
+    "Lower the platform until your knees are close to your chest.",
+    "Press until your legs are nearly straight."
+  ],
+  "comment": "Presses straight up, so it feels heavier than the angled version with the same plates. Your lower back tends to curl at the bottom; stop before that. Always have the safety stops in."
+}

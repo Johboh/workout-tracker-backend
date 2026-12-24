@@ -1,0 +1,33 @@
+{
+  "id": "banded-side-kick",
+  "name": "Banded Side Kick",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Abductors"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "hip-abduction-machine",
+    "banded-lateral-walk",
+    "band-hip-abduction",
+    "cable-hip-abduction",
+    "seated-band-hip-abduction",
+    "clamshell"
+  ],
+  "steps": [
+    "Put a short band around your ankles or just above your knees and stand on one leg.",
+    "Hold on to something if you like.",
+    "Lift the other leg out to the side with your toes pointing forward.",
+    "Bring it back slowly without touching down. Change after the set."
+  ],
+  "comment": "For the outside of the hip, on both the moving and the standing leg. Your upper body should stay straight. A small clean lift beats a high one with a lean."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "suspension-row",
+  "name": "Suspension Row",
+  "aliases": [
+    "TRX Row"
+  ],
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats",
+    "Trapezius",
+    "Rear Deltoids"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "inverted-row",
+    "seated-machine-row",
+    "underhand-inverted-row",
+    "ring-row",
+    "towel-row"
+  ],
+  "steps": [
+    "Hold the handles and lean back with straight arms, body in one line.",
+    "Pull your shoulder blades together.",
+    "Pull your chest up to your hands.",
+    "Lower slowly until your arms are straight."
+  ],
+  "comment": "An easily adjusted row: step forward to make it harder, back to make it lighter. Turn your hands how you like. The hips must not sag."
+}

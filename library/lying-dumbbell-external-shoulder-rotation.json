@@ -1,0 +1,29 @@
+{
+  "id": "lying-dumbbell-external-shoulder-rotation",
+  "name": "Lying Dumbbell External Shoulder Rotation",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-external-shoulder-rotation",
+    "dumbbell-horizontal-external-shoulder-rotation",
+    "band-external-shoulder-rotation",
+    "cuban-press"
+  ],
+  "steps": [
+    "Lie on your side with a light dumbbell in the top hand, elbow bent at a right angle and tucked to your waist.",
+    "Let the forearm rest across your stomach.",
+    "Rotate the arm up until your forearm points at the ceiling or a bit less.",
+    "Lower slowly."
+  ],
+  "comment": "A classic for the back of the rotator cuff. A folded towel between elbow and waist makes it feel better for many. Slow and light, 12 reps or more."
+}

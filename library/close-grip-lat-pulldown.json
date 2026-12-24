@@ -1,0 +1,36 @@
+{
+  "id": "close-grip-lat-pulldown",
+  "name": "Close-Grip Lat Pulldown",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lat-pulldown",
+    "machine-lat-pulldown",
+    "v-bar-lat-pulldown",
+    "pull-up",
+    "neutral-grip-lat-pulldown",
+    "reverse-grip-lat-pulldown"
+  ],
+  "steps": [
+    "Fit a narrow handle, sit down and fix your thighs under the pads.",
+    "Reach up with straight arms and lift your chest.",
+    "Pull the handle to the top of your chest, elbows in front of you and close together.",
+    "Let it up slowly."
+  ],
+  "comment": "Gives the lats a long stretch and lets the biceps help. Pull with the elbows, not the hands. Leaning far back turns it into a row."
+}

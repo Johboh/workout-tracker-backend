@@ -1,0 +1,33 @@
+{
+  "id": "i-raise",
+  "name": "I Raise",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "w-raise",
+    "y-raise",
+    "t-raise",
+    "cable-y-raise",
+    "wall-slides",
+    "scaption"
+  ],
+  "steps": [
+    "Rest your chest on a sloping bench and let your arms hang with very light dumbbells, thumbs up.",
+    "Pull your shoulder blades down.",
+    "Raise your arms straight forward until they line up with your body, like the letter I.",
+    "Hold a second and lower."
+  ],
+  "comment": "Small muscles around the shoulder blades do this, so one or two kilos may be enough. Keep your neck long; shoulders up by your ears is the common mistake."
+}

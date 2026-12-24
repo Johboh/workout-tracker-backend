@@ -1,0 +1,39 @@
+{
+  "id": "trap-bar-deadlift-with-low-handles",
+  "name": "Trap Bar Deadlift with Low Handles",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Trapezius",
+    "Adductors",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "trap-bar-deadlift-with-high-handles",
+    "deadlift",
+    "deadlift-with-chains",
+    "banded-deadlift",
+    "clean-deadlift",
+    "deficit-deadlift"
+  ],
+  "steps": [
+    "Stand in the middle of the frame with the handles down at plate height.",
+    "Bend hips and knees until you reach them, back flat.",
+    "Drive with your legs and stand tall.",
+    "Lower under control to the floor."
+  ],
+  "comment": "A longer lift than with the high handles, with a deeper knee bend and more thigh. Friendly to the lower back compared with a straight bar. Don't let your hips fly up first."
+}

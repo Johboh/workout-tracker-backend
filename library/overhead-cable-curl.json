@@ -1,0 +1,30 @@
+{
+  "id": "overhead-cable-curl",
+  "name": "Overhead Cable Curl",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "cable-curl-with-bar",
+    "high-cable-curl",
+    "lying-cable-curl"
+  ],
+  "steps": [
+    "Sit facing a high pulley and hold a bar with your palms towards you, arms stretched up and forward.",
+    "Keep your upper arms still beside your head.",
+    "Bend your elbows and bring the bar to the back of your head.",
+    "Straighten your arms with control."
+  ],
+  "comment": "Trains the biceps with the arms overhead, which gives a hard squeeze at the end. Light weight will do. Sit up straight so the pull doesn't turn into a pulldown."
+}

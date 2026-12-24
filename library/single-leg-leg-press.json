@@ -1,0 +1,35 @@
+{
+  "id": "single-leg-leg-press",
+  "name": "Single-Leg Leg Press",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "leg-press",
+    "single-leg-seated-leg-press",
+    "hack-squat-machine",
+    "seated-leg-press",
+    "vertical-leg-press",
+    "squat"
+  ],
+  "steps": [
+    "Sit back in the machine and place one foot in the middle of the platform, the other on the floor.",
+    "Press it out and release the catches.",
+    "Lower until your knee is well bent, in line with your toes.",
+    "Press back up through the whole foot. Change legs after the set."
+  ],
+  "comment": "Doubles the attention on one leg and spares the back. Begin with well under half of what you use with both. The hips must stay flat on the seat."
+}

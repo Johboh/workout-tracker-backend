@@ -1,0 +1,32 @@
+{
+  "id": "childs-pose",
+  "name": "Child's Pose",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Lats",
+    "Lower Back",
+    "Glutes"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "cat-cow",
+    "lying-knee-hug",
+    "foam-roll-lats",
+    "puppy-pose",
+    "thread-the-needle",
+    "camel-pose"
+  ],
+  "steps": [
+    "Kneel and sit back on your heels, knees together or apart.",
+    "Fold forward and rest your forehead on the floor.",
+    "Stretch your arms out in front of you.",
+    "Breathe deep into your back for half a minute or longer."
+  ],
+  "comment": "A resting pose that lengthens the back and lats. Walk your hands to one side for more stretch in the other. A pillow under the hips helps stiff knees."
+}

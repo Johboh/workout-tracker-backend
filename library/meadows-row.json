@@ -1,0 +1,38 @@
+{
+  "id": "meadows-row",
+  "name": "Meadows Row",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Lats",
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "dumbbell-row",
+    "one-arm-cable-row",
+    "kettlebell-row",
+    "kroc-row",
+    "landmine-one-arm-row",
+    "smith-machine-one-arm-row"
+  ],
+  "steps": [
+    "Put one end of a bar in a corner or landmine holder and load the other.",
+    "Stand beside the loaded end in a staggered stance, bend forward and rest your free arm on your front thigh.",
+    "Take the thick end of the bar overhand and let your shoulder stretch down.",
+    "Pull your elbow up and slightly out, then lower to a full stretch. Finish, then turn around for the other arm."
+  ],
+  "comment": "A one-arm row with a long stretch at the bottom, good for the upper back and the back of the shoulders. Small plates give you more room. Your torso should stay still while the arm works."
+}

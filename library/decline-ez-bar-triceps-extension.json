@@ -1,0 +1,35 @@
+{
+  "id": "decline-ez-bar-triceps-extension",
+  "name": "Decline EZ-Bar Triceps Extension",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 10,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "barbell-lying-triceps-extension",
+    "dumbbell-lying-triceps-extension",
+    "ez-bar-lying-triceps-extension",
+    "barbell-incline-triceps-extension",
+    "smith-machine-skull-crusher",
+    "band-skull-crusher"
+  ],
+  "steps": [
+    "Hook your legs on a bench that slopes down and hold an EZ bar over your chest with a narrow grip.",
+    "Lean your upper arms slightly back.",
+    "Bend your elbows until the bar is just behind the top of your head.",
+    "Straighten your arms without moving your upper arms."
+  ],
+  "comment": "The slope keeps the triceps loaded even at the top. Agree on a spotter, or keep the weight easy to handle."
+}

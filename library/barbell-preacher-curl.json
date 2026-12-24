@@ -1,0 +1,34 @@
+{
+  "id": "barbell-preacher-curl",
+  "name": "Barbell Preacher Curl",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "dumbbell-preacher-curl",
+    "barbell-prone-incline-curl",
+    "ez-bar-prone-incline-curl",
+    "cable-preacher-curl",
+    "spider-curl",
+    "machine-biceps-curl"
+  ],
+  "steps": [
+    "Sit at the preacher bench with your armpits near the top edge and your upper arms flat on the pad.",
+    "Hold the bar with palms up, about shoulder width apart.",
+    "Lower until your arms are almost straight.",
+    "Curl the bar up until your forearms are close to vertical, keeping your upper arms on the pad."
+  ],
+  "comment": "The pad stops you from swinging, so the biceps do all the work. The bottom is the heavy part: go down slowly and never bounce there."
+}

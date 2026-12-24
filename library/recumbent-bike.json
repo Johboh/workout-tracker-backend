@@ -1,0 +1,37 @@
+{
+  "id": "recumbent-bike",
+  "name": "Recumbent Bike",
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "calories",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "cycling",
+    "air-bike",
+    "elliptical",
+    "stair-climber",
+    "rowing-machine",
+    "ski-erg"
+  ],
+  "steps": [
+    "Slide the seat so your knee is slightly bent with the pedal furthest away.",
+    "Lean back against the rest.",
+    "Pedal evenly and choose a resistance that fits.",
+    "Finish with a few easy minutes."
+  ],
+  "comment": "The backrest takes the load off the back and seat, so it suits long, calm sessions. Expect a slightly lower pulse than on an upright bike."
+}

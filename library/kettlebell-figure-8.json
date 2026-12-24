@@ -1,0 +1,38 @@
+{
+  "id": "kettlebell-figure-8",
+  "name": "Kettlebell Figure 8",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Glutes",
+    "Abs",
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Lower Back",
+    "Quads",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "kettlebell-swing",
+    "kettlebell-clean",
+    "kettlebell-snatch",
+    "medicine-ball-scoop-throw",
+    "around-the-world",
+    "one-arm-kettlebell-swing"
+  ],
+  "steps": [
+    "Stand wide with soft knees, hips back and a flat back, the kettlebell in one hand.",
+    "Pass it between your legs to the other hand.",
+    "Bring it round the outside of that leg to the front.",
+    "Pass it through again, so it draws a figure of eight around your legs."
+  ],
+  "comment": "Keeps the hips and waist working while the hands learn the timing. Look ahead and hold your back flat; the lower position tires you before the arms do."
+}

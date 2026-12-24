@@ -1,0 +1,29 @@
+{
+  "id": "radial-deviation",
+  "name": "Radial Deviation",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Forearm Extensors",
+    "Forearm Flexors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "ulnar-deviation",
+    "forearm-pronation",
+    "forearm-supination"
+  ],
+  "steps": [
+    "Hold a hammer or a dumbbell loaded at one end, arm hanging and the heavy end in front of you.",
+    "Keep your arm still.",
+    "Lift the heavy end by bending the wrist towards the thumb.",
+    "Lower it slowly."
+  ],
+  "comment": "Strengthens the thumb side of the forearm and wrist, used in arm wrestling, tennis and hammering. Hold further from the head to make it heavier."
+}

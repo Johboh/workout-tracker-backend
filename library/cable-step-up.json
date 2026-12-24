@@ -1,0 +1,35 @@
+{
+  "id": "cable-step-up",
+  "name": "Cable Step-Up",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "step-up",
+    "barbell-step-up",
+    "dumbbell-step-up",
+    "step-down",
+    "bodyweight-reverse-lunge",
+    "box-step-over"
+  ],
+  "steps": [
+    "Stand facing a box placed in front of a low pulley, with a handle in one or both hands or a belt around your hips.",
+    "Put one whole foot on the box.",
+    "Push through that foot and stand up on the box.",
+    "Step down slowly with the same leg working. Change legs after the set."
+  ],
+  "comment": "A step-up with cable resistance, which pulls at you a little differently from hand weights and trains balance. Don't bounce off the floor with the lower foot."
+}

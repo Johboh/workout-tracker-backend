@@ -1,0 +1,36 @@
+{
+  "id": "cable-incline-chest-fly",
+  "name": "Cable Incline Chest Fly",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "standing-cable-fly",
+    "dumbbell-chest-fly",
+    "machine-chest-fly",
+    "seated-cable-chest-fly",
+    "pec-deck",
+    "high-to-low-cable-fly"
+  ],
+  "steps": [
+    "Place an incline bench between two low pulleys and lie back with a handle in each hand.",
+    "Bring your hands together over your upper chest with slightly bent elbows.",
+    "Open your arms in a wide arc until your chest is stretched.",
+    "Bring them together again and squeeze."
+  ],
+  "comment": "A fly for the upper chest that stays heavy even at the top. Have someone pass you the handles, or pick them up before you lie down."
+}

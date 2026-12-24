@@ -1,0 +1,44 @@
+{
+  "id": "clean-and-jerk",
+  "name": "Clean & Jerk",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back",
+    "Quads",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Triceps",
+    "Middle Deltoids",
+    "Trapezius",
+    "Forearm Flexors",
+    "Hamstrings",
+    "Calves"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "clean",
+    "thruster",
+    "ground-to-overhead",
+    "clean-pull",
+    "power-clean",
+    "clean-and-press"
+  ],
+  "steps": [
+    "Clean the bar: pull from the floor, jump, and catch it on your shoulders in a front squat.",
+    "Stand up and settle with your feet at hip width and elbows slightly in front of the bar.",
+    "Dip straight down a little by bending your knees.",
+    "Drive up hard and push yourself under the bar, landing with locked arms and one foot forward, one back.",
+    "Bring your feet together, front foot first, and hold it overhead."
+  ],
+  "comment": "One of the two Olympic lifts, and the one where most weight goes overhead. Take a moment between the two halves: a rushed dip that tips forward ruins more jerks than weak shoulders do."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "barbell-lunge",
+  "name": "Barbell Lunge",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "dumbbell-lunge",
+    "dumbbell-bulgarian-split-squat",
+    "barbell-bulgarian-split-squat",
+    "dumbbell-reverse-lunge",
+    "barbell-curtsy-lunge",
+    "barbell-reverse-lunge"
+  ],
+  "steps": [
+    "Take the bar out of a rack across your upper back and step clear.",
+    "Take a long step forward and set the whole foot down.",
+    "Sink until your back knee is just above the floor, with your torso upright.",
+    "Push off through the front foot, back to standing. Do the other leg next, or finish one side first."
+  ],
+  "comment": "Works thighs and glutes one leg at a time and trains balance too. A longer step moves the work towards the glutes, a shorter one towards the front of the thigh."
+}

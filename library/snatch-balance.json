@@ -1,0 +1,41 @@
+{
+  "id": "snatch-balance",
+  "name": "Snatch Balance",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Front Deltoids",
+    "Triceps",
+    "Trapezius",
+    "Calves",
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "snatch",
+    "block-snatch",
+    "hang-snatch",
+    "power-snatch",
+    "overhead-squat",
+    "front-squat"
+  ],
+  "steps": [
+    "Stand with the bar on your upper back and your hands at snatch width.",
+    "Dip a little and drive the bar up with your legs.",
+    "Drop straight under it into an overhead squat, punching your arms to lockout.",
+    "Stand up with the bar overhead."
+  ],
+  "comment": "Builds speed and confidence under the bar for the snatch. The bar should hardly rise, as it is you who goes down. Get comfortable in the overhead squat before you try."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "chest-supported-dumbbell-row",
+  "name": "Chest Supported Dumbbell Row",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Lats",
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-row",
+    "seated-machine-row",
+    "barbell-row",
+    "t-bar-row",
+    "seal-row",
+    "incline-barbell-row"
+  ],
+  "steps": [
+    "Set a bench to around 30 to 45 degrees and lie on it chest down, a dumbbell in each hand.",
+    "Let your arms hang straight.",
+    "Pull your elbows back past your ribs and squeeze your shoulder blades together.",
+    "Lower until your upper back is stretched."
+  ],
+  "comment": "The bench holds you up, so the lower back rests and you can't cheat with your body. Keep your chest on the pad. Elbows close hits more of the lats, elbows wide more of the upper back."
+}

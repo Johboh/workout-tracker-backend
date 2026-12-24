@@ -1,0 +1,35 @@
+{
+  "id": "reverse-grip-bench-press",
+  "name": "Reverse-Grip Bench Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "bench-press",
+    "incline-bench-press",
+    "dumbbell-chest-press",
+    "incline-dumbbell-press",
+    "machine-chest-press",
+    "reverse-band-bench-press"
+  ],
+  "steps": [
+    "Lie on the bench and take the bar with your palms facing your face, a bit wider than your shoulders.",
+    "Have someone help you lift it out.",
+    "Lower to your lower ribs with your elbows close to your body.",
+    "Press up and slightly back."
+  ],
+  "comment": "Hits the upper chest and can feel better on sore shoulders. The thumb must be wrapped around the bar, and a spotter is a good idea, since this grip slips more easily."
+}

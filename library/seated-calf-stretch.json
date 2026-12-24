@@ -1,0 +1,28 @@
+{
+  "id": "seated-calf-stretch",
+  "name": "Seated Calf Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "wall-calf-stretch",
+    "foam-roll-calves",
+    "ankle-rolls",
+    "downward-dog"
+  ],
+  "steps": [
+    "Sit on the floor with one leg straight.",
+    "Put a towel or strap around the ball of that foot.",
+    "Pull your toes gently towards you with the knee straight.",
+    "Hold for 30 seconds and change legs."
+  ],
+  "comment": "A calf stretch you can do without standing. Bend the knee slightly to reach the deeper calf muscle."
+}

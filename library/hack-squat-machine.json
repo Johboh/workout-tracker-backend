@@ -1,0 +1,34 @@
+{
+  "id": "hack-squat-machine",
+  "name": "Hack Squat Machine",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "smith-machine-squat",
+    "leg-press",
+    "squat",
+    "belt-squat",
+    "front-squat",
+    "pendulum-squat"
+  ],
+  "steps": [
+    "Stand on the platform with your back and shoulders against the pads, feet at shoulder width.",
+    "Release the safety handles.",
+    "Bend your knees and sink as far as your heels stay flat and your lower back stays on the pad.",
+    "Push up without locking your knees hard."
+  ],
+  "comment": "Heavy work for the thighs without having to balance a bar. Feet low on the platform gives more thigh, feet high more glutes. Lock the safeties before you step out."
+}

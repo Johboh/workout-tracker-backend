@@ -1,0 +1,37 @@
+{
+  "id": "seated-machine-row",
+  "name": "Seated Machine Row",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Lats",
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "barbell-row",
+    "t-bar-row",
+    "close-grip-seated-cable-row",
+    "chest-supported-dumbbell-row",
+    "inverted-row",
+    "dumbbell-row"
+  ],
+  "steps": [
+    "Set the chest pad so you can just reach the handles with straight arms.",
+    "Sit tall with your chest on the pad.",
+    "Pull the handles back until your hands are beside your ribs.",
+    "Squeeze your shoulder blades together and let your arms straighten again."
+  ],
+  "comment": "A row without strain on the lower back. The narrow handles hit the lats more, the wide ones the upper back. Leave your chest on the pad when it gets heavy."
+}

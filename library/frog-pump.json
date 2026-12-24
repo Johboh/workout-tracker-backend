@@ -1,0 +1,34 @@
+{
+  "id": "frog-pump",
+  "name": "Frog Pump",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Abductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-frog-pump",
+    "glute-bridge",
+    "banded-glute-bridge",
+    "barbell-glute-bridge",
+    "single-leg-glute-bridge",
+    "single-leg-hip-thrust"
+  ],
+  "steps": [
+    "Lie on your back, bend your knees outwards and press your soles against each other.",
+    "Pull your heels in close to your hips.",
+    "Push the feet into the floor and lift your hips.",
+    "Squeeze your glutes at the top and lower a short way."
+  ],
+  "comment": "A quick glute exercise with a short range, best with many reps. If you don't feel it in the glutes, move your feet a bit in or out."
+}

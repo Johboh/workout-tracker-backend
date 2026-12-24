@@ -1,0 +1,33 @@
+{
+  "id": "cable-preacher-curl",
+  "name": "Cable Preacher Curl",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "barbell-preacher-curl",
+    "dumbbell-preacher-curl",
+    "spider-curl",
+    "machine-biceps-curl",
+    "barbell-prone-incline-curl",
+    "ez-bar-prone-incline-curl"
+  ],
+  "steps": [
+    "Move a preacher bench up to the low pulley and attach a bar.",
+    "Rest your upper arms on the pad and hold the bar with your palms up.",
+    "Curl until your forearms are nearly upright.",
+    "Lower slowly until your arms are almost straight."
+  ],
+  "comment": "The cable pulls all the way, also at the top where a bar gets easy. Don't let the weight yank your elbows straight at the bottom."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mountain-climbers",
+  "name": "Mountain Climbers",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "plank",
+    "plank-with-shoulder-taps",
+    "hollow-hold",
+    "dead-bug",
+    "kneeling-plank",
+    "plank-with-leg-raise"
+  ],
+  "steps": [
+    "Start in a straight-arm plank with your hands under your shoulders.",
+    "Bring one knee up towards your chest.",
+    "Switch legs with a quick hop.",
+    "Continue in a steady rhythm."
+  ],
+  "comment": "A stomach exercise and a pulse raiser. The hips should stay at the height of the shoulders. Slow down if your backside starts bouncing."
+}

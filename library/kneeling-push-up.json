@@ -1,0 +1,36 @@
+{
+  "id": "kneeling-push-up",
+  "name": "Kneeling Push-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "push-up",
+    "archer-push-up",
+    "decline-push-up",
+    "incline-push-up",
+    "parallette-push-up",
+    "ring-push-up"
+  ],
+  "steps": [
+    "Kneel and place your hands a little wider than your shoulders.",
+    "Straighten your body from knees to head.",
+    "Lower your chest to just above the floor.",
+    "Push up until your arms are straight."
+  ],
+  "comment": "An easier push-up with the same movement. Go all the way down, and mix in slow lowerings on your toes to move on to the full version."
+}

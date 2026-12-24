@@ -1,0 +1,38 @@
+{
+  "id": "one-arm-kettlebell-swing",
+  "name": "One-Arm Kettlebell Swing",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Adductors",
+    "Forearm Flexors",
+    "Obliques"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "kettlebell-clean",
+    "kettlebell-swing",
+    "kettlebell-snatch",
+    "double-kettlebell-snatch",
+    "dumbbell-snatch",
+    "medicine-ball-scoop-throw"
+  ],
+  "steps": [
+    "Set the kettlebell in front of you, push your hips back and take it with one hand.",
+    "Pull it back high between your thighs.",
+    "Snap your hips forward so it floats up to chest height with a loose arm.",
+    "Let it swing back and catch it with your hips. Change hands after the set or in the air."
+  ],
+  "comment": "Like the two-handed swing but with a twist to fight against. Keep both shoulders facing forward at the bottom, where the weight wants to turn you."
+}

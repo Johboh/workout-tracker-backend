@@ -1,0 +1,31 @@
+{
+  "id": "straight-arm-lat-pulldown",
+  "name": "Straight Arm Lat Pulldown",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rotator Cuff",
+    "Rear Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "rope-lat-pulldown",
+    "machine-pullover",
+    "dumbbell-pullover"
+  ],
+  "steps": [
+    "Stand facing the high pulley and hold a bar at shoulder width, palms down.",
+    "Step back, lean forward a little and stretch your arms.",
+    "Press the bar down in an arc to your thighs without bending your elbows further.",
+    "Return until your arms are at head height."
+  ],
+  "comment": "Isolates the lats, and is a good way to learn to feel them before rows and pulldowns. If your triceps burn most, the weight is too high."
+}

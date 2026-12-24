@@ -1,0 +1,34 @@
+{
+  "id": "dragon-flag",
+  "name": "Dragon Flag",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques",
+    "Lats"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-knee-raise",
+    "lying-leg-raise",
+    "suspension-reverse-crunch",
+    "stability-ball-knee-tuck",
+    "flutter-kicks",
+    "jackknife-sit-up"
+  ],
+  "steps": [
+    "Lie on a bench and hold on to it behind your head.",
+    "Roll your weight up onto your upper back with your legs pointing up.",
+    "Lower your whole body as one straight piece.",
+    "Stop just above the bench and pull back up."
+  ],
+  "comment": "A very hard stomach exercise made famous by Bruce Lee. Only shoulders and upper back touch the bench. Start with bent knees or do just the way down."
+}

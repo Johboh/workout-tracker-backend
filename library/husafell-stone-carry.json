@@ -1,0 +1,39 @@
+{
+  "id": "husafell-stone-carry",
+  "name": "Husafell Stone Carry",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Forearm Flexors",
+    "Biceps",
+    "Obliques",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Quads",
+    "Abs",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "distanceM"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "farmers-walk",
+    "frame-carry",
+    "conans-wheel",
+    "yoke-carry",
+    "sandbag-carry",
+    "suitcase-carry"
+  ],
+  "steps": [
+    "Tip the stone up, put your arms around it and lock your hands or wrists.",
+    "Stand up with it high against your chest.",
+    "Lean back slightly and walk with short steps.",
+    "Go as far as you can, then lower it with bent knees."
+  ],
+  "comment": "From Iceland, where a real stone was carried around a sheep pen. Breathing is the hard part, so take small, quick breaths. A sandbag or keg works too."
+}

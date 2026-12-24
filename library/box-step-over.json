@@ -1,0 +1,37 @@
+{
+  "id": "box-step-over",
+  "name": "Box Step-Over",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "suggest": false,
+  "similar": [
+    "step-up",
+    "step-down",
+    "barbell-step-up",
+    "cable-step-up",
+    "dumbbell-step-up",
+    "bodyweight-reverse-lunge"
+  ],
+  "steps": [
+    "Stand facing a box, with or without dumbbells in your hands.",
+    "Step up with one foot, then the other.",
+    "Step down on the far side, one foot at a time.",
+    "Turn around and go back over."
+  ],
+  "comment": "Endurance for the legs at a steady pace. You don't have to straighten up completely on top. Change the leading leg now and then."
+}

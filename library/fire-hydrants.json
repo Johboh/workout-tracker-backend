@@ -1,0 +1,34 @@
+{
+  "id": "fire-hydrants",
+  "name": "Fire Hydrants",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Abductors"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-glute-kickback",
+    "donkey-kick",
+    "machine-glute-kickback",
+    "standing-machine-glute-kickback",
+    "monster-walk",
+    "hip-abduction-machine"
+  ],
+  "steps": [
+    "Get on hands and knees with your back flat.",
+    "Lift one knee out to the side, still bent at a right angle.",
+    "Pause as high as you can without leaning.",
+    "Lower it with control. Finish one side first."
+  ],
+  "comment": "Named after what it looks like. Trains the outer part of the glutes and works well before running or squats. The trunk stays level the whole time."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "smith-machine-calf-raise",
+  "name": "Smith Machine Calf Raise",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "seated-calf-raise",
+    "standing-calf-raise",
+    "leg-press-calf-raise",
+    "barbell-seated-calf-raise",
+    "barbell-standing-calf-raise",
+    "donkey-calf-raise"
+  ],
+  "steps": [
+    "Put a step or plate under the bar and stand on it with the balls of your feet, the bar across your shoulders.",
+    "Unhook and stand with straight knees.",
+    "Lower your heels as far as possible.",
+    "Rise up high on your toes and pause."
+  ],
+  "comment": "A standing calf raise without a special machine. Check that the step can't tip. Slow at the bottom, no bounce."
+}

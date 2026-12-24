@@ -1,0 +1,35 @@
+{
+  "id": "leg-press",
+  "name": "Leg Press",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hack-squat-machine",
+    "smith-machine-squat",
+    "seated-leg-press",
+    "squat",
+    "vertical-leg-press",
+    "single-leg-leg-press"
+  ],
+  "steps": [
+    "Sit with your back and hips against the pads and your feet at shoulder width in the middle of the platform.",
+    "Push it away and release the catches.",
+    "Lower until your knees are bent to about a right angle or deeper, with your hips still on the seat.",
+    "Press through your whole feet until your legs are nearly straight."
+  ],
+  "comment": "Lots of leg work with little demand on back and balance. When your hips curl up from the seat, you have gone too deep. Don't slam your knees straight."
+}

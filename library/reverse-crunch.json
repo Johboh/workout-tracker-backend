@@ -1,0 +1,35 @@
+{
+  "id": "reverse-crunch",
+  "name": "Reverse Crunch",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-knee-raise",
+    "lying-leg-raise",
+    "suspension-reverse-crunch",
+    "cable-reverse-crunch",
+    "jackknife-sit-up",
+    "flutter-kicks"
+  ],
+  "steps": [
+    "Lie face up, knees bent above your hips and arms by your sides.",
+    "Tighten your stomach.",
+    "Roll your hips off the floor and bring your knees towards your chest.",
+    "Lower the hips slowly, one bit of the back at a time."
+  ],
+  "comment": "A crunch from below. Lift the hips, don't swing the legs. Holding on to something behind your head makes it steadier."
+}

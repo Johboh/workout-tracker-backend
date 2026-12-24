@@ -1,0 +1,27 @@
+{
+  "id": "forearm-stretch",
+  "name": "Forearm Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Forearm Flexors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "wrist-circles",
+    "triceps-stretch",
+    "standing-biceps-stretch"
+  ],
+  "steps": [
+    "Lace your fingers and turn your palms away from your body.",
+    "Straighten your arms in front of your chest.",
+    "Push your palms forward until the inside of your forearms stretches.",
+    "Hold for 20 to 30 seconds."
+  ],
+  "comment": "Relief for forearms tired from gripping or typing. If your fingers hurt, stretch one hand at a time by pulling it back with the other."
+}

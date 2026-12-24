@@ -1,0 +1,41 @@
+{
+  "id": "romanian-deadlift",
+  "name": "Romanian Deadlift",
+  "aliases": [
+    "RDL"
+  ],
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "dumbbell-romanian-deadlift",
+    "deadlift",
+    "cable-romanian-deadlift",
+    "stiff-legged-deadlift",
+    "smith-machine-romanian-deadlift",
+    "kettlebell-stiff-legged-deadlift"
+  ],
+  "steps": [
+    "Stand with the bar against your thighs, hands just outside your legs and knees slightly bent.",
+    "Push your hips straight back and let the bar slide down along your legs. Your back stays flat and your knees hardly move.",
+    "Go down until the back of your thighs is tight, usually somewhere below the knees.",
+    "Bring your hips forward to stand up, squeezing your backside at the top."
+  ],
+  "comment": "Trains the back of the thighs and the backside in a stretched position. The hips decide the depth, not the floor: if your back begins to round, you have gone far enough. Keep the bar in contact with your legs to spare your lower back."
+}

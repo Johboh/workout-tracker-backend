@@ -1,0 +1,39 @@
+{
+  "id": "burpee-over-bar",
+  "name": "Burpee Over Bar",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Chest",
+    "Quads",
+    "Front Deltoids",
+    "Glutes",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Triceps",
+    "Abs",
+    "Hamstrings"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "burpee",
+    "burpee-broad-jump",
+    "devils-press",
+    "mountain-climbers"
+  ],
+  "steps": [
+    "Lie down with your chest on the floor beside or facing a loaded bar.",
+    "Push up and bring your feet in under you.",
+    "Jump over the bar with both feet.",
+    "Turn if needed and go down on the other side."
+  ],
+  "comment": "A burpee with a small jump sideways or forwards, common in CrossFit. Save energy by standing up only as much as the jump requires. Start with a low obstacle."
+}

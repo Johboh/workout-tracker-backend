@@ -1,0 +1,32 @@
+{
+  "id": "dumbbell-walking-lunge",
+  "name": "Dumbbell Walking Lunge",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-lunge",
+    "barbell-walking-lunge",
+    "walking-lunge",
+    "sandbag-walking-lunge"
+  ],
+  "steps": [
+    "Pick up your dumbbells and stand at the start of a clear path.",
+    "Step out and sink until the rear knee nearly brushes the floor.",
+    "Rise through the front leg and carry the rear leg forward into the next step.",
+    "Go on for the planned number of steps."
+  ],
+  "comment": "Good for legs and stamina in one. Put the weights down when your steps get short or your knees start touching hard, and don't look at your feet all the way."
+}

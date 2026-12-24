@@ -1,0 +1,29 @@
+{
+  "id": "forearm-supination",
+  "name": "Forearm Supination",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Forearm Extensors",
+    "Forearm Flexors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "forearm-pronation",
+    "radial-deviation",
+    "ulnar-deviation"
+  ],
+  "steps": [
+    "Stand next to a pulley at elbow height with your elbow bent and close to your body.",
+    "Hold the strap so the cable pulls your palm down.",
+    "Turn your forearm until the palm faces the ceiling.",
+    "Go back under control."
+  ],
+  "comment": "The opposite of pronation, done by the biceps and a small forearm muscle. The upper arm stays still. Do both directions to keep the elbow in balance."
+}

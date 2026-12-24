@@ -1,0 +1,40 @@
+{
+  "id": "bear-crawl",
+  "name": "Bear Crawl",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Obliques",
+    "Front Deltoids",
+    "Quads",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Glutes",
+    "Triceps"
+  ],
+  "fields": [
+    "extraWeight",
+    "bodyweight",
+    "distanceM"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hollow-hold",
+    "plank",
+    "mountain-climbers",
+    "plank-with-shoulder-taps",
+    "plank-to-push-up",
+    "inchworm"
+  ],
+  "steps": [
+    "Start on hands and feet with your knees bent under you, just above the floor.",
+    "Move one hand and the opposite foot forward at the same time.",
+    "Follow with the other pair.",
+    "Continue forward with short steps and a flat back."
+  ],
+  "comment": "Works the whole trunk along with shoulders and thighs, and gets you out of breath. Keep your hips low. It is harder slow than fast."
+}

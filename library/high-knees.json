@@ -1,0 +1,33 @@
+{
+  "id": "high-knees",
+  "name": "High Knees",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hip flexor",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Calves"
+  ],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "carioca",
+    "forward-leg-swings",
+    "jumping-jacks",
+    "butt-kicks",
+    "inchworm",
+    "walking-leg-cradle"
+  ],
+  "steps": [
+    "Stand with your feet at hip width.",
+    "Run on the spot and bring your knees up to hip height.",
+    "Swing your arms and land on the balls of your feet.",
+    "Continue for 20 to 30 seconds."
+  ],
+  "comment": "A warm-up that gets both hips and heart started. Upright posture is worth more than speed. March if you don't want to jump."
+}

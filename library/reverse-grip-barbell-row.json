@@ -1,0 +1,38 @@
+{
+  "id": "reverse-grip-barbell-row",
+  "name": "Reverse-Grip Barbell Row",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Lats",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Rear Deltoids",
+    "Lower Back",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "barbell-row",
+    "t-bar-row",
+    "seated-machine-row",
+    "chest-supported-dumbbell-row",
+    "incline-barbell-row",
+    "pendlay-row"
+  ],
+  "steps": [
+    "Hold the bar at shoulder width with your palms forward.",
+    "Bend your knees slightly and lean forward from the hips, back flat.",
+    "Pull the bar along your thighs to your navel, elbows close to your sides.",
+    "Lower until your arms are straight."
+  ],
+  "comment": "Turning the palms forward keeps the elbows in and gives the biceps more to do. If the wrists or elbows complain, try an EZ bar."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "concentration-curl",
+  "name": "Concentration Curl",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-preacher-curl",
+    "barbell-preacher-curl",
+    "spider-curl",
+    "cable-preacher-curl",
+    "machine-biceps-curl",
+    "barbell-prone-incline-curl"
+  ],
+  "steps": [
+    "Sit with your legs apart and lean forward, a dumbbell in one hand.",
+    "Rest the back of that upper arm against the inside of your thigh.",
+    "Curl the dumbbell up towards your shoulder.",
+    "Squeeze at the top and lower until the arm is straight."
+  ],
+  "comment": "The thigh locks the arm in place, so nothing but the biceps moves the weight. Feel over load here: a light dumbbell and slow reps are the point."
+}

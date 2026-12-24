@@ -1,0 +1,35 @@
+{
+  "id": "handstand-push-up",
+  "name": "Handstand Push-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "overhead-press",
+    "pike-push-up",
+    "dumbbell-shoulder-press",
+    "machine-shoulder-press",
+    "push-press",
+    "arnold-press"
+  ],
+  "steps": [
+    "Put your hands on the floor a bit wider than your shoulders, close to a wall, and kick up into a handstand.",
+    "Tighten your body with your heels against the wall.",
+    "Lower until your head lightly touches the floor or a pad.",
+    "Press up until your arms are straight."
+  ],
+  "comment": "An overhead press with your whole body weight. The head should land in front of the hands so the three form a triangle. Pike push-ups are the way to build up to it."
+}

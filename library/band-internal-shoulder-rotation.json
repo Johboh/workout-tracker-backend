@@ -1,0 +1,28 @@
+{
+  "id": "band-internal-shoulder-rotation",
+  "name": "Band Internal Shoulder Rotation",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-internal-shoulder-rotation",
+    "dumbbell-horizontal-internal-shoulder-rotation",
+    "lying-dumbbell-internal-shoulder-rotation"
+  ],
+  "steps": [
+    "Fasten the band at elbow height and stand with your working arm towards it.",
+    "Bend the elbow to a right angle and hold it by your side, forearm pointing at the anchor.",
+    "Turn the forearm in towards your stomach.",
+    "Go back with control."
+  ],
+  "comment": "Strengthens the front of the rotator cuff. The elbow shouldn't leave your side. Do the outward rotation as well, since that is the side most people lack."
+}

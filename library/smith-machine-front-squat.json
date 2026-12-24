@@ -1,0 +1,36 @@
+{
+  "id": "smith-machine-front-squat",
+  "name": "Smith Machine Front Squat",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "front-squat",
+    "goblet-squat",
+    "dumbbell-goblet-squat",
+    "overhead-squat",
+    "kettlebell-front-squat",
+    "landmine-squat"
+  ],
+  "steps": [
+    "Set the bar at chest height and step in so it lies across the front of your shoulders, arms crossed or fingers under it.",
+    "Lift your elbows and unhook.",
+    "Squat straight down with your chest up.",
+    "Drive up to standing."
+  ],
+  "comment": "All about the thighs, with no fear of the bar rolling off. Have your feet slightly in front of the bar. High elbows stop your upper back from collapsing."
+}

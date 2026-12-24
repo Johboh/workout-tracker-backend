@@ -1,0 +1,35 @@
+{
+  "id": "camel-pose",
+  "name": "Camel Pose",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Abs",
+    "Chest",
+    "Front Deltoids",
+    "Middle Deltoids",
+    "Hip flexor",
+    "Quads"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "wheel-pose",
+    "doorway-stretch",
+    "puppy-pose",
+    "wall-chest-stretch",
+    "cobra-pose",
+    "sphinx-pose"
+  ],
+  "steps": [
+    "Kneel with your knees at hip width and your hands on your lower back.",
+    "Push your hips forward and lift your chest.",
+    "Lean back and reach for your heels, one hand at a time.",
+    "Breathe there for a few breaths, then come up with your hands on your hips."
+  ],
+  "comment": "Opens the whole front, from thighs to chest. The lift in the chest comes before the bend. Stay with hands on your back if your heels are far away."
+}

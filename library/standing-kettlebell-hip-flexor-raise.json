@@ -1,0 +1,32 @@
+{
+  "id": "standing-kettlebell-hip-flexor-raise",
+  "name": "Standing Kettlebell Hip Flexor Raise",
+  "aliases": [
+    "Kettlebell Knee Raise"
+  ],
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Tibialis anterior"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "banded-hip-march",
+    "hanging-knee-raise"
+  ],
+  "steps": [
+    "Stand on a low step on one leg and hang a kettlebell over the toes of the other foot.",
+    "Hold on to something for balance.",
+    "Pull the toes up and raise the knee to hip height or higher.",
+    "Lower slowly until the leg hangs straight."
+  ],
+  "comment": "Direct strength for the muscles that lift the thigh, which sprinters and kickers need. Stand upright: leaning back makes it easier and moves the work away."
+}

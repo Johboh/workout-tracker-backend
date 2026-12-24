@@ -1,0 +1,33 @@
+{
+  "id": "cable-crunch",
+  "name": "Cable Crunch",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "crunch",
+    "sit-up",
+    "machine-crunch",
+    "decline-crunch",
+    "stability-ball-crunch",
+    "cross-body-crunch"
+  ],
+  "steps": [
+    "Attach a rope to the high pulley and kneel facing the machine, about an arm's length away.",
+    "Hold the ends of the rope beside your head and lean forward slightly.",
+    "Curl your ribs towards your hips by rounding your back. Your hips stay where they are.",
+    "Hold the squeeze for a moment, then unroll slowly until your stomach is stretched."
+  ],
+  "comment": "One of the few stomach exercises where it is easy to add weight in small steps. It should be a curl of the spine: if you sit back on your heels or pull with your arms, the stomach gets off lightly."
+}

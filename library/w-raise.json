@@ -1,0 +1,33 @@
+{
+  "id": "w-raise",
+  "name": "W Raise",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "i-raise",
+    "y-raise",
+    "t-raise",
+    "cable-y-raise",
+    "wall-slides",
+    "scaption"
+  ],
+  "steps": [
+    "Lie on your chest on an incline bench with light dumbbells and let your arms hang.",
+    "Bend your elbows and lift them out and back.",
+    "At the top, turn your hands up so arms and head form a W.",
+    "Squeeze the shoulder blades towards each other, then lower."
+  ],
+  "comment": "Trains the upper back and the outward rotation of the shoulders, a good counterweight to a lot of pressing. The elbows should stay lower than your shoulders."
+}

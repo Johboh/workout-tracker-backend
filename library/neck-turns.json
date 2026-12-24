@@ -1,0 +1,28 @@
+{
+  "id": "neck-turns",
+  "name": "Neck Turns",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "side-neck-stretch",
+    "neck-circles",
+    "neck-nods",
+    "neck-stretch-with-clasped-hands"
+  ],
+  "steps": [
+    "Sit or stand upright and look straight ahead.",
+    "Turn your head slowly to one side as far as it goes easily.",
+    "Wait a second or two.",
+    "Turn to the other side."
+  ],
+  "comment": "Restores the rotation of the neck, for instance before driving or swimming. The chin moves level with the floor."
+}

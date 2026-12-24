@@ -1,0 +1,34 @@
+{
+  "id": "plank-with-shoulder-taps",
+  "name": "Plank with Shoulder Taps",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "plank",
+    "mountain-climbers",
+    "hollow-hold",
+    "plank-with-leg-raise",
+    "kneeling-plank",
+    "kettlebell-plank-pull-through"
+  ],
+  "steps": [
+    "Stand in a straight-arm plank with your feet at hip width or wider.",
+    "Tighten your stomach and glutes.",
+    "Lift one hand and touch the opposite shoulder.",
+    "Put it down and do the other side."
+  ],
+  "comment": "The body wants to tilt every time a hand leaves the floor. The slower you go, the more your stomach has to do."
+}

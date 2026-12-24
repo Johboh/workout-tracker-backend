@@ -1,0 +1,42 @@
+{
+  "id": "double-kettlebell-clean-and-press",
+  "name": "Double Kettlebell Clean & Press",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids",
+    "Forearm Flexors",
+    "Adductors",
+    "Trapezius",
+    "Obliques",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "double-kettlebell-clean-and-jerk",
+    "kettlebell-clean-and-press",
+    "clean-and-press",
+    "kettlebell-clean-and-jerk",
+    "clean-and-jerk",
+    "thruster"
+  ],
+  "steps": [
+    "Swing two kettlebells back between your legs.",
+    "Drive your hips forward and bring them to your chest.",
+    "Brace with straight legs.",
+    "Press both up until your arms are locked.",
+    "Lower them to your chest and let them drop into the next swing."
+  ],
+  "comment": "Pulls from the hips and presses from the shoulders in one exercise. The press is the limit, so pick the weight for that. Squeeze your glutes to protect the lower back."
+}

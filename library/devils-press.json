@@ -1,0 +1,42 @@
+{
+  "id": "devils-press",
+  "name": "Devil's Press",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Chest",
+    "Quads",
+    "Front Deltoids",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Triceps",
+    "Abs",
+    "Calves",
+    "Forearm Flexors",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "burpee",
+    "thruster",
+    "clean-and-jerk",
+    "burpee-broad-jump",
+    "burpee-over-bar",
+    "front-squat"
+  ],
+  "steps": [
+    "Put two dumbbells on the floor, hold on to them and jump your feet back.",
+    "Lower your chest to the floor between them, then push up.",
+    "Jump your feet forward, outside the dumbbells.",
+    "Swing the dumbbells between your legs and in one motion up over your head.",
+    "Finish standing with straight arms, then set them down."
+  ],
+  "comment": "A burpee followed by a double snatch, and as tiring as it sounds. Let the hips throw the weight. Find a pace you can breathe at, and keep the back flat when you get tired."
+}

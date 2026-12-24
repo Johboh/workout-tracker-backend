@@ -1,0 +1,30 @@
+{
+  "id": "one-arm-bar-hang",
+  "name": "One-Arm Bar Hang",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Forearm Flexors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "bodyweight",
+    "time"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "bar-hang",
+    "towel-dead-hang",
+    "hangboard-dead-hang",
+    "flexed-arm-hang",
+    "scapular-pull-up"
+  ],
+  "steps": [
+    "Hang from the bar with both hands.",
+    "Pull the shoulders down and let go with one hand.",
+    "Hold with the other arm straight, without spinning.",
+    "Take hold again and switch."
+  ],
+  "comment": "Doubles the demand on your grip. Leave two fingers of the other hand on the bar until you are strong enough. The shoulder should be active, never loose."
+}

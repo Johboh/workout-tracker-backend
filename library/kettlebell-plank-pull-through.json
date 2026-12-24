@@ -1,0 +1,34 @@
+{
+  "id": "kettlebell-plank-pull-through",
+  "name": "Kettlebell Plank Pull Through",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "plank",
+    "dead-bug",
+    "hollow-hold",
+    "plank-with-shoulder-taps",
+    "kneeling-plank",
+    "plank-with-leg-raise"
+  ],
+  "steps": [
+    "Stand in a straight-arm plank, feet wide, with a kettlebell on the floor just outside one hand.",
+    "Reach under your body with the opposite hand and grip it.",
+    "Drag it across to the other side.",
+    "Put the hand down and pull it back with the other."
+  ],
+  "comment": "A plank with a job that tries to twist you. Hips still and level is the goal. A wider stance makes it easier."
+}

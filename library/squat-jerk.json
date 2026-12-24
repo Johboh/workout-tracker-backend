@@ -1,0 +1,41 @@
+{
+  "id": "squat-jerk",
+  "name": "Squat Jerk",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Triceps",
+    "Middle Deltoids",
+    "Trapezius",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "power-jerk",
+    "push-press",
+    "jerk",
+    "split-jerk",
+    "clean-and-press",
+    "log-press"
+  ],
+  "steps": [
+    "Start with the bar on your shoulders and your hands fairly wide.",
+    "Dip and drive straight up.",
+    "Drop into a full squat as you lock the bar overhead.",
+    "Settle at the bottom, then stand up."
+  ],
+  "comment": "The jerk that needs the least height on the bar and the most mobility and balance from you. Be secure in a narrow overhead squat before you try it with weight."
+}

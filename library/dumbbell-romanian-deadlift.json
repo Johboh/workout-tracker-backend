@@ -1,0 +1,37 @@
+{
+  "id": "dumbbell-romanian-deadlift",
+  "name": "Dumbbell Romanian Deadlift",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "romanian-deadlift",
+    "b-stance-romanian-deadlift",
+    "single-leg-romanian-deadlift",
+    "cable-romanian-deadlift",
+    "smith-machine-romanian-deadlift",
+    "stiff-legged-deadlift"
+  ],
+  "steps": [
+    "Stand tall with the dumbbells in front of your thighs and your knees slightly bent.",
+    "Push your hips straight back and slide the weights down along your legs.",
+    "Go down to around mid-shin, or until the back of your thighs says stop.",
+    "Drive your hips forward to come up."
+  ],
+  "comment": "Loads the back of the thighs and the glutes in a stretch. It is a bow from the hips and not a squat: the knees keep their angle and the back stays flat."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "foam-roll-upper-back",
+  "name": "Foam Roll Upper Back",
+  "type": "mobility",
+  "equipment": "other",
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "upper-back-stretch",
+    "cat-cow",
+    "foam-roll-lats",
+    "childs-pose"
+  ],
+  "steps": [
+    "Lie with the roller across your upper back, knees bent and feet on the floor.",
+    "Hug yourself so your shoulder blades slide apart.",
+    "Lift your hips and roll between the middle of your back and the top of your shoulders.",
+    "Stop now and then and lean back gently over the roller."
+  ],
+  "comment": "Feels good after a day at a desk. Stay above the lowest ribs: the lower back is not made for the pressure."
+}

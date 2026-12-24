@@ -1,0 +1,33 @@
+{
+  "id": "seated-cable-chest-fly",
+  "name": "Seated Cable Chest Fly",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "standing-cable-fly",
+    "dumbbell-chest-fly",
+    "machine-chest-fly",
+    "cable-incline-chest-fly",
+    "pec-deck",
+    "high-to-low-cable-fly"
+  ],
+  "steps": [
+    "Place a bench with an upright back between two pulleys set at shoulder height.",
+    "Sit down with a handle in each hand and your arms out to the sides, elbows slightly bent.",
+    "Let your hands meet at chest height.",
+    "Open slowly until your chest is stretched."
+  ],
+  "comment": "The back support takes balance out of the picture, so you can focus on the chest. Keep your shoulders back against the pad when your hands meet."
+}

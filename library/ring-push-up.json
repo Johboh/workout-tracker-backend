@@ -1,0 +1,36 @@
+{
+  "id": "ring-push-up",
+  "name": "Ring Push-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "push-up",
+    "archer-push-up",
+    "decline-push-up",
+    "incline-push-up",
+    "kneeling-push-up",
+    "parallette-push-up"
+  ],
+  "steps": [
+    "Set the rings just above the floor and hold them with straight arms, body in a plank.",
+    "Turn your hands slightly out at the top.",
+    "Lower with the rings close to your chest.",
+    "Press up and bring them together."
+  ],
+  "comment": "The rings shake, so shoulders and trunk have to steady you. Start with the rings higher. Keep the straps from rubbing your arms."
+}

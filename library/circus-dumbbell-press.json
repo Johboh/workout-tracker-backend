@@ -1,0 +1,37 @@
+{
+  "id": "circus-dumbbell-press",
+  "name": "Circus Dumbbell Press",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Middle Deltoids",
+    "Triceps",
+    "Quads",
+    "Glutes",
+    "Obliques"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "one-arm-dumbbell-press",
+    "kettlebell-press",
+    "kettlebell-push-press",
+    "push-press",
+    "half-kneeling-one-arm-dumbbell-press",
+    "power-jerk"
+  ],
+  "steps": [
+    "Bring a thick, heavy dumbbell to one shoulder with both hands.",
+    "Let go with one hand and find your balance.",
+    "Dip your knees and drive the dumbbell upwards.",
+    "Lock your arm overhead and stand still, then lower it with both hands. Do the other side as well."
+  ],
+  "comment": "A strongman event where the legs do much of the lifting. Hold your body straight under the dumbbell. An ordinary dumbbell works fine for practice."
+}

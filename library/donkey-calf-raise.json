@@ -1,0 +1,32 @@
+{
+  "id": "donkey-calf-raise",
+  "name": "Donkey Calf Raise",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "seated-calf-raise",
+    "standing-calf-raise",
+    "heel-raise",
+    "eccentric-heel-drop",
+    "single-leg-heel-raise",
+    "barbell-seated-calf-raise"
+  ],
+  "steps": [
+    "Stand on a step with the balls of your feet, bend forward at the hips and rest your forearms on a bench.",
+    "Straighten your knees.",
+    "Lower your heels as far as you can.",
+    "Push up high on your toes and pause."
+  ],
+  "comment": "The bent hips give the calves an extra stretch. A belt with weight, or a patient training partner on your lower back, adds load. Slow at the bottom."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "crucifix-hold",
+  "name": "Crucifix Hold",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-lateral-raise",
+    "cable-lateral-raise",
+    "machine-lateral-raise",
+    "resistance-band-lateral-raise",
+    "scaption",
+    "lu-raise"
+  ],
+  "steps": [
+    "Stand with a light weight in each hand.",
+    "Raise your arms out to the sides to shoulder height, thumbs up or palms down.",
+    "Lock your elbows and breathe calmly.",
+    "Hold until your arms begin to sink."
+  ],
+  "comment": "A test of the shoulders and of patience. Very little weight is needed, and leaning back only fools yourself."
+}

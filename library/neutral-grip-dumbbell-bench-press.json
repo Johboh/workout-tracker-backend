@@ -1,0 +1,34 @@
+{
+  "id": "neutral-grip-dumbbell-bench-press",
+  "name": "Neutral-Grip Dumbbell Bench Press",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-chest-press",
+    "bench-press",
+    "machine-chest-press",
+    "dumbbell-floor-press",
+    "reverse-grip-bench-press",
+    "smith-machine-reverse-grip-bench-press"
+  ],
+  "steps": [
+    "Lie on a bench with a dumbbell in each hand above your chest, palms facing each other.",
+    "Pull your shoulder blades back and down.",
+    "Lower with your elbows close to your body until your upper arms pass the bench.",
+    "Press up until your arms are straight."
+  ],
+  "comment": "Friendlier to the shoulders than an ordinary grip and somewhat heavier for the triceps. A good choice when bench press with a bar hurts."
+}

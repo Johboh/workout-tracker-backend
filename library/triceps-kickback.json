@@ -1,0 +1,31 @@
+{
+  "id": "triceps-kickback",
+  "name": "Triceps Kickback",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "triceps-pushdown-with-bar",
+    "triceps-pushdown-with-rope",
+    "crossbody-cable-triceps-extension",
+    "machine-triceps-extension",
+    "machine-triceps-press",
+    "reverse-grip-triceps-pushdown"
+  ],
+  "steps": [
+    "Lean forward with one hand on a bench and a dumbbell in the other.",
+    "Lift the elbow until your upper arm is along your side, level with the floor.",
+    "Straighten the arm behind you.",
+    "Hold for a second and bend back to a right angle."
+  ],
+  "comment": "Heaviest when the arm is straight, unlike most triceps exercises. A dropping elbow ruins it, so go light enough to hold it up through the last rep."
+}

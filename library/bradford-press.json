@@ -1,0 +1,36 @@
+{
+  "id": "bradford-press",
+  "name": "Bradford Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "sots-press",
+    "behind-the-neck-press",
+    "snatch-grip-behind-the-neck-press",
+    "overhead-press",
+    "push-press",
+    "dumbbell-shoulder-press"
+  ],
+  "steps": [
+    "Stand with a light bar resting on your front shoulders.",
+    "Press it just high enough to clear your head.",
+    "Move it over and lower it behind your neck to about ear height.",
+    "Press again and bring it back to the front. That is one rep."
+  ],
+  "comment": "Keeps the shoulders busy without a rest at the top. Leave it out if lowering behind the neck feels uncomfortable, and go light in any case."
+}

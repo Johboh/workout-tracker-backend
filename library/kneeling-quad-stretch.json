@@ -1,0 +1,29 @@
+{
+  "id": "kneeling-quad-stretch",
+  "name": "Kneeling Quad Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hip flexor",
+    "Quads"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "couch-stretch",
+    "standing-quad-stretch",
+    "heros-pose",
+    "foam-roll-quads"
+  ],
+  "steps": [
+    "Kneel on one knee with the other foot in front.",
+    "Reach back and take hold of the rear foot.",
+    "Pull the heel gently towards your backside.",
+    "Hold with your hips forward for 20 to 30 seconds, then change."
+  ],
+  "comment": "Adds the thigh to an ordinary hip flexor stretch. A towel around the foot helps you reach. Keep one hand on the floor or a chair for balance."
+}

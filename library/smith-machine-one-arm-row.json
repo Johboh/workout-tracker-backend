@@ -1,0 +1,37 @@
+{
+  "id": "smith-machine-one-arm-row",
+  "name": "Smith Machine One-Arm Row",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Lats",
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "one-arm-cable-row",
+    "dumbbell-row",
+    "landmine-one-arm-row",
+    "kettlebell-row",
+    "kroc-row",
+    "meadows-row"
+  ],
+  "steps": [
+    "Stand sideways to the bar set at about knee height, bend forward and grip the middle of it with one hand.",
+    "Rest your other hand on your thigh or the frame and unhook.",
+    "Pull the bar up beside your ribs.",
+    "Lower until the shoulder is stretched. Turn round for the other arm."
+  ],
+  "comment": "One-arm rowing on a fixed track. Stand so the bar rises next to your body and not into your knee. The shoulders stay level."
+}

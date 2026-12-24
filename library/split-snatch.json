@@ -1,0 +1,39 @@
+{
+  "id": "split-snatch",
+  "name": "Split Snatch",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Forearm Flexors",
+    "Trapezius",
+    "Quads",
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "power-snatch",
+    "snatch",
+    "snatch-pull",
+    "muscle-snatch",
+    "block-power-snatch",
+    "hang-power-snatch"
+  ],
+  "steps": [
+    "Take the wide grip and pull the bar as in a snatch.",
+    "Extend fully and pull it high.",
+    "Drop under with one foot forward and the other back, arms locked overhead.",
+    "Bring the front foot back, then the rear foot in, and stand."
+  ],
+  "comment": "A snatch that asks less of ankles and shoulders than the deep squat. The front foot should land flat and the back one on its toes. Train both sides."
+}

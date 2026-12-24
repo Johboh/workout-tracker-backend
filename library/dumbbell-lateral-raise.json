@@ -1,0 +1,33 @@
+{
+  "id": "dumbbell-lateral-raise",
+  "name": "Dumbbell Lateral Raise",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "cable-lateral-raise",
+    "machine-lateral-raise",
+    "resistance-band-lateral-raise",
+    "crucifix-hold",
+    "scaption",
+    "lu-raise"
+  ],
+  "steps": [
+    "Stand with the dumbbells hanging at your sides and your elbows slightly bent.",
+    "Lean forward just a touch and keep your shoulders down.",
+    "Raise both arms sideways, elbows first, and stop when your hands are about level with your shoulders.",
+    "Lower the weights slowly, and start the next rep before they rest against your legs."
+  ],
+  "comment": "Targets the side of the shoulders, which presses only partly reach. It takes less weight than you might think: swinging, or shrugging the shoulders to the ears, means it is too heavy."
+}

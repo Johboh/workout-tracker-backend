@@ -1,0 +1,33 @@
+{
+  "id": "seated-band-hip-abduction",
+  "name": "Seated Band Hip Abduction",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Abductors"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hip-abduction-machine",
+    "band-hip-abduction",
+    "banded-lateral-walk",
+    "cable-hip-abduction",
+    "banded-side-kick",
+    "clamshell"
+  ],
+  "steps": [
+    "Sit on the edge of a chair or bench with a short band just above your knees.",
+    "Place your feet at hip width.",
+    "Press your knees apart as far as you can.",
+    "Pause, then let them come back slowly."
+  ],
+  "comment": "A machine exercise done with a band. Lean forward, sit straight, or lean back to reach different parts of the hips. Do 15 to 30 reps."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "barbell-rollout",
+  "name": "Barbell Rollout",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques",
+    "Lats"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "kneeling-ab-wheel",
+    "plank",
+    "suspension-fallout",
+    "standing-ab-wheel"
+  ],
+  "steps": [
+    "Load a small round plate on each side of a bar and kneel behind it with your hands at shoulder width.",
+    "Tuck your pelvis under and brace your stomach.",
+    "Roll the bar forward as far as you can without your lower back sinking.",
+    "Pull it back until your shoulders are over the bar again."
+  ],
+  "comment": "Works like an ab wheel, with a bar you already have. Go only as far as you can hold your back still, and add a few centimetres as you get stronger."
+}

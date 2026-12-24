@@ -1,0 +1,33 @@
+{
+  "id": "standing-resistance-band-chest-fly",
+  "name": "Standing Resistance Band Chest Fly",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-chest-fly",
+    "machine-chest-fly",
+    "standing-cable-fly",
+    "pec-deck",
+    "cable-incline-chest-fly",
+    "dumbbell-incline-chest-fly"
+  ],
+  "steps": [
+    "Fasten a band behind you at chest height and hold an end in each hand.",
+    "Step forward with one foot, arms out to the sides, elbows slightly bent.",
+    "Bring your hands together in front of your chest.",
+    "Open slowly."
+  ],
+  "comment": "Isolates the chest with nothing but a band and a doorway or post. The end is the hardest part, so squeeze there. The bend in your elbows never changes."
+}

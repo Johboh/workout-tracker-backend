@@ -1,0 +1,35 @@
+{
+  "id": "dumbbell-plie-squat",
+  "name": "Dumbbell Plie Squat",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes",
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "sumo-squat",
+    "dumbbell-goblet-squat",
+    "goblet-squat",
+    "air-squat",
+    "dumbbell-squat",
+    "bodyweight-side-lunge"
+  ],
+  "steps": [
+    "Stand very wide with your toes turned well out and hold one dumbbell upright between your legs.",
+    "Keep your upper body tall.",
+    "Sink straight down with your knees following your toes.",
+    "Push through your heels and stand up."
+  ],
+  "comment": "The wide stance lets the inner thighs do a real share of the work. Stand on two low steps if the dumbbell reaches the floor too soon."
+}

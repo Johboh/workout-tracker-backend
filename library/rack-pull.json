@@ -1,0 +1,38 @@
+{
+  "id": "rack-pull",
+  "name": "Rack Pull",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Trapezius",
+    "Adductors",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "deadlift",
+    "trap-bar-deadlift-with-high-handles",
+    "trap-bar-deadlift-with-low-handles",
+    "banded-deadlift",
+    "clean-deadlift",
+    "deadlift-with-chains"
+  ],
+  "steps": [
+    "Set the bar on pins or blocks somewhere between mid-shin and just above the knee.",
+    "Grip it as in a deadlift, back flat and shoulders over the bar.",
+    "Push your hips forward and stand up straight.",
+    "Lower it back to the pins without dropping it."
+  ],
+  "comment": "The top part of a deadlift, for the back, glutes and grip. It is tempting to load far too much. Choose a weight where your back looks the same as in your normal deadlift."
+}

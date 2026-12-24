@@ -1,0 +1,32 @@
+{
+  "id": "front-splits",
+  "name": "Front Splits",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hip flexor",
+    "Quads",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "kneeling-hip-flexor-stretch",
+    "couch-stretch",
+    "lizard-pose",
+    "standing-hamstring-stretch",
+    "half-splits",
+    "worlds-greatest-stretch"
+  ],
+  "steps": [
+    "Kneel on one knee with the other leg straight in front of you, hands on the floor or on blocks.",
+    "Slide the front heel forward and the back knee backwards.",
+    "Go down until the stretch is strong but bearable, hips facing forward.",
+    "Breathe for 30 seconds and slide back up. Do both sides."
+  ],
+  "comment": "A long-term goal for hip flexors and hamstrings. Always warm. A little three times a week gets you there faster than forcing it."
+}

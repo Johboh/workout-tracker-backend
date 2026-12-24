@@ -1,0 +1,37 @@
+{
+  "id": "hiking",
+  "name": "Hiking",
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Glutes",
+    "Quads",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Hip flexor",
+    "Tibialis anterior"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "calories",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "walking",
+    "rucking",
+    "treadmill-walking",
+    "stair-climber"
+  ],
+  "steps": [
+    "Pick a route that fits your fitness and the daylight.",
+    "Start slowly and find a pace you can keep for hours.",
+    "Shorten your steps uphill.",
+    "Walk down with soft knees, and take breaks before you are worn out."
+  ],
+  "comment": "Long, easy training that hardly feels like it. The way down is what makes your thighs sore. Bring water, food and an extra layer."
+}

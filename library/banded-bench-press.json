@@ -1,0 +1,36 @@
+{
+  "id": "banded-bench-press",
+  "name": "Banded Bench Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps",
+    "extraWeight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "bench-press",
+    "dumbbell-chest-press",
+    "machine-chest-press",
+    "pause-bench-press",
+    "pin-bench-press",
+    "bench-press-with-chains"
+  ],
+  "steps": [
+    "Fasten a band to the floor or the bottom of the rack on each side and loop it over each end of the bar.",
+    "Unrack and settle the bar over your shoulders, now with the bands pulling it down.",
+    "Lower to your lower chest without letting the bands snap it down.",
+    "Press as fast as you can; the pull grows all the way to the top."
+  ],
+  "comment": "Makes the top half of the press harder and teaches you to keep pushing. Log the band's pull at the top as the extra weight, and use less on the bar than normal."
+}

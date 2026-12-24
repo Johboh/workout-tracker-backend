@@ -1,0 +1,36 @@
+{
+  "id": "hanging-pike",
+  "name": "Hanging Pike",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques",
+    "Forearm Flexors",
+    "Lats"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-knee-raise",
+    "hanging-leg-raise",
+    "lying-leg-raise",
+    "knees-to-elbows",
+    "toes-to-bar",
+    "captains-chair-knee-raise"
+  ],
+  "steps": [
+    "Hang from a bar with straight arms and legs together.",
+    "Tighten your stomach to stop any swing.",
+    "Raise your straight legs until your body is folded, feet near the height of the bar.",
+    "Lower them slowly all the way."
+  ],
+  "comment": "One of the harder hanging exercises, and flexible hamstrings help. Build up with knee raises and leg raises to hip height first."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "pull-up",
+  "name": "Pull-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Rotator Cuff",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "chin-up",
+    "lat-pulldown",
+    "negative-pull-up",
+    "ring-pull-up",
+    "assisted-pull-up",
+    "neutral-grip-pull-up"
+  ],
+  "steps": [
+    "Grip the bar a little wider than your shoulders with your palms facing away, and hang with straight arms.",
+    "Pull your shoulders down and keep your legs still, slightly in front of you.",
+    "Pull yourself up by bringing your elbows down towards your sides, and keep going till your chin clears it.",
+    "Lower yourself all the way until your arms are straight again."
+  ],
+  "comment": "A complete test of the back and arms. Half reps are common when tired: start from a full hang and only count the ones that reach the top. Too hard? Use a band, or jump up and lower yourself slowly."
+}

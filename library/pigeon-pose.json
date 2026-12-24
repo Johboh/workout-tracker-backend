@@ -1,0 +1,32 @@
+{
+  "id": "pigeon-pose",
+  "name": "Pigeon Pose",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hip flexor",
+    "Glutes",
+    "Abductors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "reclined-pigeon-stretch",
+    "it-band-stretch",
+    "walking-leg-cradle",
+    "figure-four-stretch",
+    "lying-knee-hug",
+    "seated-spinal-twist"
+  ],
+  "steps": [
+    "Start on hands and knees and bring one knee forward behind your wrist, the shin slanting in front of you.",
+    "Stretch the other leg straight back.",
+    "Lower your hips and keep them level.",
+    "Stay upright or fold forward over the leg. Breathe for 30 to 60 seconds and change."
+  ],
+  "comment": "Deep for the glute in front and the hip flexor behind. A cushion under the front hip makes it easier. Move the heel closer to you if the knee complains."
+}

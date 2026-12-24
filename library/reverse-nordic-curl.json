@@ -1,0 +1,32 @@
+{
+  "id": "reverse-nordic-curl",
+  "name": "Reverse Nordic Curl",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "leg-extension",
+    "sissy-squat",
+    "poliquin-step-up",
+    "spanish-squat",
+    "single-leg-leg-extension",
+    "standing-cable-leg-extension"
+  ],
+  "steps": [
+    "Kneel on a mat with your body upright, feet flat behind you.",
+    "Tighten your glutes so your hips stay straight.",
+    "Lean back slowly from the knees as far as you can control.",
+    "Pull yourself up with the front of your thighs."
+  ],
+  "comment": "Trains the front of the thighs in a deep stretch, using only a mat. Go a small way the first weeks. Bent hips make it easier but miss the point."
+}

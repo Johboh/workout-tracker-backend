@@ -1,0 +1,40 @@
+{
+  "id": "tire-flip",
+  "name": "Tire Flip",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Lower Back",
+    "Lats",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quads",
+    "Hamstrings",
+    "Obliques",
+    "Abs",
+    "Biceps",
+    "Forearm Flexors",
+    "Calves"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "atlas-stone",
+    "deadlift",
+    "keg-load",
+    "sandbag-load",
+    "over-the-shoulder-ball-toss"
+  ],
+  "steps": [
+    "Step right up to the tire, feet at hip width, get low and put your hands under the edge.",
+    "Press your chest and shoulders against it.",
+    "Drive forward and up with your legs.",
+    "When it is at hip height, step in, turn your hands and push it over."
+  ],
+  "comment": "Push the tire forward rather than lift it, or your biceps are in danger. Legs and hips do the heavy part. Let it fall away from you and follow."
+}

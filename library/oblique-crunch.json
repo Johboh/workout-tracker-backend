@@ -1,0 +1,34 @@
+{
+  "id": "oblique-crunch",
+  "name": "Oblique Crunch",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "oblique-sit-up",
+    "bicycle-crunch",
+    "heel-touches",
+    "lying-windshield-wiper",
+    "lying-windshield-wiper-with-bent-knees",
+    "russian-twist"
+  ],
+  "steps": [
+    "Lie on your back with bent knees and drop both knees to one side, or put one ankle over the other knee.",
+    "Place your hands by your ears.",
+    "Curl up and towards the upper side.",
+    "Lower slowly. Do the other side after the set."
+  ],
+  "comment": "A crunch for the sides of the stomach. The movement is short. Bring your ribs towards your hip and let the elbow just follow along."
+}

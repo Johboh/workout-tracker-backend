@@ -1,0 +1,38 @@
+{
+  "id": "kettlebell-halo",
+  "name": "Kettlebell Halo",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Middle Deltoids",
+    "Rear Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Trapezius",
+    "Abs",
+    "Obliques"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-lateral-raise",
+    "scaption",
+    "lu-raise",
+    "cable-lateral-raise",
+    "machine-lateral-raise",
+    "resistance-band-lateral-raise"
+  ],
+  "steps": [
+    "Hold the kettlebell upside down by the sides of the handle, in front of your face.",
+    "Tighten your stomach and glutes.",
+    "Circle it around your head, close to it, bending your elbows as it passes behind.",
+    "Come back to the front and go the other way next time."
+  ],
+  "comment": "Warms up the shoulders through their whole range. The head stays still while the kettlebell moves. If your ribs lift as it goes behind you, make the circle slower."
+}

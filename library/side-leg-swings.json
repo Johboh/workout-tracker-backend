@@ -1,0 +1,31 @@
+{
+  "id": "side-leg-swings",
+  "name": "Side Leg Swings",
+  "type": "mobility",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abductors",
+    "Adductors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "carioca",
+    "jumping-jacks",
+    "forward-leg-swings",
+    "walking-leg-cradle",
+    "hip-circles",
+    "high-knees"
+  ],
+  "steps": [
+    "Face a wall and support yourself with both hands.",
+    "Swing one leg out to the side and back across in front of the other.",
+    "Increase the range gradually.",
+    "Do 10 to 15 and change legs."
+  ],
+  "comment": "Prepares the inner and outer hip for sideways movement. Keep the toes pointing forward and the hips facing the wall."
+}

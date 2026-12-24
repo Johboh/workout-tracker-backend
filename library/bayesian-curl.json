@@ -1,0 +1,32 @@
+{
+  "id": "bayesian-curl",
+  "name": "Bayesian Curl",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-curl",
+    "incline-dumbbell-curl",
+    "drag-curl",
+    "incline-hammer-curl",
+    "lying-dumbbell-curl"
+  ],
+  "steps": [
+    "Fasten a single handle low on the cable machine, take it in one hand and walk forward so the cable pulls your arm behind you.",
+    "Stand in a split stance with your palm forward.",
+    "Curl the handle up while the elbow stays slightly behind your body.",
+    "Lower until the arm is straight and you feel the stretch."
+  ],
+  "comment": "Works the biceps from a stretched position with even resistance all the way. Hold your shoulder still: if it rolls forward, the front of the shoulder is helping."
+}

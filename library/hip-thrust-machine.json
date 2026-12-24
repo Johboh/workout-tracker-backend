@@ -1,0 +1,34 @@
+{
+  "id": "hip-thrust-machine",
+  "name": "Hip Thrust Machine",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Quads"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hip-thrust",
+    "smith-machine-hip-thrust",
+    "glute-bridge",
+    "banded-hip-thrust",
+    "single-leg-hip-thrust",
+    "barbell-glute-bridge"
+  ],
+  "steps": [
+    "Sit with your back against the pad and fasten the belt or bring the roller over your hips.",
+    "Place your feet so your shins will be vertical when you are up.",
+    "Lift your hips until your body is straight from shoulder to knee.",
+    "Squeeze your glutes, then lower."
+  ],
+  "comment": "The hip thrust without having to set up a bar and bench. Keep your chin down and ribs in. If you feel it mostly in your thighs, move your feet further out."
+}

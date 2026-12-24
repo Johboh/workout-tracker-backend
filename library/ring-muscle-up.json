@@ -1,0 +1,39 @@
+{
+  "id": "ring-muscle-up",
+  "name": "Ring Muscle-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats",
+    "Triceps",
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff",
+    "Front Deltoids"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "bar-muscle-up",
+    "jumping-muscle-up",
+    "banded-muscle-up",
+    "chest-to-bar-pull-up",
+    "straight-bar-dip"
+  ],
+  "steps": [
+    "Take a false grip, with the heel of your hand over the ring, and hang.",
+    "Pull the rings down to your chest, elbows close.",
+    "Lean forward quickly and bring your elbows up and behind you.",
+    "Press to straight arms.",
+    "Lower the same way."
+  ],
+  "comment": "From hanging under the rings to supporting yourself above them. The false grip is the key, and takes time to get used to. Get strong in ring dips and high pull-ups first."
+}

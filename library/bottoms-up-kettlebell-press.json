@@ -1,0 +1,36 @@
+{
+  "id": "bottoms-up-kettlebell-press",
+  "name": "Bottoms-Up Kettlebell Press",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "kettlebell-press",
+    "one-arm-dumbbell-press",
+    "kettlebell-push-press",
+    "seated-kettlebell-press",
+    "kettlebell-seesaw-press",
+    "double-kettlebell-press"
+  ],
+  "steps": [
+    "Clean the kettlebell so it stands upside down, with the bottom facing the ceiling and your forearm vertical.",
+    "Squeeze the handle hard and tighten your whole body.",
+    "Press slowly until your arm is straight.",
+    "Lower just as slowly, still balancing it."
+  ],
+  "comment": "The shaky position makes grip and rotator cuff work much harder than in a normal press. Use a light one, and hold it slightly away from your head in case it tips."
+}

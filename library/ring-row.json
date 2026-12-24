@@ -1,0 +1,37 @@
+{
+  "id": "ring-row",
+  "name": "Ring Row",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Rear Deltoids",
+    "Lats",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors",
+    "Biceps",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "inverted-row",
+    "seated-machine-row",
+    "suspension-row",
+    "underhand-inverted-row",
+    "towel-row"
+  ],
+  "steps": [
+    "Hold the rings with straight arms, lean back and move your feet ahead until the slope feels right.",
+    "Make your body straight.",
+    "Pull until the rings meet your ribs, elbows close.",
+    "Lower with control."
+  ],
+  "comment": "A row anyone can adjust, from nearly upright to level with the floor. Good preparation for pull-ups. Turn your hands as you pull if it feels natural."
+}

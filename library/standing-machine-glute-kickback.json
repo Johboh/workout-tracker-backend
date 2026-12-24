@@ -1,0 +1,32 @@
+{
+  "id": "standing-machine-glute-kickback",
+  "name": "Standing Machine Glute Kickback",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-glute-kickback",
+    "machine-glute-kickback",
+    "donkey-kick",
+    "fire-hydrants"
+  ],
+  "steps": [
+    "Stand facing the machine with your chest or hands supported, and place one foot against the plate or the back of the knee against the pad.",
+    "Bend the standing leg a little.",
+    "Press the other leg back until the hip is straight.",
+    "Return slowly. Finish one leg first."
+  ],
+  "comment": "Loads one glute with a fixed path. Square hips are what count: if the working side opens out, the range looks longer but the glute gets less."
+}

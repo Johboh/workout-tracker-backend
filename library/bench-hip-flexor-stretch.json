@@ -1,0 +1,30 @@
+{
+  "id": "bench-hip-flexor-stretch",
+  "name": "Bench Hip Flexor Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hip flexor"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "standing-hip-flexor-stretch",
+    "kneeling-hip-flexor-stretch",
+    "couch-stretch",
+    "lizard-pose",
+    "front-splits",
+    "worlds-greatest-stretch"
+  ],
+  "steps": [
+    "Stand with your back to a bench or box and lay one leg on it behind you, the other foot well forward.",
+    "Hold on to something and stand tall.",
+    "Bend the front knee and tuck your pelvis until the front of the rear hip is stretched.",
+    "Breathe calmly for about 30 seconds and change legs."
+  ],
+  "comment": "A deep stretch for the front of the hip. Squeeze the glute on the rear side to feel more with less depth. An arched back hides the stretch."
+}

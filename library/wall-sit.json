@@ -1,0 +1,33 @@
+{
+  "id": "wall-sit",
+  "name": "Wall Sit",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "extraWeight",
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "air-squat",
+    "goblet-squat",
+    "chair-squat",
+    "jump-squat"
+  ],
+  "steps": [
+    "Lean your back against a wall and walk your feet out.",
+    "Slide down until your thighs are level with the floor.",
+    "Set your feet so the shins are vertical.",
+    "Hold, arms off your legs."
+  ],
+  "comment": "A static burn for the thighs. Higher up is easier. Breathe normally, and push yourself up along the wall when you are done."
+}

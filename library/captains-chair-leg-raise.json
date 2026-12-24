@@ -1,0 +1,35 @@
+{
+  "id": "captains-chair-leg-raise",
+  "name": "Captain's Chair Leg Raise",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-leg-raise",
+    "lying-leg-raise",
+    "hanging-knee-raise",
+    "captains-chair-knee-raise",
+    "knees-to-elbows",
+    "toes-to-bar"
+  ],
+  "steps": [
+    "Rest your forearms on the pads and press your back against the support, legs straight.",
+    "Tighten your stomach.",
+    "Lift your legs in front of you to hip height or higher.",
+    "Lower them slowly to hanging."
+  ],
+  "comment": "Harder than with bent knees because the legs become a long lever. Bend slightly if the back of your thighs is tight. If your lower back leaves the pad, stop there."
+}

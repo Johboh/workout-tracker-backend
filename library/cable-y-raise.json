@@ -1,0 +1,34 @@
+{
+  "id": "cable-y-raise",
+  "name": "Cable Y Raise",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Rotator Cuff",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "y-raise",
+    "i-raise",
+    "t-raise",
+    "w-raise",
+    "wall-slides",
+    "scaption"
+  ],
+  "steps": [
+    "Cross the cables from two low pulleys, or use one with a single handle, and stand facing the machine.",
+    "Start with your hands in front of your thighs.",
+    "Raise your arms up and out until they form a Y above your head.",
+    "Lower the same way."
+  ],
+  "comment": "Good for the lower trapezius and shoulder control. The weight should be close to nothing the first time. Stand tall so you don't lean back to finish the lift."
+}

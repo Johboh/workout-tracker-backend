@@ -1,0 +1,31 @@
+{
+  "id": "plate-pinch",
+  "name": "Plate Pinch",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Forearm Flexors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hand-gripper",
+    "bar-hang",
+    "hangboard-dead-hang",
+    "towel-dead-hang",
+    "farmers-walk",
+    "axle-deadlift"
+  ],
+  "steps": [
+    "Put two plates together with the smooth sides out.",
+    "Pinch them with straight fingers on one side and the thumb on the other.",
+    "Lift them and stand straight.",
+    "Hold until your grip is about to slip, then set them down."
+  ],
+  "comment": "Trains the thumb, which other grip exercises often miss. Keep your feet away from under the plates. Chalk helps."
+}

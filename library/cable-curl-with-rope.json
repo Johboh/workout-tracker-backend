@@ -1,0 +1,33 @@
+{
+  "id": "cable-curl-with-rope",
+  "name": "Cable Curl with Rope",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "cable-curl-with-bar",
+    "hammer-curl",
+    "barbell-curl",
+    "dumbbell-curl",
+    "incline-dumbbell-curl",
+    "zottman-curl"
+  ],
+  "steps": [
+    "Hang a rope on the low pulley and hold the ends with your thumbs up.",
+    "Stand straight with your elbows at your sides.",
+    "Curl up and turn your hands slightly outwards at the top.",
+    "Return until your arms are straight."
+  ],
+  "comment": "A hammer curl on a cable, for the biceps, the muscle beneath it and the forearm. Keep the wrists straight, and let the rope ends separate as they come up."
+}

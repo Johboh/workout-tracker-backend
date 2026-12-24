@@ -1,0 +1,35 @@
+{
+  "id": "face-pull",
+  "name": "Face Pull",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Rear Deltoids",
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [
+    "Middle Deltoids",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "banded-face-pull",
+    "cable-rear-delt-row",
+    "reverse-dumbbell-fly",
+    "reverse-machine-fly",
+    "lying-reverse-cable-fly",
+    "reverse-cable-fly"
+  ],
+  "steps": [
+    "Fasten a rope at around face height and hold the ends with your thumbs towards you.",
+    "Step back until your arms are straight.",
+    "Pull the rope towards your forehead, pulling the ends apart as they come.",
+    "Finish with your elbows high and your hands beside your ears, then return slowly."
+  ],
+  "comment": "For the back of the shoulders and the muscles that rotate them outwards. It pairs well with a lot of bench pressing. Stay upright and light: this is not a row for big weights."
+}

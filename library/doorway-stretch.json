@@ -1,0 +1,31 @@
+{
+  "id": "doorway-stretch",
+  "name": "Doorway Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lying-chest-stretch",
+    "chest-stretch-with-clasped-hands",
+    "standing-biceps-stretch",
+    "wall-chest-stretch",
+    "camel-pose",
+    "behind-the-back-elbow-hold"
+  ],
+  "steps": [
+    "Stand in a doorway and rest your forearms against the frame, elbows at shoulder height.",
+    "Put one foot forward.",
+    "Lean through the opening until your chest is stretched.",
+    "Hold for 20 to 30 seconds."
+  ],
+  "comment": "An easy way to open the chest. Raise the elbows to reach the lower fibres, lower them for the upper ones. The stretch belongs in the chest, not inside the shoulder joint."
+}

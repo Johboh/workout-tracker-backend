@@ -1,0 +1,33 @@
+{
+  "id": "kettlebell-pistol-squat",
+  "name": "Kettlebell Pistol Squat",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Abs"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "pistol-squat",
+    "skater-squat",
+    "step-down",
+    "bodyweight-bulgarian-split-squat"
+  ],
+  "steps": [
+    "Hold a kettlebell close to your chest with both hands and stand on one leg.",
+    "Reach the other leg forward.",
+    "Sit down slowly as deep as you can control.",
+    "Drive up through the whole foot. Do the set, then change legs."
+  ],
+  "comment": "A light kettlebell in front can make a one-legged squat easier, since it balances you. Sit down to a box until you own the full depth."
+}

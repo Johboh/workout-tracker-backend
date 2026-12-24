@@ -1,0 +1,35 @@
+{
+  "id": "kneeling-ab-wheel",
+  "name": "Kneeling Ab Wheel",
+  "aliases": [
+    "Ab Rollout"
+  ],
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "plank",
+    "standing-ab-wheel",
+    "suspension-fallout",
+    "barbell-rollout"
+  ],
+  "steps": [
+    "Kneel on something soft and hold the wheel under your shoulders.",
+    "Tuck your pelvis and tighten your stomach.",
+    "Roll forward slowly with your hips following.",
+    "Turn around before your lower back begins to sag, and pull back."
+  ],
+  "comment": "A really effective stomach exercise. How far you roll is not important; the shape of the back is. Stop for the day if you feel it in the spine."
+}

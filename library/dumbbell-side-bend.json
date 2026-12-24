@@ -1,0 +1,29 @@
+{
+  "id": "dumbbell-side-bend",
+  "name": "Dumbbell Side Bend",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "side-plank",
+    "barbell-side-bend",
+    "kettlebell-windmill",
+    "suitcase-carry"
+  ],
+  "steps": [
+    "Stand with a dumbbell in one hand and the other hand on your hip or head.",
+    "Let the weight pull you down to that side as far as feels fine.",
+    "Pull yourself up until you stand straight.",
+    "Finish the reps, then change hands."
+  ],
+  "comment": "For the sides of the stomach. Only hold one dumbbell: with one in each hand they balance each other out and the muscles get little to do. Bend sideways only, never forward."
+}

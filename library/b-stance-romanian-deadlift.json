@@ -1,0 +1,38 @@
+{
+  "id": "b-stance-romanian-deadlift",
+  "name": "B-stance Romanian Deadlift",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Trapezius",
+    "Abductors",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-romanian-deadlift",
+    "single-leg-romanian-deadlift",
+    "romanian-deadlift",
+    "single-leg-kettlebell-deadlift",
+    "cable-romanian-deadlift",
+    "smith-machine-romanian-deadlift"
+  ],
+  "steps": [
+    "Hold the dumbbells in front of your thighs and move one foot back so its toes are level with the other heel. That foot only supports you.",
+    "Keep nearly all your weight on the front leg, knee slightly bent.",
+    "Push your hips back and let the dumbbells follow your front leg down until the back of the thigh is stretched.",
+    "Bring your hips forward to stand. Do all reps, then switch legs."
+  ],
+  "comment": "Almost a one-legged deadlift, but with enough support to keep your balance and use real weight. The rear foot should feel light the whole time."
+}

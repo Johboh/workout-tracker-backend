@@ -1,0 +1,40 @@
+{
+  "id": "power-clean",
+  "name": "Power Clean",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quads",
+    "Forearm Flexors",
+    "Adductors",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "clean-pull",
+    "hang-power-clean",
+    "clean",
+    "muscle-clean",
+    "split-clean",
+    "clean-and-jerk"
+  ],
+  "steps": [
+    "Stand over the bar, hands just outside your legs, back flat.",
+    "Lift it past your knees by pushing with your legs.",
+    "Jump and shrug as your hips come through.",
+    "Catch the bar on your shoulders with your thighs above level, elbows forward.",
+    "Stand up and lower it."
+  ],
+  "comment": "A clean caught high, popular for explosive strength. Stop the set when the reps get slow, since tired reps train something else. Three to five per set is typical."
+}

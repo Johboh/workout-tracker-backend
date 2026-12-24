@@ -1,0 +1,32 @@
+{
+  "id": "eccentric-heel-drop",
+  "name": "Eccentric Heel Drop",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "heel-raise",
+    "seated-calf-raise",
+    "standing-calf-raise",
+    "donkey-calf-raise",
+    "single-leg-heel-raise",
+    "barbell-seated-calf-raise"
+  ],
+  "steps": [
+    "Stand with the balls of your feet on a step and hold on to something.",
+    "Rise up on both feet.",
+    "Shift your weight to one leg.",
+    "Lower that heel slowly, three seconds or more, to below the step. Go up with both again."
+  ],
+  "comment": "Only the lowering is done on one leg. Often used to treat a sore Achilles tendon. Do it with a straight knee as well as a slightly bent one, and add weight over time."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "reverse-dumbbell-curl",
+  "name": "Reverse Dumbbell Curl",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Biceps",
+    "Forearm Extensors"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "reverse-barbell-curl",
+    "zottman-preacher-curl",
+    "reverse-cable-curl",
+    "zottman-curl"
+  ],
+  "steps": [
+    "Hold the dumbbells in front of your thighs with your palms facing you.",
+    "Keep your wrists straight and elbows still.",
+    "Curl up with the backs of your hands leading.",
+    "Lower slowly."
+  ],
+  "comment": "An overhand curl that shifts work from the biceps to the forearms. The wrists tend to droop when it gets heavy, and that is a sign to go lighter."
+}

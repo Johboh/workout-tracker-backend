@@ -1,0 +1,31 @@
+{
+  "id": "standing-knee-to-chest",
+  "name": "Standing Knee to Chest",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "figure-four-stretch",
+    "lying-knee-hug",
+    "seated-spinal-twist",
+    "lying-single-leg-knee-hug",
+    "foam-roll-glutes",
+    "walking-leg-cradle"
+  ],
+  "steps": [
+    "Stand straight on one leg.",
+    "Lift the other knee and pull it to your chest with both hands.",
+    "Stand tall for a couple of seconds.",
+    "Let go and change legs, on the spot or walking forward."
+  ],
+  "comment": "Warms up hips and glutes and wakes up your balance. Bring the knee up to you instead of bending down to it."
+}

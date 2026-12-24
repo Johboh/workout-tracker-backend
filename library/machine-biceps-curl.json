@@ -1,0 +1,33 @@
+{
+  "id": "machine-biceps-curl",
+  "name": "Machine Biceps Curl",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "barbell-curl",
+    "dumbbell-curl",
+    "hammer-curl",
+    "barbell-preacher-curl",
+    "incline-dumbbell-curl",
+    "cable-curl-with-bar"
+  ],
+  "steps": [
+    "Set the seat so your upper arms lie flat on the pad and your elbows line up with the turning point.",
+    "Take the handles with your palms up.",
+    "Curl as far as the machine goes.",
+    "Lower until your arms are nearly straight."
+  ],
+  "comment": "A curl that you can't cheat on. Useful for hard sets at the end of a workout. Leave your shoulders low; if they creep up, the weight is too heavy."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "cross-body-hammer-curl",
+  "name": "Cross-Body Hammer Curl",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "hammer-curl",
+    "incline-hammer-curl",
+    "zottman-curl",
+    "cable-curl-with-rope"
+  ],
+  "steps": [
+    "Stand with a dumbbell in each hand, palms towards your thighs.",
+    "Bend one arm and bring the dumbbell up across your stomach towards the opposite shoulder.",
+    "Keep your palm facing your body the whole way.",
+    "Lower along the same path, then do the other arm."
+  ],
+  "comment": "Good for the muscle under the biceps and the top of the forearm. Let the elbow stay near your side, even though the hand travels across."
+}

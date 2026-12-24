@@ -1,0 +1,35 @@
+{
+  "id": "knees-to-elbows",
+  "name": "Knees to Elbows",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-knee-raise",
+    "hanging-leg-raise",
+    "lying-leg-raise",
+    "toes-to-bar",
+    "hanging-pike",
+    "captains-chair-knee-raise"
+  ],
+  "steps": [
+    "Hang from a bar with straight arms.",
+    "Curl up and pull your bent knees towards your chest.",
+    "Go on until knees and elbows meet.",
+    "Lower in a controlled way, without swinging."
+  ],
+  "comment": "A long movement where the stomach has to roll the pelvis all the way up. Pressing down on the bar with your arms helps. The grip gets its share as well."
+}

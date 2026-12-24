@@ -1,0 +1,34 @@
+{
+  "id": "hanging-l-sit",
+  "name": "Hanging L-sit",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques",
+    "Quads",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "l-sit-hold",
+    "hanging-l-sit-with-tucked-knees",
+    "v-sit-hold",
+    "l-sit-pull-up"
+  ],
+  "steps": [
+    "Take a bar and hang, shoulders pulled down.",
+    "Raise both legs, knees locked, to the height of your hips.",
+    "Point your toes and hold.",
+    "Lower them slowly when you can no longer keep the height."
+  ],
+  "comment": "An isometric test for the stomach and the front of the hips. Lift one leg at a time until you can manage both. Count only the seconds at full height."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "dumbbell-preacher-curl",
+  "name": "Dumbbell Preacher Curl",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "barbell-preacher-curl",
+    "concentration-curl",
+    "spider-curl",
+    "cable-preacher-curl",
+    "machine-biceps-curl",
+    "barbell-prone-incline-curl"
+  ],
+  "steps": [
+    "Sit at the preacher bench with the back of your upper arm on the pad and a dumbbell in that hand.",
+    "Lower it until the arm is nearly straight.",
+    "Curl up with your palm facing you.",
+    "Stop just before the forearm is vertical, then go down again."
+  ],
+  "comment": "One arm at a time without any help from the body. The stretch at the bottom is strong, so don't let the weight drop into it. Begin with the weaker arm."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "smith-machine-decline-bench-press",
+  "name": "Smith Machine Decline Bench Press",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "decline-bench-press",
+    "machine-chest-press",
+    "dumbbell-decline-chest-press",
+    "bar-dip"
+  ],
+  "steps": [
+    "Place a decline bench so the bar comes down on the bottom of your chest.",
+    "Hook your legs in, lie back and unhook the bar.",
+    "Lower until it touches lightly.",
+    "Press up to straight arms."
+  ],
+  "comment": "For the lower chest, with less stress on the shoulders than a flat bench and without having to balance the bar with your head low. Use the stops."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "one-arm-cable-curl",
+  "name": "One-Arm Cable Curl",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-curl-with-bar",
+    "barbell-curl",
+    "dumbbell-curl",
+    "hammer-curl",
+    "incline-dumbbell-curl",
+    "cable-curl-with-rope"
+  ],
+  "steps": [
+    "Clip a single handle to the low pulley and take it with your palm facing forward.",
+    "Step back until the cable is tight, elbow at your side.",
+    "Curl your hand to your shoulder.",
+    "Lower until the arm is straight. Do all reps, then change arms."
+  ],
+  "comment": "Useful for evening out a weaker arm. Hold on to the frame with your free hand if you start to lean."
+}

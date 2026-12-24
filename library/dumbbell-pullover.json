@@ -1,0 +1,30 @@
+{
+  "id": "dumbbell-pullover",
+  "name": "Dumbbell Pullover",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Lats"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "machine-pullover",
+    "straight-arm-lat-pulldown",
+    "rope-lat-pulldown"
+  ],
+  "steps": [
+    "Lie on a bench with your head at the end and hold one dumbbell over your chest with both hands.",
+    "Bend your elbows slightly and keep them so.",
+    "Lower the dumbbell in an arc behind your head until you feel the stretch in chest and sides.",
+    "Pull it back over your chest."
+  ],
+  "comment": "Works the chest and lats through a long arc. Let your ribs stay down: when the lower back lifts from the bench, you have gone far enough."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "kettlebell-swing",
+  "name": "Kettlebell Swing",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Adductors",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "kettlebell-snatch",
+    "kettlebell-clean",
+    "one-arm-kettlebell-swing",
+    "double-kettlebell-clean",
+    "kettlebell-clean-and-press",
+    "medicine-ball-scoop-throw"
+  ],
+  "steps": [
+    "Stand with your feet a bit wider than your hips and the kettlebell about a foot's length in front of you. Fold at the hips with a flat back and grip it with both hands.",
+    "Pull it back between your legs, high up towards your groin, like a pass between the legs.",
+    "Snap your hips forward and stand up straight. The bell floats up to chest height by itself.",
+    "Let it fall, and fold at the hips again only when your arms are about to meet your body.",
+    "After the last rep, let it swing back once more and set it down in front of you."
+  ],
+  "comment": "Explosive training for the backside and hamstrings that also raises the pulse quickly. It is a hip movement, not a squat and not a front raise: the arms are only ropes. Keep your back flat all the way through."
+}

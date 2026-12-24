@@ -1,0 +1,29 @@
+{
+  "id": "cable-external-shoulder-rotation",
+  "name": "Cable External Shoulder Rotation",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "band-external-shoulder-rotation",
+    "dumbbell-horizontal-external-shoulder-rotation",
+    "lying-dumbbell-external-shoulder-rotation",
+    "cuban-press"
+  ],
+  "steps": [
+    "Set the pulley to elbow height and stand side on, with the handle in the hand furthest from the machine.",
+    "Bend that elbow to a right angle and keep it at your waist, forearm across your stomach.",
+    "Rotate the forearm outwards as far as you comfortably can.",
+    "Come back slowly."
+  ],
+  "comment": "Strengthens the back of the rotator cuff. Only the forearm moves, like a door on its hinge. A small towel under the elbow helps keep it in place."
+}

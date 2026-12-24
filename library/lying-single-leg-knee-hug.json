@@ -1,0 +1,31 @@
+{
+  "id": "lying-single-leg-knee-hug",
+  "name": "Lying Single Leg Knee Hug",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Lower Back",
+    "Glutes"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "figure-four-stretch",
+    "lying-knee-hug",
+    "seated-spinal-twist",
+    "standing-knee-to-chest",
+    "foam-roll-glutes",
+    "it-band-stretch"
+  ],
+  "steps": [
+    "Lie on your back with your legs straight.",
+    "Bring one knee to your chest and hold it with both hands.",
+    "Let the other leg rest heavily on the floor.",
+    "Hold for 20 to 30 seconds and change."
+  ],
+  "comment": "Stretches the glute and lower back on one side, and a bit of the hip on the other. Hold behind the knee if it feels squeezed."
+}

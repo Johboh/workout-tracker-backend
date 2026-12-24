@@ -1,0 +1,35 @@
+{
+  "id": "board-press",
+  "name": "Board Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Chest",
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "close-grip-bench-press",
+    "smith-machine-close-grip-bench-press",
+    "bench-press",
+    "bar-dip",
+    "dumbbell-chest-press",
+    "jm-press"
+  ],
+  "steps": [
+    "Have a partner hold one or more boards on your chest, or fix them with a band around your torso.",
+    "Set up and unrack as in your usual bench press.",
+    "Lower the bar until it rests on the boards without sinking into them.",
+    "Pause for a beat and press up."
+  ],
+  "comment": "Shortens the bench press so you can train the top half with heavy weight. The more boards, the more the triceps do. Stay tight on the boards; relaxing there makes the press harder and less safe."
+}

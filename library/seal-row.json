@@ -1,0 +1,38 @@
+{
+  "id": "seal-row",
+  "name": "Seal Row",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Lats",
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Rotator Cuff",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "barbell-row",
+    "t-bar-row",
+    "seated-machine-row",
+    "chest-supported-dumbbell-row",
+    "dumbbell-row",
+    "incline-barbell-row"
+  ],
+  "steps": [
+    "Lie face down on a high bench with the bar on the floor or on blocks under you.",
+    "Grip it a bit wider than your shoulders, arms straight.",
+    "Pull it up, elbows back, until it meets the bench from below.",
+    "Lower all the way without lifting your chest."
+  ],
+  "comment": "A row where the bench does the holding, so the lower back rests and swinging is impossible. Use a thin bench or a cambered bar for more range."
+}

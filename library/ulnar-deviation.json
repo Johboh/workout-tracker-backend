@@ -1,0 +1,29 @@
+{
+  "id": "ulnar-deviation",
+  "name": "Ulnar Deviation",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Forearm Extensors",
+    "Forearm Flexors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "radial-deviation",
+    "forearm-pronation",
+    "forearm-supination"
+  ],
+  "steps": [
+    "Hold a hammer or a dumbbell loaded at one end, arm hanging and the heavy end behind you.",
+    "Keep your arm still.",
+    "Lift the heavy end by bending the wrist towards the little finger.",
+    "Lower slowly."
+  ],
+  "comment": "For the little finger side of the forearm. It goes together with the lift towards the thumb. Short range, light weight, even pace."
+}

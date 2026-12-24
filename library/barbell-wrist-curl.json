@@ -1,0 +1,30 @@
+{
+  "id": "barbell-wrist-curl",
+  "name": "Barbell Wrist Curl",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Forearm Flexors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "hand-gripper",
+    "barbell-wrist-curl-behind-the-back",
+    "dumbbell-wrist-curl",
+    "wrist-roller"
+  ],
+  "steps": [
+    "Sit with your forearms resting on your thighs or a bench, palms up and wrists just past the edge.",
+    "Hold the bar and let your wrists bend back. It may roll down towards your fingers.",
+    "Close your hands and curl your wrists up as far as they go.",
+    "Lower slowly."
+  ],
+  "comment": "Builds the inside of the forearms. The range is short, so slow reps in sets of 12 to 20 do more than heavy jerks."
+}

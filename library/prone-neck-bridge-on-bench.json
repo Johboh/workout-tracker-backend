@@ -1,0 +1,30 @@
+{
+  "id": "prone-neck-bridge-on-bench",
+  "name": "Prone Neck Bridge on Bench",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "supine-neck-bridge-on-bench",
+    "lying-neck-curl",
+    "lying-neck-extension",
+    "neck-harness-extension",
+    "neck-harness-flexion"
+  ],
+  "steps": [
+    "Lie face down so your forehead rests on a padded bench and your body is straight, knees or toes on the floor.",
+    "Take a little of your weight on your forehead.",
+    "Hold your neck in line with your back.",
+    "Ease off slowly after a few seconds."
+  ],
+  "comment": "Strengthens the front of the neck, mostly for combat sports. Start on your knees and use your hands to carry some of the weight. Stop at once if you feel pain or tingling."
+}

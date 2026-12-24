@@ -1,0 +1,33 @@
+{
+  "id": "cable-lateral-raise",
+  "name": "Cable Lateral Raise",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-lateral-raise",
+    "machine-lateral-raise",
+    "resistance-band-lateral-raise",
+    "crucifix-hold",
+    "scaption",
+    "lu-raise"
+  ],
+  "steps": [
+    "Stand side on to a low pulley and hold the handle in your outer hand, with the cable passing in front of you.",
+    "Bend the elbow slightly.",
+    "Raise the arm out to the side until it is level with your shoulder.",
+    "Lower slowly past your body until the shoulder is stretched."
+  ],
+  "comment": "The cable loads the shoulder from the first centimetre, unlike a dumbbell. Hold the machine with your free hand and stay upright. Light weight, long sets."
+}

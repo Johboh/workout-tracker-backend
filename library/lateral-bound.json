@@ -1,0 +1,36 @@
+{
+  "id": "lateral-bound",
+  "name": "Lateral Bound",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Abductors",
+    "Adductors"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "broad-jump",
+    "lateral-box-jump",
+    "broad-jump-to-box-jump",
+    "hurdle-hops",
+    "burpee-broad-jump",
+    "sprint-bounding"
+  ],
+  "steps": [
+    "Stand on one leg with a slight bend in the knee.",
+    "Push off sideways as far as you can.",
+    "Land on the other leg and hold for a second.",
+    "Jump back the other way."
+  ],
+  "comment": "Sideways power for sports with quick turns. Stick the landing before you jump again: the knee should be over the foot and not fall inwards."
+}

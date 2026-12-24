@@ -1,0 +1,37 @@
+{
+  "id": "negative-chin-up",
+  "name": "Negative Chin-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "chin-up",
+    "pull-up",
+    "negative-pull-up",
+    "close-grip-chin-up",
+    "lat-pulldown",
+    "ring-pull-up"
+  ],
+  "steps": [
+    "Stand on a box and hold the bar with your palms towards you.",
+    "Get your chin over the bar by stepping or jumping.",
+    "Lift your feet and lower yourself slowly until your arms are straight.",
+    "Step up and repeat."
+  ],
+  "comment": "The quickest way to your first chin-up. Aim for five seconds or more all the way down, also the last part. When you drop, the set is over."
+}

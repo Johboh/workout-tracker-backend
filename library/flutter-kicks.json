@@ -1,0 +1,35 @@
+{
+  "id": "flutter-kicks",
+  "name": "Flutter Kicks",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "extraWeight",
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-knee-raise",
+    "lying-leg-raise",
+    "l-sit-hold",
+    "hollow-body-crunch",
+    "jackknife-sit-up",
+    "reverse-crunch"
+  ],
+  "steps": [
+    "Lie face up, legs straight, your hands under your backside or by your sides.",
+    "Press your lower back into the floor and lift your heels a little.",
+    "Kick up and down with small, quick movements.",
+    "Go on for the planned time or count."
+  ],
+  "comment": "A steady burn for the stomach and the front of the hips. The higher you hold your legs, the easier it is. Raise them the moment your back lifts."
+}

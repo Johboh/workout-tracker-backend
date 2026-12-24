@@ -1,0 +1,35 @@
+{
+  "id": "single-leg-hip-thrust",
+  "name": "Single-Leg Hip Thrust",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Quads"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "glute-bridge",
+    "hip-thrust",
+    "single-leg-glute-bridge",
+    "hip-thrust-machine",
+    "smith-machine-hip-thrust",
+    "barbell-glute-bridge"
+  ],
+  "steps": [
+    "Sit with your upper back against a bench, one foot on the floor and the other leg lifted.",
+    "Push through the heel and raise your hips until they are straight.",
+    "Squeeze the glute for a second.",
+    "Lower without tilting. Do both sides."
+  ],
+  "comment": "As hard as many hip thrusts with a bar. Look straight ahead with your chin down. The shin of the working leg is vertical at the top."
+}

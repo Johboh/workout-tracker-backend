@@ -1,0 +1,33 @@
+{
+  "id": "dynamic-side-plank",
+  "name": "Dynamic Side Plank",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "side-plank",
+    "kneeling-side-plank",
+    "side-jackknife",
+    "copenhagen-plank",
+    "dynamic-copenhagen-plank"
+  ],
+  "steps": [
+    "Lie on your side with your elbow under your shoulder and your legs straight.",
+    "Lift your hips so your body forms a line.",
+    "Lower the hips until they nearly touch the floor.",
+    "Lift them again, slightly above the line. Change side after the set."
+  ],
+  "comment": "Side plank in motion, for the sides of the stomach. Shoulders and hips stay stacked on top of each other. Bend your knees for an easier version."
+}

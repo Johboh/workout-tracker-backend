@@ -1,0 +1,38 @@
+{
+  "id": "barbell-bulgarian-split-squat",
+  "name": "Barbell Bulgarian Split Squat",
+  "aliases": [
+    "Rear Foot Elevated Split Squat"
+  ],
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "dumbbell-bulgarian-split-squat",
+    "barbell-lunge",
+    "dumbbell-lunge",
+    "smith-machine-bulgarian-split-squat",
+    "bodyweight-bulgarian-split-squat",
+    "suspension-split-squat"
+  ],
+  "steps": [
+    "Stand a long step in front of a bench with the bar across your upper back, and rest the top of your rear foot on it.",
+    "Lower straight down until the front thigh is about level with the floor.",
+    "Keep most of your weight on the front foot.",
+    "Push through the whole front foot to stand up. Finish the reps, then change legs."
+  ],
+  "comment": "Heavy work for one leg at a time with less load on the back than a squat. Lean slightly forward for more glutes, stay upright for more thigh. Practise the balance with an empty bar."
+}

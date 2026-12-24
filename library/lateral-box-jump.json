@@ -1,0 +1,37 @@
+{
+  "id": "lateral-box-jump",
+  "name": "Lateral Box Jump",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Abductors",
+    "Adductors"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "suggest": false,
+  "similar": [
+    "broad-jump-to-box-jump",
+    "box-jump",
+    "jump-squat",
+    "star-jump",
+    "jump-lunge",
+    "broad-jump"
+  ],
+  "steps": [
+    "Stand beside a low, steady box.",
+    "Swing your arms and bend your knees.",
+    "Jump sideways onto the box and land with both feet.",
+    "Step down, and do the same number from the other side."
+  ],
+  "comment": "Power in a direction that most training forgets. Choose a lower box than for ordinary box jumps, and step down instead of jumping."
+}

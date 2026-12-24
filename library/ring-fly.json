@@ -1,0 +1,35 @@
+{
+  "id": "ring-fly",
+  "name": "Ring Fly",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids",
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-chest-fly",
+    "machine-chest-fly",
+    "standing-cable-fly",
+    "pec-deck",
+    "decline-dumbbell-fly",
+    "cable-incline-chest-fly"
+  ],
+  "steps": [
+    "Hold the rings in a push-up position with nearly straight arms.",
+    "Let the rings glide apart so your body sinks between them.",
+    "Stop when your hands are level with your chest.",
+    "Pull the rings together to come up."
+  ],
+  "comment": "A chest fly with your own weight, and much harder than it looks. Do it standing at an angle or on your knees first. Elbows that are a little soft are safer than locked ones."
+}

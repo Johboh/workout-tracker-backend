@@ -1,0 +1,32 @@
+{
+  "id": "donkey-kick",
+  "name": "Donkey Kick",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Adductors"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-glute-kickback",
+    "fire-hydrants",
+    "machine-glute-kickback",
+    "standing-machine-glute-kickback"
+  ],
+  "steps": [
+    "Get on hands and knees with a flat back.",
+    "Keep the knee bent and lift one leg behind you, sole towards the ceiling.",
+    "Stop when your thigh is level with your body and squeeze the glute.",
+    "Lower without resting the knee. Change legs after the set."
+  ],
+  "comment": "A simple glute exercise for home or warm-up. Tighten your stomach so the lower back doesn't do the lifting. An ankle weight makes it last longer."
+}

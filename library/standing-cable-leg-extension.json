@@ -1,0 +1,29 @@
+{
+  "id": "standing-cable-leg-extension",
+  "name": "Standing Cable Leg Extension",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Quads"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "leg-extension",
+    "single-leg-leg-extension",
+    "reverse-nordic-curl",
+    "sissy-squat"
+  ],
+  "steps": [
+    "Fasten a cuff to one ankle, connect it to the low pulley and turn your back to the machine.",
+    "Hold something for balance and lift the knee slightly in front of you.",
+    "Straighten the knee until the leg is straight.",
+    "Bend it again slowly, with the thigh still."
+  ],
+  "comment": "Isolates the front of the thigh when there is no leg extension machine. Point the thigh a bit forward and hold it there. Swinging from the hip makes it a kick."
+}

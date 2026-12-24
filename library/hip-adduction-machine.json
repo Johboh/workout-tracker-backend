@@ -1,0 +1,32 @@
+{
+  "id": "hip-adduction-machine",
+  "name": "Hip Adduction Machine",
+  "aliases": [
+    "Adductor Machine"
+  ],
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "band-hip-adduction",
+    "cable-hip-adduction",
+    "dynamic-copenhagen-plank",
+    "copenhagen-plank"
+  ],
+  "steps": [
+    "Set the starting width so you feel a mild stretch, and sit with the pads inside your knees.",
+    "Sit back and hold on.",
+    "Squeeze your knees together.",
+    "Hold for a second and let them apart slowly."
+  ],
+  "comment": "Strengthens the inner thighs, which helps against groin strains. Begin with a modest width and weight. These muscles get very sore the first times."
+}

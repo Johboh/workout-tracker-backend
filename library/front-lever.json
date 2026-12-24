@@ -1,0 +1,38 @@
+{
+  "id": "front-lever",
+  "name": "Front Lever",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats",
+    "Rotator Cuff",
+    "Rear Deltoids",
+    "Biceps",
+    "Abs",
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "tucked-front-lever",
+    "back-lever",
+    "skin-the-cat",
+    "dragon-flag"
+  ],
+  "steps": [
+    "Hang from a bar or rings with straight arms.",
+    "Pull down with straight arms and lift your body until it is level, face up.",
+    "Tighten stomach and glutes so you are straight like a board.",
+    "Hold for as long as the shape lasts."
+  ],
+  "comment": "A gymnastic hold for lats and stomach. Get there by way of tucked, one leg out and legs apart. A few seconds of a clean position beat a long one with sagging hips."
+}

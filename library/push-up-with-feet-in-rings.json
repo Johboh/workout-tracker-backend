@@ -1,0 +1,35 @@
+{
+  "id": "push-up-with-feet-in-rings",
+  "name": "Push-Up with Feet in Rings",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "push-up",
+    "wall-push-up",
+    "archer-push-up",
+    "decline-push-up",
+    "incline-push-up",
+    "kneeling-push-up"
+  ],
+  "steps": [
+    "Put your feet in rings or straps a little above the floor and your hands on the ground.",
+    "Tighten your body into a plank.",
+    "Lower your chest to the floor.",
+    "Push up without letting the hips swing."
+  ],
+  "comment": "A push-up that also makes the stomach work hard to keep you still. The higher the rings, the more it hits the shoulders."
+}

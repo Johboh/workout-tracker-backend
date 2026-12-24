@@ -1,0 +1,32 @@
+{
+  "id": "spanish-squat",
+  "name": "Spanish Squat",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "sissy-squat",
+    "leg-extension",
+    "reverse-nordic-curl",
+    "poliquin-step-up"
+  ],
+  "steps": [
+    "Loop a thick band around a post and stand in it so it lies behind your knees.",
+    "Step back until it is tight, feet at shoulder width.",
+    "Sit straight down with vertical shins and an upright body.",
+    "Stand up again, or hold still at the bottom for time."
+  ],
+  "comment": "Loads the front of the thighs while the band holds your shins back. Often used for a sore kneecap tendon, then as holds of 30 to 45 seconds."
+}

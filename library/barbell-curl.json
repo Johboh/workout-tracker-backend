@@ -1,0 +1,34 @@
+{
+  "id": "barbell-curl",
+  "name": "Barbell Curl",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "dumbbell-curl",
+    "hammer-curl",
+    "incline-dumbbell-curl",
+    "cable-curl-with-bar",
+    "drag-curl",
+    "ez-bar-curl"
+  ],
+  "steps": [
+    "Stand upright, feet under your hips, and hold the bar at arm's length, palms forward, hands about as wide as your shoulders.",
+    "Pin your elbows to your sides and keep your chest up.",
+    "Curl the bar towards your shoulders without letting your elbows drift forward.",
+    "Pause briefly at the top, then take two to three seconds to lower it until your arms are straight."
+  ],
+  "comment": "The basic biceps builder. The usual mistake is to rock the hips to get the bar moving: if that happens before the last rep or two, the bar is too heavy."
+}

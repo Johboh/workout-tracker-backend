@@ -1,0 +1,33 @@
+{
+  "id": "barbell-walking-lunge",
+  "name": "Barbell Walking Lunge",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "dumbbell-walking-lunge",
+    "dumbbell-lunge",
+    "walking-lunge",
+    "sandbag-walking-lunge"
+  ],
+  "steps": [
+    "Stand with the bar across your upper back and clear floor ahead of you.",
+    "Step forward and lower yourself until the back knee nearly touches down.",
+    "Drive up through the front foot and bring the back leg straight through into the next step.",
+    "Keep going, one leg after the other, with your torso tall."
+  ],
+  "comment": "Harder than lunges on the spot, because you have to control the weight while moving. Count your steps so you turn around before you are worn out."
+}

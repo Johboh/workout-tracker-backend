@@ -1,0 +1,34 @@
+{
+  "id": "bodyweight-curtsy-lunge",
+  "name": "Bodyweight Curtsy Lunge",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "bodyweight-lunge",
+    "barbell-lunge",
+    "bodyweight-reverse-lunge",
+    "dumbbell-reverse-lunge",
+    "dumbbell-bulgarian-split-squat",
+    "dumbbell-lunge"
+  ],
+  "steps": [
+    "Stand at hip width with your hands on your hips.",
+    "Step one leg back and across behind the other.",
+    "Bend both knees until the back one is close to the floor.",
+    "Push through the front heel to stand up, and change sides."
+  ],
+  "comment": "A lunge that reaches the side of the glutes. The hips stay pointed forward. Take it slowly at first, since the crossed position tests your balance."
+}

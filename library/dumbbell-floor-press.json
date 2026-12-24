@@ -1,0 +1,34 @@
+{
+  "id": "dumbbell-floor-press",
+  "name": "Dumbbell Floor Press",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-chest-press",
+    "bench-press",
+    "machine-chest-press",
+    "neutral-grip-dumbbell-bench-press",
+    "barbell-floor-press",
+    "kettlebell-floor-press"
+  ],
+  "steps": [
+    "Lie on the floor with bent knees and a dumbbell in each hand, forearms upright and upper arms resting on the floor.",
+    "Squeeze your shoulder blades together.",
+    "Press both dumbbells straight up.",
+    "Lower until your upper arms touch the floor softly, and pause there."
+  ],
+  "comment": "A chest press for home or for shoulders that don't like deep stretches, as the floor stops you in time. Roll to one side to pick up and put down the weights."
+}

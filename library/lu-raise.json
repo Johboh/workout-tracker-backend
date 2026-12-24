@@ -1,0 +1,35 @@
+{
+  "id": "lu-raise",
+  "name": "Lu Raise",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Middle Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-front-raise",
+    "dumbbell-lateral-raise",
+    "scaption",
+    "cable-lateral-raise",
+    "kettlebell-halo",
+    "crucifix-hold"
+  ],
+  "steps": [
+    "Stand with light dumbbells or small plates at your sides.",
+    "Raise your arms out to the sides with your thumbs pointing slightly up.",
+    "Go past shoulder height and continue until they meet above your head.",
+    "Lower the same way, slowly."
+  ],
+  "comment": "A lateral raise that goes all the way up, named after the Chinese weightlifter Lü Xiaojun. The upper half works the muscles that turn the shoulder blades. Half your usual lateral raise weight is about right."
+}

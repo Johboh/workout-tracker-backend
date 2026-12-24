@@ -1,0 +1,41 @@
+{
+  "id": "incline-barbell-row",
+  "name": "Incline Barbell Row",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Lats",
+    "Trapezius",
+    "Rear Deltoids"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "barbell-row",
+    "t-bar-row",
+    "seated-machine-row",
+    "chest-supported-dumbbell-row",
+    "dumbbell-row",
+    "seal-row"
+  ],
+  "steps": [
+    "Lie face down on a bench set to about 30 degrees, with the bar on the floor below.",
+    "Take it a little wider than your shoulders and let your arms hang.",
+    "Pull the bar towards the bench by bringing your elbows back.",
+    "Squeeze your shoulder blades together, then lower."
+  ],
+  "comment": "The bench holds your chest, so the lower back can rest. Keep your chest on the pad through the whole set. If the bar hits the bench early, use dumbbells."
+}

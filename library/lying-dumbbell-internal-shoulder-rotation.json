@@ -1,0 +1,28 @@
+{
+  "id": "lying-dumbbell-internal-shoulder-rotation",
+  "name": "Lying Dumbbell Internal Shoulder Rotation",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-internal-shoulder-rotation",
+    "dumbbell-horizontal-internal-shoulder-rotation",
+    "band-internal-shoulder-rotation"
+  ],
+  "steps": [
+    "Lie on your side with a light dumbbell in the bottom hand and that elbow in front of your waist, bent at a right angle.",
+    "Let the forearm sink towards the floor.",
+    "Rotate it up until it meets your stomach.",
+    "Lower under control."
+  ],
+  "comment": "The opposite of the external rotation, for the muscle that turns the arm in. Roll back slightly if there is too much pressure on the lower shoulder."
+}

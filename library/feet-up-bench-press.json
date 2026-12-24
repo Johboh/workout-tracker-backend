@@ -1,0 +1,35 @@
+{
+  "id": "feet-up-bench-press",
+  "name": "Feet-Up Bench Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "bench-press",
+    "dumbbell-chest-press",
+    "machine-chest-press",
+    "pause-bench-press",
+    "pin-bench-press",
+    "bench-press-with-chains"
+  ],
+  "steps": [
+    "Lie on the bench and lift your feet off the floor, hips and knees bent.",
+    "Keep your lower back close to the bench.",
+    "Unrack the bar, bring it down to your chest and touch lightly.",
+    "Press up, staying balanced on the bench."
+  ],
+  "comment": "Taking away the leg drive and most of the arch puts more on the chest and arms. It is also a good choice when your back doesn't like arching. Start with a weight you know you control."
+}

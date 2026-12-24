@@ -1,0 +1,34 @@
+{
+  "id": "medicine-ball-sit-up-toss",
+  "name": "Medicine Ball Sit-Up Toss",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "ghd-sit-up",
+    "hanging-sit-up",
+    "jackknife-sit-up",
+    "sit-up",
+    "decline-bench-sit-up",
+    "crunch"
+  ],
+  "steps": [
+    "Sit with bent knees, facing a partner or a wall, and hold the ball.",
+    "Lower yourself to the floor with it above your chest.",
+    "Sit up quickly and throw the ball as you rise.",
+    "Catch it sitting up and go down again."
+  ],
+  "comment": "Makes the sit-up explosive. Throw with your stomach by letting the arms come late. Agree with your partner on the pace."
+}

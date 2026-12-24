@@ -1,0 +1,30 @@
+{
+  "id": "frog-pose",
+  "name": "Frog Pose",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "butterfly-pose",
+    "standing-adductor-stretch",
+    "side-lunge-stretch",
+    "wide-leg-seated-forward-fold",
+    "groiners",
+    "yoga-squat"
+  ],
+  "steps": [
+    "Get on hands and knees with something soft under your knees.",
+    "Slide your knees apart, shins straight behind them.",
+    "Lower to your forearms and push your hips slowly back.",
+    "Stay and breathe, or rock gently back and forth."
+  ],
+  "comment": "A deep stretch for the inner thighs. It should never hurt in the knees or groin. Come out of it slowly by moving forward first."
+}

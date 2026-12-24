@@ -1,0 +1,36 @@
+{
+  "id": "neutral-grip-lat-pulldown",
+  "name": "Neutral-Grip Lat Pulldown",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lat-pulldown",
+    "reverse-grip-lat-pulldown",
+    "wide-grip-lat-pulldown",
+    "behind-the-neck-lat-pulldown",
+    "pull-up",
+    "close-grip-lat-pulldown"
+  ],
+  "steps": [
+    "Fit a bar with parallel handles, so your palms face each other, and lock your thighs in under the pads.",
+    "Stretch your arms up and lift your chest.",
+    "Pull the handles down to your upper chest, elbows along your sides.",
+    "Return slowly to straight arms."
+  ],
+  "comment": "Many find this grip kindest to shoulders and elbows, and strong too. Lean back only slightly, and leave the lean the same from the first rep to the last."
+}

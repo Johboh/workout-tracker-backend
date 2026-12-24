@@ -1,0 +1,35 @@
+{
+  "id": "jump-squat",
+  "name": "Jump Squat",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "air-squat",
+    "chair-squat",
+    "goblet-squat",
+    "broad-jump-to-box-jump",
+    "jump-lunge",
+    "box-jump"
+  ],
+  "steps": [
+    "Stand at shoulder width.",
+    "Squat about halfway down, arms back.",
+    "Explode upwards off the floor.",
+    "Touch down softly on your toes first, sink and go again."
+  ],
+  "comment": "Explosive training for the thighs and glutes. Do sets of three to six for power, longer ones for fitness. Quiet landings show good control."
+}

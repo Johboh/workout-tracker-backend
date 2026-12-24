@@ -1,0 +1,34 @@
+{
+  "id": "cable-chest-press",
+  "name": "Cable Chest Press",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "svend-press",
+    "dumbbell-chest-press",
+    "machine-chest-press",
+    "bench-press",
+    "lying-machine-chest-press",
+    "push-up"
+  ],
+  "steps": [
+    "Set both pulleys to chest height, take a handle in each hand and step forward into a split stance.",
+    "Start with your hands beside your chest and your elbows slightly below your shoulders.",
+    "Press forward and a little inwards until your arms are straight.",
+    "Let them come back slowly."
+  ],
+  "comment": "A standing press where the trunk must hold you in place. The cable keeps the chest loaded even when the arms are straight. Lean in a little rather than letting it pull you back."
+}

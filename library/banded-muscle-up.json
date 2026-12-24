@@ -1,0 +1,40 @@
+{
+  "id": "banded-muscle-up",
+  "name": "Banded Muscle-Up",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Chest",
+    "Lats",
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors",
+    "Front Deltoids",
+    "Rotator Cuff",
+    "Biceps",
+    "Rear Deltoids"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "suggest": false,
+  "similar": [
+    "bar-muscle-up",
+    "jumping-muscle-up",
+    "ring-muscle-up",
+    "chest-to-bar-pull-up",
+    "straight-bar-dip"
+  ],
+  "steps": [
+    "Hang a strong band from the bar and put your knees or feet in it.",
+    "Hang with an overhand grip and straight arms.",
+    "Swing slightly, then pull hard with the bar close to your body, aiming for your stomach.",
+    "As your chest passes the bar, lean over it and roll your elbows up.",
+    "Press to straight arms, then lower back down."
+  ],
+  "comment": "The band helps most at the bottom, so you can practise the quick change from pull to press. Change to thinner bands as it gets easier. Take care that the band doesn't snap loose."
+}

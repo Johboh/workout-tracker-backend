@@ -1,0 +1,34 @@
+{
+  "id": "hollow-hold",
+  "name": "Hollow Hold",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques",
+    "Hip flexor"
+  ],
+  "fields": [
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "plank",
+    "dead-bug",
+    "kneeling-plank",
+    "mountain-climbers",
+    "plank-with-leg-raise",
+    "plank-with-shoulder-taps"
+  ],
+  "steps": [
+    "Lie face up and flatten your lower back against the floor.",
+    "Lift your shoulders and your straight legs slightly.",
+    "Stretch your arms back beside your ears.",
+    "Hold the shape and breathe with short breaths."
+  ],
+  "comment": "A basic position in gymnastics that teaches the whole front of the body to work together. Bend your knees or keep your arms by your sides until you can hold it for 30 seconds."
+}

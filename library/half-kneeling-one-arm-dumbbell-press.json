@@ -1,0 +1,34 @@
+{
+  "id": "half-kneeling-one-arm-dumbbell-press",
+  "name": "Half Kneeling One-Arm Dumbbell Press",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "one-arm-dumbbell-press",
+    "kettlebell-press",
+    "kettlebell-push-press",
+    "seated-kettlebell-press",
+    "circus-dumbbell-press",
+    "kettlebell-seesaw-press"
+  ],
+  "steps": [
+    "Kneel on one knee with the other foot in front, and hold a dumbbell at the shoulder on the side of the kneeling leg.",
+    "Squeeze the glute of that leg and tighten your stomach.",
+    "Press the dumbbell up until your arm is straight.",
+    "Lower it to your shoulder. Finish the set and switch sides."
+  ],
+  "comment": "The kneeling position makes it hard to lean back, so you get an honest press. It trains the trunk to resist tipping as well. A pad under the knee helps."
+}

@@ -1,0 +1,39 @@
+{
+  "id": "deadlift-with-chains",
+  "name": "Deadlift with Chains",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quads",
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "deadlift",
+    "trap-bar-deadlift-with-high-handles",
+    "trap-bar-deadlift-with-low-handles",
+    "banded-deadlift",
+    "clean-deadlift",
+    "deficit-deadlift"
+  ],
+  "steps": [
+    "Lay the chains over the bar just inside the plates, equally long on both sides.",
+    "Grip the bar, brace and pull it tight.",
+    "Stand up as the links leave the floor one after the other.",
+    "Lock out and lower along your legs."
+  ],
+  "comment": "Light off the floor and heavy at the top. A good variation when the last bit above the knees is your weak point."
+}

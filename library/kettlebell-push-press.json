@@ -1,0 +1,34 @@
+{
+  "id": "kettlebell-push-press",
+  "name": "Kettlebell Push Press",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "kettlebell-press",
+    "one-arm-dumbbell-press",
+    "seated-kettlebell-press",
+    "kettlebell-seesaw-press",
+    "double-kettlebell-press",
+    "push-press"
+  ],
+  "steps": [
+    "Hold the kettlebell at your chest with your elbow resting near your hip.",
+    "Bend your knees a few centimetres.",
+    "Drive up with your legs and let the arm finish the movement.",
+    "Lower it to your chest, softening your knees as it lands."
+  ],
+  "comment": "A little help from the legs lets you use more weight or do more reps than in the strict press. Dip straight down and short, with your heels on the floor."
+}

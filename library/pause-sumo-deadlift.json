@@ -1,0 +1,39 @@
+{
+  "id": "pause-sumo-deadlift",
+  "name": "Pause Sumo Deadlift",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Quads",
+    "Hamstrings",
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "deadlift",
+    "pause-deadlift",
+    "sumo-deadlift",
+    "banded-deadlift",
+    "clean-deadlift",
+    "deficit-deadlift"
+  ],
+  "steps": [
+    "Take your wide stance and grip the bar between your legs.",
+    "Lift it a few centimetres, or to just below the knees, and stop.",
+    "Hold for two seconds with your knees pushed out and chest up.",
+    "Continue to standing, then lower."
+  ],
+  "comment": "Fixes the most common sumo problem, hips that rise before the bar does. Go light enough to stay completely still in the pause."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "smith-machine-deadlift",
+  "name": "Smith Machine Deadlift",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Quads",
+    "Forearm Flexors",
+    "Trapezius",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "deadlift",
+    "banded-deadlift",
+    "clean-deadlift",
+    "deficit-deadlift",
+    "dumbbell-deadlift",
+    "pause-deadlift"
+  ],
+  "steps": [
+    "Set the bar as low as it goes and stand with your shins almost touching it.",
+    "Bend at hips and knees, grip outside your legs and flatten your back.",
+    "Push through your feet and stand up.",
+    "Lower along the rails to the start."
+  ],
+  "comment": "A deadlift in a straight track. Since the bar can't move towards you, foot placement decides how it feels, so test with an empty bar. Good for controlled sets of moderate reps."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "bodyweight-side-lunge",
+  "name": "Bodyweight Side Lunge",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "kettlebell-side-lunge",
+    "cossack-squat",
+    "dumbbell-plie-squat"
+  ],
+  "steps": [
+    "Stand with your feet together.",
+    "Step wide to one side with your toes forward.",
+    "Sit back over that leg while the other stays straight.",
+    "Push off to the start and go the other way."
+  ],
+  "comment": "Trains the legs sideways, which few exercises do. You should feel a stretch inside the straight leg. Chest up, hips back."
+}

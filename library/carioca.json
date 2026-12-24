@@ -1,0 +1,32 @@
+{
+  "id": "carioca",
+  "name": "Carioca",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Adductors",
+    "Abductors",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "side-leg-swings",
+    "high-knees",
+    "walking-leg-cradle",
+    "jumping-jacks",
+    "forward-leg-swings",
+    "inchworm"
+  ],
+  "steps": [
+    "Stand sideways to the direction you are going, arms out for balance.",
+    "Cross the back foot in front of the other.",
+    "Step out to the side, then cross behind.",
+    "Continue with quick feet, and go back facing the same way."
+  ],
+  "comment": "A warm-up for hips and feet before running or ball games. Let your hips turn while your shoulders stay still. Find the rhythm first and the speed later."
+}

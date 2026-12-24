@@ -1,0 +1,36 @@
+{
+  "id": "frog-stand",
+  "name": "Frog Stand",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Triceps",
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Forearm Extensors",
+    "Forearm Flexors",
+    "Obliques",
+    "Trapezius"
+  ],
+  "fields": [
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "handstand-push-up",
+    "overhead-press",
+    "wall-walk",
+    "pike-push-up"
+  ],
+  "steps": [
+    "Squat down and put your palms on the floor at shoulder width, fingers spread.",
+    "Rest the inside of your knees against your upper arms.",
+    "Lean forward slowly until your feet leave the floor.",
+    "Hold your balance with your fingertips, eyes a little ahead of your hands."
+  ],
+  "comment": "A first step to handstands and other arm balances. Lean more than you think is needed. Put a cushion in front of you until you trust it."
+}

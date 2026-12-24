@@ -1,0 +1,36 @@
+{
+  "id": "v-bar-lat-pulldown",
+  "name": "V-Bar Lat Pulldown",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lat-pulldown",
+    "machine-lat-pulldown",
+    "close-grip-lat-pulldown",
+    "pull-up",
+    "neutral-grip-lat-pulldown",
+    "reverse-grip-lat-pulldown"
+  ],
+  "steps": [
+    "Hang the narrow V-shaped handle on the pulldown and grip it with your palms facing each other.",
+    "Sit down, thighs fixed, arms straight up.",
+    "Pull the handle down to the top of your chest and lean back a little.",
+    "Let your arms stretch all the way up."
+  ],
+  "comment": "A comfortable grip where most people are strong. The elbows travel in front of the body, which gives the lats a long pull. Avoid swinging to start the rep."
+}

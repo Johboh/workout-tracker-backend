@@ -1,0 +1,31 @@
+{
+  "id": "toe-touches",
+  "name": "Toe Touches",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Lower Back",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "bodyweight-good-morning",
+    "seated-forward-fold",
+    "standing-forward-fold",
+    "standing-hamstring-stretch",
+    "windmill-stretch",
+    "downward-dog"
+  ],
+  "steps": [
+    "Stand with your feet together or at hip width.",
+    "Reach your arms up.",
+    "Bend forward and reach for your toes, legs as straight as is comfortable.",
+    "Come up again and repeat at a calm pace."
+  ],
+  "comment": "A moving stretch for hamstrings and back. A few more centimetres will come by themselves after some reps. Bend your knees if your back feels it more than your legs."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "one-arm-cable-row",
+  "name": "One-Arm Cable Row",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Lats",
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "close-grip-seated-cable-row",
+    "dumbbell-row",
+    "seated-machine-row",
+    "landmine-one-arm-row",
+    "barbell-row",
+    "smith-machine-one-arm-row"
+  ],
+  "steps": [
+    "Sit or stand facing a low or middle pulley with a single handle in one hand.",
+    "Let the arm and shoulder stretch forward.",
+    "Pull your elbow back past your side, and stop before your body turns.",
+    "Return to a full stretch. Do the other arm after the set."
+  ],
+  "comment": "One side at a time gives a longer reach and shows any difference between them. The hips and chest should point at the machine all the time."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "shoulder-dislocates",
+  "name": "Shoulder Dislocates",
+  "type": "mobility",
+  "equipment": "other",
+  "primary_muscles": [
+    "Rotator Cuff",
+    "Front Deltoids",
+    "Rear Deltoids",
+    "Chest"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "arm-circles",
+    "shoulder-rolls",
+    "band-pull-apart",
+    "arm-across-chest-stretch",
+    "thread-the-needle",
+    "overhead-palm-stretch"
+  ],
+  "steps": [
+    "Hold a stick or band against your thighs, hands very far apart.",
+    "Raise it with straight arms over your head.",
+    "Continue until it rests against your lower back.",
+    "Bring it back the same way."
+  ],
+  "comment": "Nothing gets dislocated: it is shoulder mobility before pressing, snatching and squatting. Move your hands further apart if the elbows want to bend, and closer over the weeks."
+}

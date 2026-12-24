@@ -1,0 +1,28 @@
+{
+  "id": "neck-stretch-with-clasped-hands",
+  "name": "Neck Stretch with Clasped Hands",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "side-neck-stretch",
+    "neck-circles",
+    "neck-nods",
+    "neck-turns"
+  ],
+  "steps": [
+    "Sit up straight and lace your fingers behind your head.",
+    "Let your chin sink towards your chest.",
+    "Let the weight of your arms rest on your head without pulling.",
+    "Breathe for 20 to 30 seconds, then raise your head slowly."
+  ],
+  "comment": "Stretches the back of the neck and the top of the back. The arms' own weight is enough. Lift the hands off before you lift the head."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "skin-the-cat",
+  "name": "Skin the Cat",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Abs",
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Obliques",
+    "Rear Deltoids"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "front-lever",
+    "tucked-front-lever",
+    "dragon-flag",
+    "back-lever"
+  ],
+  "steps": [
+    "Hang from rings or a bar with straight arms.",
+    "Tuck your knees and roll backwards through your arms.",
+    "Go on until you hang with your shoulders stretched behind you and your feet pointing down.",
+    "Pull back through the same path to the starting hang."
+  ],
+  "comment": "A slow turn that opens the shoulders and works stomach and lats. Stay tucked at first and stop when the stretch is enough. Keep the floor within reach."
+}

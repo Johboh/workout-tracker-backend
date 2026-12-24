@@ -1,0 +1,36 @@
+{
+  "id": "pause-squat",
+  "name": "Pause Squat",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "squat",
+    "front-squat",
+    "smith-machine-squat",
+    "sumo-squat",
+    "banded-squat",
+    "box-squat"
+  ],
+  "steps": [
+    "Unrack the bar and squat down as usual.",
+    "Stop at the bottom and stay there for two to three seconds, still braced.",
+    "Drive straight up without sinking lower first."
+  ],
+  "comment": "Gives strength out of the bottom and teaches balance there. Count the seconds honestly, as they always feel longer than they are. Around 70 to 80 percent of a normal squat is plenty."
+}

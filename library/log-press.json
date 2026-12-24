@@ -1,0 +1,34 @@
+{
+  "id": "log-press",
+  "name": "Log Press",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "overhead-press",
+    "push-press",
+    "dumbbell-shoulder-press",
+    "machine-shoulder-press",
+    "handstand-push-up",
+    "arnold-press"
+  ],
+  "steps": [
+    "Stand over the log and pull it to your lap, then roll it up your body to your chest.",
+    "Hold it with raised elbows and your chest high.",
+    "Press it overhead, with a dip of the knees if you wish.",
+    "Lock your arms and hold it still, then lower it to your chest and the floor."
+  ],
+  "comment": "A strongman press with palms facing each other. The log is thick and sits in front of you, so lean back slightly before you press. Move your head through at the top."
+}

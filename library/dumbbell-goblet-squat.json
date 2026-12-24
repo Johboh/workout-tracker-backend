@@ -1,0 +1,36 @@
+{
+  "id": "dumbbell-goblet-squat",
+  "name": "Dumbbell Goblet Squat",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "goblet-squat",
+    "front-squat",
+    "landmine-squat",
+    "kettlebell-front-squat",
+    "overhead-squat",
+    "dumbbell-squat"
+  ],
+  "steps": [
+    "Hold one dumbbell upright against your chest, hands cupped under the upper end.",
+    "Stand a little wider than your hips with your toes slightly out.",
+    "Sit down between your knees until your elbows reach the inside of your thighs.",
+    "Push the floor away and stand up."
+  ],
+  "comment": "The weight in front keeps you upright, which makes this an easy squat to do well. When your arms and upper back get tired before your legs, it is time for a bar."
+}

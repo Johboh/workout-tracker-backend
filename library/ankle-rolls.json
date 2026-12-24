@@ -1,0 +1,29 @@
+{
+  "id": "ankle-rolls",
+  "name": "Ankle Rolls",
+  "type": "mobility",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Tibialis anterior",
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "wall-calf-stretch",
+    "foam-roll-calves",
+    "seated-calf-stretch",
+    "downward-dog"
+  ],
+  "steps": [
+    "Stand on one leg or sit down, and lift one foot.",
+    "Draw big circles in the air with your toes.",
+    "Do about ten circles.",
+    "Change direction, then change foot."
+  ],
+  "comment": "A quick warm-up for the ankles before running, jumping or squats. Slow, large circles do more than fast, small ones."
+}

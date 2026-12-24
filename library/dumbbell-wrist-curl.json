@@ -1,0 +1,29 @@
+{
+  "id": "dumbbell-wrist-curl",
+  "name": "Dumbbell Wrist Curl",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Forearm Flexors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "barbell-wrist-curl",
+    "hand-gripper",
+    "barbell-wrist-curl-behind-the-back",
+    "wrist-roller"
+  ],
+  "steps": [
+    "Rest your forearm on your thigh or a bench with your palm up and the wrist just beyond the edge.",
+    "Let the dumbbell roll down to your fingers.",
+    "Close your hand and bend the wrist up.",
+    "Lower all the way."
+  ],
+  "comment": "One arm at a time for the gripping side of the forearms. High reps suit it. Hold the forearm down with your free hand if it lifts."
+}

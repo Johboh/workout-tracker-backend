@@ -1,0 +1,35 @@
+{
+  "id": "lying-leg-raise",
+  "name": "Lying Leg Raise",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-knee-raise",
+    "hanging-leg-raise",
+    "captains-chair-leg-raise",
+    "captains-chair-knee-raise",
+    "jackknife-sit-up",
+    "reverse-crunch"
+  ],
+  "steps": [
+    "Lie on your back with straight legs and your hands beside or under your hips.",
+    "Press your lower back down.",
+    "Lift your legs until they point at the ceiling.",
+    "Lower them as far as you can with your back still flat."
+  ],
+  "comment": "For the stomach and the front of the hips. How low you go depends on your back, not the floor. Bend your knees for less load."
+}

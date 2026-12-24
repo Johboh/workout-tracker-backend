@@ -1,0 +1,34 @@
+{
+  "id": "one-arm-landmine-press",
+  "name": "One-Arm Landmine Press",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Chest"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "one-arm-dumbbell-press",
+    "landmine-press",
+    "kettlebell-press",
+    "half-kneeling-one-arm-dumbbell-press",
+    "kettlebell-push-press",
+    "seated-kettlebell-press"
+  ],
+  "steps": [
+    "Hold the end of the bar in one hand by your shoulder, the opposite foot in front.",
+    "Tighten your stomach.",
+    "Press until your arm is straight, and reach a little further at the end.",
+    "Lower to your shoulder. Do both arms."
+  ],
+  "comment": "The extra reach lets the shoulder blade glide, which many sore shoulders appreciate. The body wants to twist, so hold against it."
+}

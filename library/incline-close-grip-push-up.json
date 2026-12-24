@@ -1,0 +1,36 @@
+{
+  "id": "incline-close-grip-push-up",
+  "name": "Incline Close-Grip Push-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Triceps",
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids",
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "close-grip-push-up",
+    "kneeling-close-grip-push-up",
+    "cobra-push-up",
+    "push-up",
+    "incline-push-up",
+    "plank-to-push-up"
+  ],
+  "steps": [
+    "Put your hands on a bench or bar at shoulder width or narrower.",
+    "Walk your feet back until your body is straight.",
+    "Lower your chest to the edge with your elbows close to your ribs.",
+    "Push away until your arms are straight."
+  ],
+  "comment": "A triceps push-up made easier by raising the hands. The lower the support, the harder it gets, so work your way down towards the floor."
+}

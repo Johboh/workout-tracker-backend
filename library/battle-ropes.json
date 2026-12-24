@@ -1,0 +1,39 @@
+{
+  "id": "battle-ropes",
+  "name": "Battle Ropes",
+  "type": "cardio",
+  "equipment": "other",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Abs",
+    "Obliques",
+    "Lats",
+    "Biceps",
+    "Forearm Flexors",
+    "Rear Deltoids"
+  ],
+  "fields": [
+    "time",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "rowing-machine",
+    "medicine-ball-slam",
+    "shadow-boxing",
+    "jump-rope",
+    "swimming",
+    "sledgehammer-swing"
+  ],
+  "steps": [
+    "Hold one end of the rope in each hand and stand at shoulder width with bent knees.",
+    "Tighten your stomach and lean slightly forward.",
+    "Whip your arms up and down, one at a time or both together, so waves run to the anchor.",
+    "Keep the waves going for the planned time."
+  ],
+  "comment": "Intervals for the upper body, usually 15 to 40 seconds. Step closer to the anchor to make it heavier. If the waves die halfway, take a break."
+}

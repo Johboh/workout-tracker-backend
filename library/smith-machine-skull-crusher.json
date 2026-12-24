@@ -1,0 +1,31 @@
+{
+  "id": "smith-machine-skull-crusher",
+  "name": "Smith Machine Skull Crusher",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "barbell-lying-triceps-extension",
+    "dumbbell-lying-triceps-extension",
+    "band-skull-crusher",
+    "barbell-incline-triceps-extension",
+    "decline-ez-bar-triceps-extension",
+    "ez-bar-lying-triceps-extension"
+  ],
+  "steps": [
+    "Lie on a bench so the bar comes down over your forehead, hands at shoulder width.",
+    "Unhook with straight arms.",
+    "Bend your elbows and lower the bar to just above your forehead.",
+    "Straighten your arms."
+  ],
+  "comment": "A triceps extension in a straight line. As the bar only goes up and down, your elbows will move a little, which is fine. Set the stops above your face."
+}

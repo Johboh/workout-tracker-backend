@@ -1,0 +1,38 @@
+{
+  "id": "dumbbell-deadlift",
+  "name": "Dumbbell Deadlift",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Quads",
+    "Adductors",
+    "Hamstrings",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "deadlift",
+    "banded-deadlift",
+    "clean-deadlift",
+    "deficit-deadlift",
+    "pause-deadlift",
+    "sumo-deadlift"
+  ],
+  "steps": [
+    "Stand with the dumbbells on the floor just outside your feet.",
+    "Push your hips back, bend your knees and grip them with a flat back.",
+    "Stand up by pushing through your feet.",
+    "Lower them close to your legs until they touch the floor or reach mid-shin."
+  ],
+  "comment": "Good practice for the deadlift or an alternative when there is no bar. The dumbbells force you further down than a loaded bar does, so stop earlier if your back starts to round."
+}

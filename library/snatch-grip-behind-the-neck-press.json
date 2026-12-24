@@ -1,0 +1,36 @@
+{
+  "id": "snatch-grip-behind-the-neck-press",
+  "name": "Snatch-Grip Behind-the-Neck Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Middle Deltoids",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "behind-the-neck-press",
+    "bradford-press",
+    "sots-press",
+    "overhead-press",
+    "push-press",
+    "dumbbell-shoulder-press"
+  ],
+  "steps": [
+    "Rest the bar on your upper back and take a very wide grip, as in the snatch.",
+    "Stand tall with a tight stomach.",
+    "Press straight up from behind your head to locked arms.",
+    "Lower it softly to your upper back."
+  ],
+  "comment": "Strengthens the overhead position for the snatch and works the side of the shoulders. The wide hands make it milder on the shoulders than a narrower grip, but it still needs mobility, so start light."
+}

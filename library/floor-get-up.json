@@ -1,0 +1,36 @@
+{
+  "id": "floor-get-up",
+  "name": "Floor Get-Up",
+  "type": "mobility",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Front Deltoids",
+    "Middle Deltoids",
+    "Rotator Cuff",
+    "Rear Deltoids",
+    "Glutes"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "turkish-get-up",
+    "inchworm",
+    "jumping-jacks",
+    "high-knees",
+    "kettlebell-windmill",
+    "walking-leg-cradle"
+  ],
+  "steps": [
+    "Lie flat on your back.",
+    "Sit up and get your feet under you, with as little help from your hands as you can.",
+    "Stand up completely, or finish with a small hop.",
+    "Go down again in a controlled way, and find a new way up the next time."
+  ],
+  "comment": "Gets the whole body going without equipment. Vary the route: over one side, through a squat, over one knee."
+}

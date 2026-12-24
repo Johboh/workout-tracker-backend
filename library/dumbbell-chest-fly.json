@@ -1,0 +1,33 @@
+{
+  "id": "dumbbell-chest-fly",
+  "name": "Dumbbell Chest Fly",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "machine-chest-fly",
+    "dumbbell-incline-chest-fly",
+    "standing-cable-fly",
+    "pec-deck",
+    "decline-dumbbell-fly",
+    "cable-incline-chest-fly"
+  ],
+  "steps": [
+    "Lie on a flat bench with the dumbbells over your chest, palms facing each other and elbows slightly bent.",
+    "Open your arms in a wide arc, keeping that bend.",
+    "Stop when you feel a stretch across your chest, about level with your shoulders.",
+    "Bring them together again as if hugging a big tree."
+  ],
+  "comment": "Isolates the chest without help from the triceps. It is heaviest at the bottom, where the shoulders are most exposed, so choose lighter dumbbells and don't chase depth."
+}

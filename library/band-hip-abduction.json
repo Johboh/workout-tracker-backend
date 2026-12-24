@@ -1,0 +1,33 @@
+{
+  "id": "band-hip-abduction",
+  "name": "Band Hip Abduction",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Abductors"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hip-abduction-machine",
+    "seated-band-hip-abduction",
+    "banded-lateral-walk",
+    "cable-hip-abduction",
+    "banded-side-kick",
+    "clamshell"
+  ],
+  "steps": [
+    "Tie a band low on a post and put the other end around the ankle furthest from it.",
+    "Stand on the other leg with some support.",
+    "Move the working leg out to the side against the band.",
+    "Return slowly."
+  ],
+  "comment": "Trains the side of the hip and the balance of the standing leg. Point your toes forward, as turning them out brings in the front of the thigh."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "suspension-reverse-crunch",
+  "name": "Suspension Reverse Crunch",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-knee-raise",
+    "lying-leg-raise",
+    "reverse-crunch",
+    "cable-reverse-crunch",
+    "flutter-kicks",
+    "jackknife-sit-up"
+  ],
+  "steps": [
+    "Put your feet in the straps, a little above the floor, and get into a push-up position.",
+    "Brace so your hips don't drop.",
+    "Pull your knees to your chest and round your lower back.",
+    "Straighten your legs slowly to the plank."
+  ],
+  "comment": "The straps make a plain knee tuck much harder to control. Rest on your forearms if your wrists get tired before your stomach."
+}

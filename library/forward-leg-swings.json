@@ -1,0 +1,31 @@
+{
+  "id": "forward-leg-swings",
+  "name": "Forward Leg Swings",
+  "type": "mobility",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Hip flexor",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "high-knees",
+    "butt-kicks",
+    "side-leg-swings",
+    "toe-touches",
+    "carioca",
+    "hip-circles"
+  ],
+  "steps": [
+    "Stand beside a wall or post and hold on with one hand.",
+    "Swing the outer leg forward and back in a relaxed way.",
+    "Let the swing grow little by little.",
+    "Do 10 to 15 and change legs."
+  ],
+  "comment": "A good warm-up for the hips before running or kicking. The upper body is still; when it starts rocking, the swing is too big."
+}

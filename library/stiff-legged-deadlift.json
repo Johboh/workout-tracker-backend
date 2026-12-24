@@ -1,0 +1,38 @@
+{
+  "id": "stiff-legged-deadlift",
+  "name": "Stiff-Legged Deadlift",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "romanian-deadlift",
+    "dumbbell-romanian-deadlift",
+    "kettlebell-stiff-legged-deadlift",
+    "deadlift",
+    "cable-romanian-deadlift",
+    "smith-machine-romanian-deadlift"
+  ],
+  "steps": [
+    "Stand with your feet at hip width, grip the bar and set your knees almost straight.",
+    "Lift it with your back flat, using your hips.",
+    "Stand all the way up.",
+    "Push your hips back and lower the bar towards the floor with the same knee angle."
+  ],
+  "comment": "A deadlift that spares the front of the thighs and loads the back of them. How low you get depends on your flexibility. Stop where your back would begin to round."
+}

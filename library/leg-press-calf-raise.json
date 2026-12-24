@@ -1,0 +1,31 @@
+{
+  "id": "leg-press-calf-raise",
+  "name": "Leg Press Calf Raise",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "seated-calf-raise",
+    "standing-calf-raise",
+    "smith-machine-calf-raise",
+    "barbell-seated-calf-raise",
+    "barbell-standing-calf-raise",
+    "donkey-calf-raise"
+  ],
+  "steps": [
+    "Sit in the leg press with only the front of your feet on the platform, near its bottom edge.",
+    "Press it out to nearly straight legs and leave the safety catches in.",
+    "Let your toes come back towards you as far as your calves allow.",
+    "Push the platform away with your toes and hold."
+  ],
+  "comment": "Heavy calf work without weight on the shoulders. The knees stay almost straight and still. Small jerky reps are the usual shortcut, so pause at both ends."
+}

@@ -1,0 +1,39 @@
+{
+  "id": "clean-deadlift",
+  "name": "Clean Deadlift",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Quads",
+    "Forearm Flexors",
+    "Trapezius",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "deadlift",
+    "clean-pull",
+    "snatch-grip-deadlift",
+    "banded-deadlift",
+    "deficit-deadlift",
+    "pause-deadlift"
+  ],
+  "steps": [
+    "Stand with your clean grip and your hips lower than in a normal deadlift, shoulders over or just ahead of the bar.",
+    "Push with your legs and keep the angle of your back the same until the bar passes your knees.",
+    "Bring your hips to the bar and stand up straight.",
+    "Lower along the same path."
+  ],
+  "comment": "Builds strength for the first part of the clean. It should look like a slow clean, not like your heaviest deadlift: if your hips shoot up first, use less weight."
+}

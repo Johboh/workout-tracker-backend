@@ -1,0 +1,34 @@
+{
+  "id": "ring-support-hold",
+  "name": "Ring Support Hold",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Triceps",
+    "Front Deltoids",
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Lats",
+    "Trapezius",
+    "Rotator Cuff",
+    "Biceps"
+  ],
+  "fields": [
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dip-bar-support-hold",
+    "l-sit-hold"
+  ],
+  "steps": [
+    "Press up to straight arms on the rings, hands beside your hips.",
+    "Push your shoulders down.",
+    "Turn the rings slightly outwards and hold them still, away from your body.",
+    "Hold for time, then step down."
+  ],
+  "comment": "The foundation for dips and everything else above the rings. Shaking is normal and goes away with practice. Ten steady seconds is a good first aim."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "band-hip-adduction",
+  "name": "Band Hip Adduction",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hip-adduction-machine",
+    "cable-hip-adduction",
+    "dynamic-copenhagen-plank",
+    "copenhagen-plank"
+  ],
+  "steps": [
+    "Fasten the band low and loop it around the ankle nearest to it.",
+    "Stand far enough away that the leg is pulled to the side.",
+    "Draw it in and slightly past the standing leg.",
+    "Let it out with control. Change sides after the set."
+  ],
+  "comment": "Work for the inner thighs with simple gear. Hold on to something and stand straight. Start gently if you have had groin trouble."
+}

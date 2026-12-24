@@ -1,0 +1,39 @@
+{
+  "id": "kettlebell-windmill",
+  "name": "Kettlebell Windmill",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Obliques",
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids",
+    "Middle Deltoids",
+    "Rotator Cuff",
+    "Abs",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "turkish-get-up",
+    "dumbbell-side-bend",
+    "side-plank",
+    "suitcase-carry",
+    "barbell-side-bend",
+    "floor-get-up"
+  ],
+  "steps": [
+    "Press the kettlebell overhead with one arm and turn both feet about 45 degrees away from it.",
+    "Keep your eyes on it and push your hip out to the loaded side.",
+    "Bend down and slide your free hand along the inside of the front leg.",
+    "Go as low as you can with a straight arm and back, then come up."
+  ],
+  "comment": "Combines a steady shoulder with mobile hips and strong sides. Practise without weight first. The bend comes from the hips and the upper arm stays vertical throughout."
+}

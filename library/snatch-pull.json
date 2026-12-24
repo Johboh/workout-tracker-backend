@@ -1,0 +1,39 @@
+{
+  "id": "snatch-pull",
+  "name": "Snatch Pull",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quads",
+    "Adductors",
+    "Forearm Flexors",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "clean-pull",
+    "power-snatch",
+    "snatch",
+    "split-snatch",
+    "snatch-grip-deadlift",
+    "muscle-snatch"
+  ],
+  "steps": [
+    "Set up as for a snatch, wide grip and flat back.",
+    "Lift steadily until the bar is over your knees.",
+    "Accelerate and extend completely, bar brushing your hips.",
+    "Shrug with long arms, then lower it."
+  ],
+  "comment": "The snatch without the drop under the bar, for a stronger and higher pull. Keep the rhythm of a real snatch: slow from the floor, fast from the thighs."
+}

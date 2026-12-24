@@ -1,0 +1,31 @@
+{
+  "id": "dumbbell-seated-triceps-extension",
+  "name": "Dumbbell Seated Triceps Extension",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-standing-triceps-extension",
+    "overhead-cable-triceps-extension",
+    "barbell-incline-triceps-extension",
+    "barbell-standing-triceps-extension",
+    "machine-overhead-triceps-extension",
+    "ez-bar-standing-triceps-extension"
+  ],
+  "steps": [
+    "Sit on a bench, preferably with a low back support, and hold one dumbbell with both hands over your head.",
+    "Point your elbows forward and up.",
+    "Lower the dumbbell behind your head until you feel a stretch.",
+    "Straighten your arms."
+  ],
+  "comment": "Sitting makes it easier to keep the back still than standing. Form a diamond with your hands under the upper plate, and check that an adjustable dumbbell is properly locked."
+}

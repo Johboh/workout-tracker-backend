@@ -1,0 +1,34 @@
+{
+  "id": "reverse-cable-fly",
+  "name": "Reverse Cable Fly",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Rear Deltoids",
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "reverse-dumbbell-fly",
+    "reverse-machine-fly",
+    "lying-reverse-cable-fly",
+    "face-pull",
+    "incline-reverse-dumbbell-fly",
+    "seated-reverse-dumbbell-fly"
+  ],
+  "steps": [
+    "Set two pulleys at shoulder height or just above. Grip the left cable with your right hand and the right with your left.",
+    "Stand in the middle with arms crossed in front of you, elbows slightly bent.",
+    "Open your arms in a wide arc.",
+    "Stop when they are level with your shoulders, and go back slowly."
+  ],
+  "comment": "Works the back of the shoulders evenly from start to finish. Don't squeeze the shoulder blades too hard, or the upper back takes most of it."
+}

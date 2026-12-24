@@ -1,0 +1,31 @@
+{
+  "id": "seated-spinal-twist",
+  "name": "Seated Spinal Twist",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Lower Back",
+    "Glutes"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "figure-four-stretch",
+    "lying-knee-hug",
+    "standing-knee-to-chest",
+    "lying-single-leg-knee-hug",
+    "lying-spinal-twist",
+    "foam-roll-glutes"
+  ],
+  "steps": [
+    "Sit with one leg straight and the other foot placed on the outside of it.",
+    "Bring the opposite elbow to the outside of the raised knee.",
+    "Sit tall, breathe out and turn towards that knee.",
+    "Hold for 20 to 30 seconds and change sides."
+  ],
+  "comment": "Rotation for the back and a stretch for the glute. Get longer with every breath in and turn further with every breath out."
+}

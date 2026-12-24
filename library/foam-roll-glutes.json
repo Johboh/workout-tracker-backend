@@ -1,0 +1,30 @@
+{
+  "id": "foam-roll-glutes",
+  "name": "Foam Roll Glutes",
+  "type": "mobility",
+  "equipment": "other",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "figure-four-stretch",
+    "it-band-stretch",
+    "lying-knee-hug",
+    "seated-spinal-twist",
+    "standing-knee-to-chest",
+    "walking-leg-cradle"
+  ],
+  "steps": [
+    "Sit on the roller and cross one ankle over the other knee.",
+    "Lean towards the side of the crossed leg.",
+    "Roll slowly back and forth over the glute.",
+    "Stay on tender spots for a few breaths, and change sides after 30 to 60 seconds."
+  ],
+  "comment": "Reaches the deep muscles at the back of the hip. A firm ball gets further in when the roller is too blunt."
+}

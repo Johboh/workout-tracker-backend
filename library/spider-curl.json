@@ -1,0 +1,33 @@
+{
+  "id": "spider-curl",
+  "name": "Spider Curl",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "barbell-preacher-curl",
+    "dumbbell-preacher-curl",
+    "concentration-curl",
+    "cable-preacher-curl",
+    "machine-biceps-curl",
+    "barbell-prone-incline-curl"
+  ],
+  "steps": [
+    "Lie with your chest on the steep side of an incline bench and your arms hanging straight down in front.",
+    "Hold the dumbbells with palms facing forward.",
+    "Curl them up without moving your upper arms.",
+    "Squeeze, then lower until the arms are straight."
+  ],
+  "comment": "A curl with constant tension and no room for cheating. It is hardest near the top, the opposite of an incline curl, so the two make a good pair."
+}

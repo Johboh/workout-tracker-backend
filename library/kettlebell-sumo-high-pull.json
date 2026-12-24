@@ -1,0 +1,38 @@
+{
+  "id": "kettlebell-sumo-high-pull",
+  "name": "Kettlebell Sumo High Pull",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Glutes",
+    "Trapezius",
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quads",
+    "Adductors",
+    "Biceps",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "high-pull",
+    "barbell-upright-row",
+    "cable-upright-row",
+    "dumbbell-upright-row",
+    "smith-machine-upright-row"
+  ],
+  "steps": [
+    "Stand wide with your toes out and the kettlebell between your feet.",
+    "Sit down and take the handle with both hands.",
+    "Stand up fast and let the speed carry the kettlebell upwards.",
+    "Guide it to chest height with your elbows high, then lower it to the floor."
+  ],
+  "comment": "The legs and hips should start the lift, with the arms only finishing it. Stop at chest height if your shoulders dislike going higher."
+}

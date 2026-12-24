@@ -1,0 +1,31 @@
+{
+  "id": "seated-straight-leg-raise",
+  "name": "Seated Straight-Leg Raise",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "standing-hamstring-stretch",
+    "legs-up-the-wall",
+    "half-splits",
+    "hurdler-stretch",
+    "wide-leg-seated-forward-fold",
+    "bodyweight-good-morning"
+  ],
+  "steps": [
+    "Sit with one leg straight and the other knee bent, hands on the floor behind you.",
+    "Pull the toes of the straight leg towards you.",
+    "Lift the leg slowly as high as you can with a straight knee.",
+    "Lower it with control. Do the reps and change legs."
+  ],
+  "comment": "Active mobility: the front of the hip lifts while the back of the thigh has to give. Sit tall, since leaning back makes it easier."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "towel-dead-hang",
+  "name": "Towel Dead Hang",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Forearm Flexors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "extraWeight",
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "bar-hang",
+    "hangboard-dead-hang",
+    "hand-gripper",
+    "one-arm-bar-hang",
+    "plate-pinch",
+    "farmers-walk"
+  ],
+  "steps": [
+    "Hang one or two towels over a bar.",
+    "Grip the ends firmly and hang with straight arms.",
+    "Squeeze and keep your shoulders slightly pulled down.",
+    "Hold for time."
+  ],
+  "comment": "Brutal for the grip, as the towel is thick and slippery. Good for climbing, judo and everything where you hold on to cloth. A thicker towel makes it harder."
+}

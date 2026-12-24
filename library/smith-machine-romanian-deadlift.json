@@ -1,0 +1,37 @@
+{
+  "id": "smith-machine-romanian-deadlift",
+  "name": "Smith Machine Romanian Deadlift",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "romanian-deadlift",
+    "dumbbell-romanian-deadlift",
+    "cable-romanian-deadlift",
+    "stiff-legged-deadlift",
+    "kettlebell-stiff-legged-deadlift",
+    "deadlift"
+  ],
+  "steps": [
+    "Set the bar at mid-thigh, stand close and grip outside your legs.",
+    "Unhook and bend your knees slightly.",
+    "Push your hips back while the bar follows the rails down, until your hamstrings are stretched.",
+    "Push your hips forward to stand."
+  ],
+  "comment": "Stable work for glutes and hamstrings. Because the bar goes straight down, start with your feet a little further forward than usual and keep your back flat."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "dumbbell-snatch",
+  "name": "Dumbbell Snatch",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Trapezius",
+    "Adductors",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "kettlebell-snatch",
+    "kettlebell-clean",
+    "double-kettlebell-snatch",
+    "one-arm-kettlebell-swing"
+  ],
+  "steps": [
+    "Stand with a dumbbell between your feet, bend down with a flat back and grip it with one hand.",
+    "Push hard with your legs and keep it close to your body.",
+    "When you are fully extended, pull your elbow high and turn the hand over.",
+    "Catch it overhead with a straight arm and soft knees.",
+    "Stand up and bring it down in front of you."
+  ],
+  "comment": "One pull from floor to overhead. The legs and hips give the speed; if your arm presses the last bit, jump harder or go lighter. Switch hands every rep or every set."
+}

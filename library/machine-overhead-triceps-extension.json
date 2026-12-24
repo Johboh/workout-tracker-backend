@@ -1,0 +1,31 @@
+{
+  "id": "machine-overhead-triceps-extension",
+  "name": "Machine Overhead Triceps Extension",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "overhead-cable-triceps-extension",
+    "dumbbell-standing-triceps-extension",
+    "high-pulley-overhead-triceps-extension",
+    "barbell-incline-triceps-extension",
+    "barbell-standing-triceps-extension",
+    "dumbbell-seated-triceps-extension"
+  ],
+  "steps": [
+    "Set the seat so your elbows rest on the pad with your arms pointing up in front of you.",
+    "Hold the handles behind your head.",
+    "Straighten your arms up and forward.",
+    "Bend slowly until your triceps are stretched."
+  ],
+  "comment": "Trains the long part of the triceps in a stretch while the pad keeps the elbows in place. Ease into the bottom position for the first few reps."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "assisted-dip",
+  "name": "Assisted Dip",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids",
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "suggest": false,
+  "similar": [
+    "bar-dip",
+    "ring-dip",
+    "negative-bar-dip",
+    "straight-bar-dip",
+    "bench-dip",
+    "machine-triceps-press"
+  ],
+  "steps": [
+    "Set the help on the stack and step or kneel on the platform, hands on the handles.",
+    "Start with straight arms and your shoulders down.",
+    "Bend your elbows and sink until your upper arms are about level with the floor.",
+    "Press yourself up."
+  ],
+  "comment": "Lets you do dips with good form before you can carry your whole body. Lean forward for more chest, stay upright for more triceps. Step off carefully, as the platform springs up."
+}

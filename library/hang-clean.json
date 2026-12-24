@@ -1,0 +1,40 @@
+{
+  "id": "hang-clean",
+  "name": "Hang Clean",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings",
+    "Forearm Flexors",
+    "Trapezius",
+    "Calves"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "clean",
+    "block-clean",
+    "clean-and-jerk",
+    "clean-pull",
+    "power-clean",
+    "hang-power-clean"
+  ],
+  "steps": [
+    "Stand up with the bar in your clean grip, then lower it to just above your knees with a flat back.",
+    "From there, extend hips and knees explosively and shrug.",
+    "Pull yourself down under the bar into a front squat, elbows quick and high.",
+    "Stand up, then lower the bar to your hips for the next rep."
+  ],
+  "comment": "A clean that starts from hanging, which leaves only the quick part of the pull. Many learn the clean this way. Keep the bar brushing your thighs, not swinging out in front."
+}

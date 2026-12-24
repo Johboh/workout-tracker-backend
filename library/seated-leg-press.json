@@ -1,0 +1,35 @@
+{
+  "id": "seated-leg-press",
+  "name": "Seated Leg Press",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "leg-press",
+    "hack-squat-machine",
+    "single-leg-seated-leg-press",
+    "vertical-leg-press",
+    "single-leg-leg-press",
+    "squat"
+  ],
+  "steps": [
+    "Sit down and set the seat so your knees are bent to about a right angle or a bit more.",
+    "Place your feet flat at shoulder width.",
+    "Push until your legs are nearly straight.",
+    "Return slowly without the stack touching down."
+  ],
+  "comment": "A leg press with a weight stack: easy to get in and out of and to adjust. Move the seat closer for a deeper bend and more work for the glutes."
+}

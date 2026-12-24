@@ -1,0 +1,29 @@
+{
+  "id": "kettlebell-tibialis-raise",
+  "name": "Kettlebell Tibialis Raise",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Tibialis anterior"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "tibialis-raise",
+    "tib-bar-raise",
+    "tibialis-band-pull",
+    "heel-walk"
+  ],
+  "steps": [
+    "Sit on something high enough for your feet to hang free, and hook the handle over the front of one foot.",
+    "Let the weight pull your toes down.",
+    "Pull your toes up towards your shin.",
+    "Hold a second and lower slowly."
+  ],
+  "comment": "Strengthens the front of the shin, useful for runners and anyone bothered by sore shins. Wear shoes, and keep the foot tilted so the handle doesn't slide off."
+}

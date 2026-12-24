@@ -1,0 +1,33 @@
+{
+  "id": "machine-lateral-raise",
+  "name": "Machine Lateral Raise",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-lateral-raise",
+    "cable-lateral-raise",
+    "resistance-band-lateral-raise",
+    "crucifix-hold",
+    "scaption",
+    "lu-raise"
+  ],
+  "steps": [
+    "Sit or stand with your arms against the pads and the turning point at shoulder height.",
+    "Hold the handles loosely.",
+    "Press your elbows out and up to shoulder height.",
+    "Lower slowly without resting at the bottom."
+  ],
+  "comment": "Isolates the side of the shoulders, with even resistance and no way to swing. Push with the elbows, not the hands. Moderate weight for 10 to 20 reps suits it."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "drag-curl",
+  "name": "Drag Curl",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "dumbbell-curl",
+    "incline-dumbbell-curl",
+    "barbell-curl",
+    "hammer-curl",
+    "cable-curl-with-bar",
+    "ez-bar-curl"
+  ],
+  "steps": [
+    "Hold the bar against your thighs, palms forward.",
+    "Pull your elbows back as you bend them, so the bar slides up along your body.",
+    "Stop around the lower chest.",
+    "Let the bar slide down the same way."
+  ],
+  "comment": "Moving the elbows backwards takes the shoulders out of the curl. The range is shorter and the weight lower than in a normal curl. The bar should touch your shirt all the way."
+}

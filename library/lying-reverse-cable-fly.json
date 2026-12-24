@@ -1,0 +1,34 @@
+{
+  "id": "lying-reverse-cable-fly",
+  "name": "Lying Reverse Cable Fly",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Rear Deltoids",
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "reverse-dumbbell-fly",
+    "reverse-machine-fly",
+    "reverse-cable-fly",
+    "face-pull",
+    "incline-reverse-dumbbell-fly",
+    "seated-reverse-dumbbell-fly"
+  ],
+  "steps": [
+    "Lie on a bench between two high pulleys and take the left cable in your right hand and the right one in your left.",
+    "Start with your arms crossed above your chest, elbows slightly bent.",
+    "Pull your hands out and down to the sides until your arms are level with the bench.",
+    "Let them cross again slowly."
+  ],
+  "comment": "Isolates the back of the shoulders with steady resistance. Choose a really light weight. Keep the angle in your elbows so it doesn't become a triceps exercise."
+}

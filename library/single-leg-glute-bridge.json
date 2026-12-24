@@ -1,0 +1,35 @@
+{
+  "id": "single-leg-glute-bridge",
+  "name": "Single-Leg Glute Bridge",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quads",
+    "Adductors"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "glute-bridge",
+    "single-leg-hip-thrust",
+    "banded-glute-bridge",
+    "barbell-glute-bridge",
+    "frog-pump",
+    "dumbbell-frog-pump"
+  ],
+  "steps": [
+    "Lie down with one knee bent, that foot flat, and the other leg in the air.",
+    "Press through the heel and lift your hips.",
+    "Stop when your body is straight, hips level.",
+    "Lower slowly. Change after the set."
+  ],
+  "comment": "Twice the work for one glute without any weights. Hug the free knee to your chest if you tend to arch your back."
+}

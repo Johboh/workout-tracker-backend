@@ -1,0 +1,37 @@
+{
+  "id": "walking",
+  "name": "Walking",
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Calves",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quads",
+    "Hamstrings",
+    "Hip flexor",
+    "Tibialis anterior"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "calories",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "treadmill-walking",
+    "hiking",
+    "rucking",
+    "stair-climber"
+  ],
+  "steps": [
+    "Stand tall and look ahead.",
+    "Walk with a natural stride and let your arms swing.",
+    "Roll from heel to toe.",
+    "Go at a pace where your breathing is a bit deeper than normal."
+  ],
+  "comment": "The most underrated exercise: easy to do every day, and good for heart, head and recovery. Hills, a backpack or a treadmill incline make it training for real."
+}

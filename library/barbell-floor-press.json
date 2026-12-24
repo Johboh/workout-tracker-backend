@@ -1,0 +1,35 @@
+{
+  "id": "barbell-floor-press",
+  "name": "Barbell Floor Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "bench-press",
+    "dumbbell-chest-press",
+    "machine-chest-press",
+    "pause-bench-press",
+    "pin-bench-press",
+    "bench-press-with-chains"
+  ],
+  "steps": [
+    "Lie on the floor under a low-set bar, knees bent or legs straight.",
+    "Pull your shoulder blades together, take the bar at your bench press width and lift it out over your shoulders.",
+    "Bring it down until the backs of your upper arms rest softly on the floor.",
+    "Wait a moment, then press until your arms are straight."
+  ],
+  "comment": "A bench press without the bottom part, which is easier on the shoulders and hard on the triceps. Let the arms land gently: dropping the elbows onto the floor is rough on the joints."
+}

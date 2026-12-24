@@ -1,0 +1,37 @@
+{
+  "id": "ring-pull-up",
+  "name": "Ring Pull-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Rotator Cuff",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "pull-up",
+    "chin-up",
+    "negative-pull-up",
+    "neutral-grip-pull-up",
+    "chest-to-bar-pull-up",
+    "lat-pulldown"
+  ],
+  "steps": [
+    "Hang from the rings with straight arms.",
+    "Pull your shoulders down and start to pull.",
+    "Let your hands turn freely as you rise until your chin is above the rings.",
+    "Lower to a full hang."
+  ],
+  "comment": "The rings let wrists and elbows find their own path, which often feels better than a fixed bar. Keep the rings close and your legs still."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "banded-squat",
+  "name": "Banded Squat",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Lower Back",
+    "Calves"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "squat",
+    "front-squat",
+    "smith-machine-squat",
+    "sumo-squat",
+    "box-squat",
+    "pause-squat"
+  ],
+  "steps": [
+    "Fasten a band low on each side of the rack and loop it over each end of the bar.",
+    "Step under the bar, take it out and get steady.",
+    "Squat down while the bands slacken.",
+    "Drive up hard as they pull tighter."
+  ],
+  "comment": "The bands add load where the squat is normally easy, near the top, so you have to push all the way. Use the same bands on both sides and less weight on the bar than usual."
+}

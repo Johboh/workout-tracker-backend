@@ -1,0 +1,32 @@
+{
+  "id": "single-leg-dumbbell-standing-calf-raise",
+  "name": "Single-Leg Dumbbell Standing Calf Raise",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "standing-calf-raise",
+    "seated-calf-raise",
+    "single-leg-heel-raise",
+    "barbell-standing-calf-raise",
+    "leg-press-calf-raise",
+    "barbell-seated-calf-raise"
+  ],
+  "steps": [
+    "Stand with the ball of one foot on a step. Hold a dumbbell on that side and support yourself against a wall or post with the free hand.",
+    "Lift the other foot off the floor.",
+    "Lower your heel below the edge of the step until the calf is well stretched.",
+    "Rise as high as possible on your toes and stay there for a second.",
+    "Do all the reps, then switch legs."
+  ],
+  "comment": "One leg at a time makes a modest weight feel heavy, and shows any difference between the sides. The free hand is for balance only. Keep the knee almost straight, and don't rush the bottom."
+}

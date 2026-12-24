@@ -1,0 +1,39 @@
+{
+  "id": "deficit-deadlift",
+  "name": "Deficit Deadlift",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quads",
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "deadlift",
+    "banded-deadlift",
+    "clean-deadlift",
+    "pause-deadlift",
+    "sumo-deadlift",
+    "deadlift-with-chains"
+  ],
+  "steps": [
+    "Stand on a plate or low platform, 3 to 8 cm high, with the bar over the middle of your feet.",
+    "Bend down and grip it, chest up and back flat despite the longer reach.",
+    "Push with your legs until the bar passes your knees, then bring your hips forward.",
+    "Lower it all the way down again."
+  ],
+  "comment": "The extra depth makes the start harder and builds leg drive. Only go as high as you can with a flat back, and count on using less than in your normal deadlift."
+}

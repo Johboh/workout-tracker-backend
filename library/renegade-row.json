@@ -1,0 +1,39 @@
+{
+  "id": "renegade-row",
+  "name": "Renegade Row",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Lats",
+    "Trapezius",
+    "Rotator Cuff",
+    "Rear Deltoids"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Obliques",
+    "Abs"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-row",
+    "one-arm-cable-row",
+    "kettlebell-row",
+    "kroc-row",
+    "meadows-row",
+    "landmine-one-arm-row"
+  ],
+  "steps": [
+    "Get into a push-up position with a hand on each of two kettlebells and your feet wide.",
+    "Tighten your stomach and glutes.",
+    "Shift your weight to one hand and row the other kettlebell to your waist.",
+    "Put it down quietly and do the other side."
+  ],
+  "comment": "A row and a plank at the same time. The hips should stay level, as if a glass of water stood on your back. Choose kettlebells with wide, flat bases, or use dumbbells."
+}

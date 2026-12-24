@@ -1,0 +1,31 @@
+{
+  "id": "cobra-pose",
+  "name": "Cobra Pose",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hip flexor",
+    "Abs"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "sphinx-pose",
+    "wheel-pose",
+    "camel-pose",
+    "cat-cow",
+    "puppy-pose",
+    "childs-pose"
+  ],
+  "steps": [
+    "Lie face down, toes pointing back, and place your hands beneath your shoulders.",
+    "Pull your elbows in to your sides.",
+    "Lift your chest, using your back more than your arms.",
+    "Breathe for 15 to 30 seconds and lower."
+  ],
+  "comment": "Stretches the stomach and the front of the hips. The hips stay on the floor. Low with a long neck is better than high with raised shoulders."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "double-kettlebell-press",
+  "name": "Double Kettlebell Press",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "kettlebell-press",
+    "overhead-press",
+    "dumbbell-shoulder-press",
+    "machine-shoulder-press",
+    "one-arm-dumbbell-press",
+    "handstand-push-up"
+  ],
+  "steps": [
+    "Hold two kettlebells at your chest, elbows close and wrists straight.",
+    "Tighten your legs, glutes and stomach.",
+    "Press both up and slightly outwards until your arms are straight.",
+    "Lower along the same path to your chest."
+  ],
+  "comment": "The weight hangs behind the hand and pulls the arm back, which gives the shoulders a different challenge than dumbbells. Keep your wrists from bending backwards."
+}

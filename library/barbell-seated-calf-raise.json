@@ -1,0 +1,32 @@
+{
+  "id": "barbell-seated-calf-raise",
+  "name": "Barbell Seated Calf Raise",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "seated-calf-raise",
+    "standing-calf-raise",
+    "barbell-standing-calf-raise",
+    "leg-press-calf-raise",
+    "smith-machine-calf-raise",
+    "donkey-calf-raise"
+  ],
+  "steps": [
+    "Sit on a bench with the balls of your feet on a plate or low step.",
+    "Rest the bar on your thighs just above the knees, with a pad or towel under it.",
+    "Let your heels sink as low as they go.",
+    "Push up onto your toes, hold briefly and lower slowly."
+  ],
+  "comment": "With bent knees the deep calf muscle takes over from the big outer one. It responds well to longer sets, so think 12 reps or more."
+}

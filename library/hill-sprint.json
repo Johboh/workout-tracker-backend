@@ -1,0 +1,36 @@
+{
+  "id": "hill-sprint",
+  "name": "Hill Sprint",
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Glutes",
+    "Quads",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hip flexor"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "sprint",
+    "running",
+    "treadmill-running",
+    "shuttle-run",
+    "zigzag-run"
+  ],
+  "steps": [
+    "Warm up well and find a hill that takes 10 to 30 seconds to run up.",
+    "Lean slightly into the slope.",
+    "Sprint up with high knees and strong arms.",
+    "Walk down and rest until you are ready again."
+  ],
+  "comment": "Hard on the lungs yet gentler on the hamstrings than sprinting on the flat, as the speed is lower. Four to six rounds are enough at first."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "leg-extension",
+  "name": "Leg Extension",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Quads"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "single-leg-leg-extension",
+    "reverse-nordic-curl",
+    "sissy-squat",
+    "standing-cable-leg-extension",
+    "poliquin-step-up",
+    "spanish-squat"
+  ],
+  "steps": [
+    "Set the backrest so your knees line up with the machine's turning point, and the pad just above your feet.",
+    "Hold the handles and sit all the way back.",
+    "Straighten your knees until your legs are straight.",
+    "Pause and lower slowly."
+  ],
+  "comment": "Isolates the front of the thighs, including the part that squats hardly reach. If your knees complain, use lighter weight and slow reps, or skip the last bit at the bottom."
+}

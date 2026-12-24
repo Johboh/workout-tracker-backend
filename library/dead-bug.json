@@ -1,0 +1,33 @@
+{
+  "id": "dead-bug",
+  "name": "Dead Bug",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hollow-hold",
+    "plank",
+    "kettlebell-plank-pull-through",
+    "dumbbell-dead-bug",
+    "mountain-climbers",
+    "kneeling-plank"
+  ],
+  "steps": [
+    "Start on your back. Point your arms at the ceiling and lift your legs, knees above your hips and bent at right angles.",
+    "Press your lower back into the floor, and keep it there throughout.",
+    "Slowly reach one arm back over your head while you stretch out the opposite leg, both just above the floor.",
+    "Bring them back and do the same with the other arm and leg."
+  ],
+  "comment": "Teaches the stomach to hold the spine still while the arms and legs move. If your lower back lifts, don't reach as far. Breathing out as you stretch out makes it easier to stay flat."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "pin-squat",
+  "name": "Pin Squat",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "squat",
+    "front-squat",
+    "smith-machine-squat",
+    "sumo-squat",
+    "banded-squat",
+    "box-squat"
+  ],
+  "steps": [
+    "Set the pins in the rack to the depth you want to train.",
+    "Squat down with the bar until it rests on them.",
+    "Let the weight settle but keep your back tight.",
+    "Drive up from the stop."
+  ],
+  "comment": "A squat without help from the stretch at the bottom. Good for getting past a sticking point. Set it down gently on both sides at once, or the first centimetres will be crooked."
+}

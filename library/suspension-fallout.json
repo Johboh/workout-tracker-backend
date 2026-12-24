@@ -1,0 +1,35 @@
+{
+  "id": "suspension-fallout",
+  "name": "Suspension Fallout",
+  "aliases": [
+    "TRX Fallout"
+  ],
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques",
+    "Lats"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "kneeling-ab-wheel",
+    "plank",
+    "barbell-rollout",
+    "standing-ab-wheel"
+  ],
+  "steps": [
+    "Hold the handles at hip height, lean forward and form a straight line from head to heels.",
+    "Tuck your pelvis and tighten your stomach.",
+    "Let your arms travel forward and up until you are stretched out.",
+    "Pull your hands down again without bending at the hips."
+  ],
+  "comment": "An ab wheel rollout with adjustable difficulty: the further back you stand, the heavier it gets. Stop if your lower back starts to sag."
+}

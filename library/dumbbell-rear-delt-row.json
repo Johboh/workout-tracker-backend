@@ -1,0 +1,36 @@
+{
+  "id": "dumbbell-rear-delt-row",
+  "name": "Dumbbell Rear Delt Row",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Lower Back",
+    "Lats",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "barbell-rear-delt-row",
+    "machine-rear-delt-row",
+    "face-pull",
+    "cable-rear-delt-row"
+  ],
+  "steps": [
+    "Bend forward until your torso is almost level, or lie on an incline bench, a dumbbell in each hand.",
+    "Turn your palms towards your feet.",
+    "Pull your elbows out and up, in line with your shoulders.",
+    "Pause when the upper arms are level with your back, then lower."
+  ],
+  "comment": "A row for the back of the shoulders, not the lats. The angle between arm and body should be large, near 90 degrees. Pick a weight you can stop at the top."
+}

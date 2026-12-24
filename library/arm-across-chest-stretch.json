@@ -1,0 +1,31 @@
+{
+  "id": "arm-across-chest-stretch",
+  "name": "Arm Across Chest Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Middle Deltoids",
+    "Rear Deltoids"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "overhead-palm-stretch",
+    "wall-prayer-stretch",
+    "upper-back-stretch",
+    "thread-the-needle",
+    "puppy-pose",
+    "triceps-stretch"
+  ],
+  "steps": [
+    "Bring one arm across your body at chest height.",
+    "Hook the other arm around it, just above the elbow.",
+    "Pull it gently towards you with the shoulder low.",
+    "Hold for 20 to 30 seconds and change arms."
+  ],
+  "comment": "Stretches the back and the side of the shoulder. Pull above the elbow, not on it. Turning away from the arm makes the stretch stronger."
+}

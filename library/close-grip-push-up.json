@@ -1,0 +1,36 @@
+{
+  "id": "close-grip-push-up",
+  "name": "Close-Grip Push-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Triceps",
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids",
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "incline-close-grip-push-up",
+    "kneeling-close-grip-push-up",
+    "close-grip-bench-press",
+    "cobra-push-up",
+    "bar-dip",
+    "push-up"
+  ],
+  "steps": [
+    "Place your hands under your chest, about shoulder width or closer.",
+    "Tighten your body from head to heels.",
+    "Lower with your elbows brushing your sides.",
+    "Push up until your arms are straight."
+  ],
+  "comment": "A push-up for the triceps. The hands don't have to form a diamond; that only bothers the wrists. Raise your hands on a bench for an easier start."
+}

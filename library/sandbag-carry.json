@@ -1,0 +1,37 @@
+{
+  "id": "sandbag-carry",
+  "name": "Sandbag Carry",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Lower Back",
+    "Abs",
+    "Trapezius",
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "fields": [
+    "weight",
+    "distanceM"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "farmers-walk",
+    "conans-wheel",
+    "frame-carry",
+    "yoke-carry",
+    "husafell-stone-carry",
+    "suitcase-carry"
+  ],
+  "steps": [
+    "Squat down and get your arms under the bag, then hug it to your chest.",
+    "Stand up with a braced stomach.",
+    "Walk with short, quick steps, the bag high.",
+    "Set it down by bending your knees."
+  ],
+  "comment": "Everyday strength for the back, stomach and arms. A bag that sinks towards your hips makes walking and breathing harder, so stop and pull it up again."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "one-arm-kettlebell-floor-press",
+  "name": "One-Arm Kettlebell Floor Press",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "bench-press",
+    "dumbbell-chest-press",
+    "machine-chest-press",
+    "kettlebell-floor-press",
+    "barbell-floor-press",
+    "dumbbell-floor-press"
+  ],
+  "steps": [
+    "Lie on your back with bent knees and one kettlebell at your chest, upper arm on the floor.",
+    "Put your free arm out to the side for balance.",
+    "Press up until the arm is straight.",
+    "Lower slowly to the floor and pause. Do both sides."
+  ],
+  "comment": "Pressing on one side tries to roll you over, so the stomach works too. Help it into place and back down with both hands."
+}

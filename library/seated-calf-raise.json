@@ -1,0 +1,31 @@
+{
+  "id": "seated-calf-raise",
+  "name": "Seated Calf Raise",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "standing-calf-raise",
+    "leg-press-calf-raise",
+    "smith-machine-calf-raise",
+    "barbell-seated-calf-raise",
+    "barbell-standing-calf-raise",
+    "donkey-calf-raise"
+  ],
+  "steps": [
+    "Sit with the balls of your feet on the platform and the pads over your lower thighs.",
+    "Lift slightly and release the lock.",
+    "Let your heels sink as deep as they go.",
+    "Push up as high as you can and pause."
+  ],
+  "comment": "The bent knees put the load on the deep calf muscle under the big one. Sets of 12 to 20 with a full stretch work better than bouncing with more plates."
+}

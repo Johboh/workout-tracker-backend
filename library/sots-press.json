@@ -1,0 +1,36 @@
+{
+  "id": "sots-press",
+  "name": "Sots Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "bradford-press",
+    "behind-the-neck-press",
+    "snatch-grip-behind-the-neck-press",
+    "overhead-press",
+    "push-press",
+    "dumbbell-shoulder-press"
+  ],
+  "steps": [
+    "Sit in a deep squat with the bar on your upper back and your grip wide.",
+    "Find your balance with your heels on the floor.",
+    "Press up until your arms are locked, still in the squat.",
+    "Lower with control to your upper back."
+  ],
+  "comment": "A strict press from the bottom of a squat, for lifters who need a stronger and more flexible overhead position. Begin with a stick or a light training bar."
+}

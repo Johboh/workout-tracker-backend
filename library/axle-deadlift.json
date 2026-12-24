@@ -1,0 +1,42 @@
+{
+  "id": "axle-deadlift",
+  "name": "Axle Deadlift",
+  "aliases": [
+    "Fat Bar Deadlift"
+  ],
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Forearm Flexors",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Quads",
+    "Hamstrings",
+    "Adductors",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "deadlift",
+    "trap-bar-deadlift-with-high-handles",
+    "trap-bar-deadlift-with-low-handles",
+    "banded-deadlift",
+    "clean-deadlift",
+    "deficit-deadlift"
+  ],
+  "steps": [
+    "Stand over the thick bar with your feet at hip width.",
+    "Grip it with both palms facing you and squeeze as hard as you can.",
+    "Set your back flat, push with your legs and stand up.",
+    "Lower with control, still squeezing."
+  ],
+  "comment": "The thick bar makes this a grip exercise as much as a deadlift. Skip straps and hook grip, since they defeat the purpose, and expect to use much less than on a normal bar."
+}

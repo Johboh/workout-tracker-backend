@@ -1,0 +1,28 @@
+{
+  "id": "wrist-circles",
+  "name": "Wrist Circles",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Forearm Flexors",
+    "Forearm Extensors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "forearm-stretch",
+    "standing-biceps-stretch",
+    "triceps-stretch"
+  ],
+  "steps": [
+    "Lace your fingers together, or make loose fists.",
+    "Roll your wrists slowly in circles.",
+    "Make the circles as large as is comfortable.",
+    "Change direction after about ten."
+  ],
+  "comment": "A few seconds well spent before push-ups, front squats or handstands."
+}

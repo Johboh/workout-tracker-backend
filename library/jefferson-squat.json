@@ -1,0 +1,39 @@
+{
+  "id": "jefferson-squat",
+  "name": "Jefferson Squat",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Lower Back",
+    "Hamstrings",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "smith-machine-squat",
+    "trap-bar-deadlift-with-high-handles",
+    "trap-bar-deadlift-with-low-handles",
+    "hack-squat-machine",
+    "leg-press",
+    "v-squat"
+  ],
+  "steps": [
+    "Stand astride the bar with one foot in front of it and one behind, toes turned out.",
+    "Squat down and grip it with one hand in front of you and one behind.",
+    "Stand up with a straight back until your hips are locked.",
+    "Lower the bar between your legs. Change which foot is in front from set to set."
+  ],
+  "comment": "An old lift that is something between a squat and a deadlift. The load hangs right under you, which is gentle on the back. Work against the turn the grip creates."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "barbell-side-bend",
+  "name": "Barbell Side Bend",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "dumbbell-side-bend",
+    "side-plank",
+    "kettlebell-windmill",
+    "suitcase-carry"
+  ],
+  "steps": [
+    "Stand at hip width with a light bar across your upper back.",
+    "Bend straight to one side, as if you were between two walls.",
+    "Stop when the opposite side of your waist stretches.",
+    "Come back up to the middle and go to the other side."
+  ],
+  "comment": "Trains the sides of the waist. Keep the bar light and the pace calm: the lever is long, and there is nothing to gain from jerking it."
+}

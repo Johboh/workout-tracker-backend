@@ -1,0 +1,35 @@
+{
+  "id": "behind-the-back-barbell-shrug",
+  "name": "Behind-the-Back Barbell Shrug",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors",
+    "Rear Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "barbell-shrug",
+    "dumbbell-shrug",
+    "barbell-kelso-shrug",
+    "dumbbell-kelso-shrug",
+    "cable-shrug",
+    "smith-machine-shrug"
+  ],
+  "steps": [
+    "Stand with your back to a rack where the bar lies at mid-thigh height.",
+    "Take it behind you with your palms facing back and stand up.",
+    "Lift your shoulders as high as they go.",
+    "Lower until the upper back stretches."
+  ],
+  "comment": "With the bar behind you the shoulders stay pulled back, so more of the middle trapezius joins in. The movement is short, and the bar may brush your glutes."
+}

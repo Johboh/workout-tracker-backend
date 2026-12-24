@@ -1,0 +1,33 @@
+{
+  "id": "puppy-pose",
+  "name": "Puppy Pose",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Front Deltoids",
+    "Middle Deltoids",
+    "Lats",
+    "Abs"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "thread-the-needle",
+    "wall-prayer-stretch",
+    "wheel-pose",
+    "camel-pose",
+    "cat-cow",
+    "arm-across-chest-stretch"
+  ],
+  "steps": [
+    "Get on hands and knees.",
+    "Walk your hands forward with your hips still over your knees.",
+    "Lower your chest towards the floor, forehead or chin down.",
+    "Press your palms down and breathe for 30 seconds."
+  ],
+  "comment": "Opens the shoulders and lats and lets the upper back arch. Good after a lot of pressing. Bend the elbows if the shoulders pinch."
+}

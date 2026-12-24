@@ -1,0 +1,36 @@
+{
+  "id": "double-kettlebell-snatch",
+  "name": "Double Kettlebell Snatch",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Trapezius",
+    "Adductors",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "kettlebell-snatch",
+    "kettlebell-clean",
+    "dumbbell-snatch",
+    "one-arm-kettlebell-swing"
+  ],
+  "steps": [
+    "Stand wide enough for both kettlebells to pass between your legs.",
+    "Swing them back with a flat back.",
+    "Snap your hips and let them rise close to your body.",
+    "When they are weightless, punch your hands up through the handles to straight arms.",
+    "Bring them down in front of you and into the next swing."
+  ],
+  "comment": "For those who already master the snatch with one. Everything has to be symmetrical and fast. Start with two light ones, and stop when the hips get slow."
+}

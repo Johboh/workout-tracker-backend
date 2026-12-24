@@ -1,0 +1,35 @@
+{
+  "id": "banded-face-pull",
+  "name": "Banded Face Pull",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Rear Deltoids",
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [
+    "Middle Deltoids",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "face-pull",
+    "reverse-dumbbell-fly",
+    "reverse-machine-fly",
+    "band-pull-apart",
+    "incline-reverse-dumbbell-fly",
+    "lying-reverse-cable-fly"
+  ],
+  "steps": [
+    "Loop a band around a post at face height and hold an end in each hand.",
+    "Step back until it is tight, arms straight.",
+    "Pull towards your face with high elbows, hands ending beside your ears.",
+    "Let your arms out slowly."
+  ],
+  "comment": "A face pull without a cable machine. The band is hardest at the end, just where the back of the shoulders should squeeze. Hold there for a beat."
+}

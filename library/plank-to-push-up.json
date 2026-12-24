@@ -1,0 +1,37 @@
+{
+  "id": "plank-to-push-up",
+  "name": "Plank to Push-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Chest",
+    "Front Deltoids",
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "push-up",
+    "archer-push-up",
+    "decline-push-up",
+    "incline-push-up",
+    "kneeling-push-up",
+    "parallette-push-up"
+  ],
+  "steps": [
+    "Start in a plank on your forearms.",
+    "Put one hand on the floor, then the other, and press up to straight arms.",
+    "Go down to your forearms again, one arm at a time.",
+    "Change the arm that leads."
+  ],
+  "comment": "A plank that keeps moving, for the stomach and the arms. Feet a bit wider help you stop the hips from rocking side to side."
+}

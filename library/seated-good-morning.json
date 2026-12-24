@@ -1,0 +1,35 @@
+{
+  "id": "seated-good-morning",
+  "name": "Seated Good Morning",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "back-extension",
+    "good-morning",
+    "floor-back-extension",
+    "jefferson-curl",
+    "superman-raise",
+    "machine-back-extension"
+  ],
+  "steps": [
+    "Sit at the end of a bench with your feet wide and a light bar on your upper back.",
+    "Brace and lift your chest.",
+    "Tip forward from the hips with a flat back until you feel your lower back working.",
+    "Rise the same way."
+  ],
+  "comment": "Puts the lower back in focus, since the legs can't help. Use far less weight than in the standing version, and stop before your back rounds."
+}

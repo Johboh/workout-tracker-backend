@@ -1,0 +1,41 @@
+{
+  "id": "suitcase-carry",
+  "name": "Suitcase Carry",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Forearm Flexors",
+    "Obliques",
+    "Trapezius",
+    "Glutes",
+    "Abductors"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Middle Deltoids",
+    "Abs",
+    "Lower Back",
+    "Quads"
+  ],
+  "fields": [
+    "weight",
+    "distanceM"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "farmers-walk",
+    "frame-carry",
+    "kettlebell-windmill",
+    "husafell-stone-carry",
+    "side-plank",
+    "yoke-carry"
+  ],
+  "steps": [
+    "Place one kettlebell or dumbbell beside your foot. Bend your hips and knees with a flat back, take hold of it and stand up.",
+    "Make yourself tall, with both shoulders at the same height.",
+    "Walk slowly in a straight line, as if there were an equal weight in the other hand.",
+    "Put it down with a flat back, turn round and carry it back in the other hand."
+  ],
+  "comment": "With the weight on one side only, the opposite side of your waist has to keep you upright. Leaning away from the weight, or letting it rest on your leg, takes that away. Start lighter than what you carry in one hand on a farmer's walk."
+}

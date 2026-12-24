@@ -1,0 +1,35 @@
+{
+  "id": "dumbbell-kelso-shrug",
+  "name": "Dumbbell Kelso Shrug",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors",
+    "Rear Deltoids",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-shrug",
+    "barbell-shrug",
+    "barbell-kelso-shrug",
+    "behind-the-back-barbell-shrug",
+    "cable-shrug",
+    "smith-machine-shrug"
+  ],
+  "steps": [
+    "Rest your chest on a sloping bench, a dumbbell in each hand and your arms hanging.",
+    "Let your shoulder blades spread.",
+    "Pull them back and together with your elbows straight.",
+    "Hold the squeeze, then release slowly."
+  ],
+  "comment": "Trains the middle of the back in a very short range. Think of pinching a pencil between your shoulder blades. It goes well right after a chest supported row."
+}

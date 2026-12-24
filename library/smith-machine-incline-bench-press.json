@@ -1,0 +1,37 @@
+{
+  "id": "smith-machine-incline-bench-press",
+  "name": "Smith Machine Incline Bench Press",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "incline-bench-press",
+    "incline-dumbbell-press",
+    "incline-machine-chest-press",
+    "reverse-grip-bench-press",
+    "decline-push-up",
+    "landmine-press"
+  ],
+  "steps": [
+    "Set a bench to about 30 degrees and place it so the bar lands on your upper chest.",
+    "Grip a little wider than your shoulders and unhook.",
+    "Lower until the bar is just above your chest or touches it.",
+    "Press to straight arms."
+  ],
+  "comment": "For the upper chest and the front of the shoulders. Move the bench a few centimetres at a time until the forearms are vertical at the bottom."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "z-press",
+  "name": "Z Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Middle Deltoids",
+    "Chest",
+    "Triceps",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "overhead-press",
+    "push-press",
+    "dumbbell-shoulder-press",
+    "machine-shoulder-press",
+    "handstand-push-up",
+    "clean-grip-sots-press"
+  ],
+  "steps": [
+    "Sit on the floor inside a rack with your legs straight and slightly apart.",
+    "Take the bar at shoulder height and sit up as tall as you can.",
+    "Press it up and slightly back until your arms are locked.",
+    "Lower to your collarbones without tipping backwards."
+  ],
+  "comment": "A press with nothing to lean on. Any slack in the trunk shows at once. If tight hamstrings round your back, sit on a plate or a folded mat."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "wide-grip-seated-cable-row",
+  "name": "Wide-Grip Seated Cable Row",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Lats",
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "close-grip-seated-cable-row",
+    "seated-machine-row",
+    "one-arm-cable-row",
+    "barbell-row",
+    "t-bar-row"
+  ],
+  "steps": [
+    "Fit a long bar to the row and hold it wider than your shoulders, palms down.",
+    "Sit up straight with slightly bent knees.",
+    "Pull the bar to the lower part of your chest, elbows pointing out.",
+    "Squeeze your shoulder blades together, then let your arms go long again."
+  ],
+  "comment": "The wide grip moves the work up the back, to the area between the shoulder blades and the back of the shoulders. It needs less weight than a narrow row."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "band-external-shoulder-rotation",
+  "name": "Band External Shoulder Rotation",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-external-shoulder-rotation",
+    "dumbbell-horizontal-external-shoulder-rotation",
+    "lying-dumbbell-external-shoulder-rotation",
+    "cuban-press"
+  ],
+  "steps": [
+    "Tie a light band at elbow height and stand side on, with the band in the hand furthest away.",
+    "Hold that elbow against your waist, bent at a right angle.",
+    "Turn the forearm outwards against the band.",
+    "Let it back in slowly."
+  ],
+  "comment": "For the back of the rotator cuff, at home or as a warm-up. A light band is enough. The rest of the arm and the body stay quiet."
+}

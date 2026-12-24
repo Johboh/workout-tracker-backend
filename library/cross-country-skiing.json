@@ -1,0 +1,39 @@
+{
+  "id": "cross-country-skiing",
+  "name": "Cross Country Skiing",
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Lats",
+    "Triceps",
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Abs",
+    "Hamstrings",
+    "Calves",
+    "Rear Deltoids",
+    "Lower Back"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "calories",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "elliptical",
+    "ski-erg",
+    "skating"
+  ],
+  "steps": [
+    "Warm up for a few minutes at an easy pace.",
+    "Lean forward from the ankles with soft knees.",
+    "Push off and glide, using poles and legs in rhythm.",
+    "Stay relaxed in the glide, and shorten your strides uphill."
+  ],
+  "comment": "Trains nearly the entire body with no pounding, and is among the best things you can do for your fitness. Good technique and suitable wax save more energy than strength does."
+}

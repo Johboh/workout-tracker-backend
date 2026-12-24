@@ -1,0 +1,36 @@
+{
+  "id": "assisted-pull-up",
+  "name": "Assisted Pull-Up",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Rear Deltoids",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "suggest": false,
+  "similar": [
+    "pull-up",
+    "lat-pulldown",
+    "assisted-chin-up",
+    "chin-up",
+    "negative-pull-up",
+    "ring-pull-up"
+  ],
+  "steps": [
+    "Pick the help on the stack. The more you add, the easier it gets.",
+    "Take a wide overhand grip and get onto the platform.",
+    "Pull your elbows down towards your ribs until your chin clears the bar.",
+    "Sink back to a full hang."
+  ],
+  "comment": "The most direct road to your first unassisted pull-up. Use as little help as lets you do five or more clean reps, and don't bounce off the platform."
+}

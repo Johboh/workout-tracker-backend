@@ -1,0 +1,35 @@
+{
+  "id": "barbell-glute-bridge",
+  "name": "Barbell Glute Bridge",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quads"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "glute-bridge",
+    "hip-thrust",
+    "banded-glute-bridge",
+    "banded-hip-thrust",
+    "single-leg-hip-thrust",
+    "dumbbell-frog-pump"
+  ],
+  "steps": [
+    "Lie on your back with the padded bar over your hips, knees bent and feet flat.",
+    "Hold the bar in place and tighten your stomach.",
+    "Push through your heels and lift your hips until your body is straight from knees to shoulders.",
+    "Squeeze for a second, then lower until the plates are close to the floor."
+  ],
+  "comment": "A shorter hip thrust that needs no bench. Most people can go heavy here, so use a thick pad. If your hamstrings cramp, move your feet closer."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "hurdle-hops",
+  "name": "Hurdle Hops",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Quads",
+    "Glutes",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Hip flexor"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "broad-jump",
+    "lateral-bound",
+    "lateral-box-jump",
+    "broad-jump-to-box-jump",
+    "sprint-bounding",
+    "jump-rope"
+  ],
+  "steps": [
+    "Set up a row of low hurdles or cones about a metre apart.",
+    "Stand in front of the first with your knees slightly bent.",
+    "Hop over with both feet together.",
+    "Bounce on over the next with as little time on the floor as you can."
+  ],
+  "comment": "Teaches the legs to use the bounce from each landing. Low hurdles and quick feet are better than high ones and long pauses."
+}

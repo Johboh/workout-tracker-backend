@@ -1,0 +1,44 @@
+{
+  "id": "farmers-walk",
+  "name": "Farmer's Walk",
+  "aliases": [
+    "Farmer's Carry"
+  ],
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Forearm Flexors",
+    "Obliques",
+    "Glutes",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Lats",
+    "Quads",
+    "Abs",
+    "Lower Back",
+    "Calves",
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "distanceM"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "frame-carry",
+    "suitcase-carry",
+    "husafell-stone-carry",
+    "yoke-carry",
+    "hand-gripper",
+    "sandbag-carry"
+  ],
+  "steps": [
+    "Stand between two weights, such as dumbbells, kettlebells or farmer's handles. Bend your hips and knees, grip them in the middle and stand up with a flat back.",
+    "Stand tall with your shoulders back and your arms hanging straight.",
+    "Walk with short, quick, even steps and look ahead. Keep breathing.",
+    "At the end, stop completely before you put the weights down with a flat back."
+  ],
+  "comment": "Simple and hard: it trains the grip, the upper back and the whole trunk at once, and gets the heart going. Don't let the weights swing or pull your shoulders forward. If you have to lean, shorten your steps."
+}

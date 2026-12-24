@@ -1,0 +1,36 @@
+{
+  "id": "tuck-jump",
+  "name": "Tuck Jump",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Hip flexor",
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "jump-squat",
+    "star-jump",
+    "box-jump",
+    "broad-jump-to-box-jump",
+    "jump-lunge",
+    "lateral-box-jump"
+  ],
+  "steps": [
+    "Stand at hip width with your arms ready behind you.",
+    "Dip quickly and jump straight up.",
+    "Pull your knees towards your chest in the air.",
+    "Land softly with bent knees and get ready for the next one."
+  ],
+  "comment": "Trains explosive legs and fast hips. Quality counts: stop when the jumps get lower or the landings louder."
+}

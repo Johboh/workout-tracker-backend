@@ -1,0 +1,30 @@
+{
+  "id": "standing-hip-flexor-stretch",
+  "name": "Standing Hip Flexor Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hip flexor"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "bench-hip-flexor-stretch",
+    "kneeling-hip-flexor-stretch",
+    "couch-stretch",
+    "lizard-pose",
+    "front-splits",
+    "worlds-greatest-stretch"
+  ],
+  "steps": [
+    "Put one foot up on a step or box in front of you and keep the back leg straight.",
+    "Tuck your pelvis and squeeze the glute of the back leg.",
+    "Shift your weight forward over the front foot.",
+    "Hold for 30 seconds and change sides."
+  ],
+  "comment": "Stretches the front of the hip without having to get down on the floor. Upright chest, and no arch in the lower back."
+}

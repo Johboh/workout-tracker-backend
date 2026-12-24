@@ -1,0 +1,38 @@
+{
+  "id": "cable-pull-through",
+  "name": "Cable Pull Through",
+  "aliases": [
+    "Pull-Through"
+  ],
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Lower Back",
+    "Hamstrings",
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hip-thrust",
+    "glute-bridge",
+    "barbell-glute-bridge",
+    "hip-thrust-machine",
+    "smith-machine-hip-thrust",
+    "banded-hip-thrust"
+  ],
+  "steps": [
+    "Attach a rope to the low pulley, stand with your back to it and grab the rope between your legs.",
+    "Walk forward a few steps until the cable is tight.",
+    "Push your hips back with a flat back and let your hands go through between your thighs.",
+    "Drive your hips forward and stand tall with squeezed glutes."
+  ],
+  "comment": "Teaches the hip movement of deadlifts and swings with little load on the back. The arms are just ropes. If you get pulled off balance, widen your stance."
+}

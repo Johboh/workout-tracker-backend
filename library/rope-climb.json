@@ -1,0 +1,32 @@
+{
+  "id": "rope-climb",
+  "name": "Rope Climb",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Lats",
+    "Forearm Flexors"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps"
+  ],
+  "fields": [
+    "bodyweight",
+    "distanceM"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "towel-pull-up",
+    "monkey-bars",
+    "arm-over-arm-pull"
+  ],
+  "steps": [
+    "Grab the rope high up and jump, pinching it between your feet.",
+    "Bring your knees up and lock the rope with your feet again.",
+    "Stand up on the lock and move your hands higher.",
+    "Climb down hand under hand, without sliding."
+  ],
+  "comment": "Lats, arms and grip, with help from the legs when the foot lock is good. Practise the lock near the floor first. Save enough strength for the way down."
+}

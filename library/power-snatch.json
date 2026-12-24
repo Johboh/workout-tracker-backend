@@ -1,0 +1,40 @@
+{
+  "id": "power-snatch",
+  "name": "Power Snatch",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors",
+    "Quads"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "block-power-snatch",
+    "hang-power-snatch",
+    "snatch",
+    "snatch-pull",
+    "split-snatch",
+    "muscle-snatch"
+  ],
+  "steps": [
+    "Grip the bar wide and set your back flat, bar over the middle of your feet.",
+    "Lift smoothly to above your knees.",
+    "Extend explosively as the bar meets your hips.",
+    "Pull it over and catch it on straight arms, knees no more than half bent.",
+    "Stand up."
+  ],
+  "comment": "One fast pull from floor to overhead. Easier on mobility than the full snatch but needs the bar to fly higher, so it is done lighter."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "sumo-squat",
+  "name": "Sumo Squat",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes",
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "squat",
+    "front-squat",
+    "smith-machine-squat",
+    "banded-squat",
+    "box-squat",
+    "pause-squat"
+  ],
+  "steps": [
+    "Take the bar on your upper back and stand clearly wider than your shoulders, toes out.",
+    "Push your knees out in line with your toes as you go down.",
+    "Sit down between your legs with your chest up.",
+    "Drive up through your whole foot."
+  ],
+  "comment": "The wide stance gives more to the inner thighs and glutes. Only turn your feet out as far as your knees can follow. If they fall inwards, stand a bit narrower."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "sledgehammer-swing",
+  "name": "Sledgehammer Swing",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Abs",
+    "Lats",
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors",
+    "Front Deltoids",
+    "Glutes"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "medicine-ball-slam",
+    "medicine-ball-rotational-throw",
+    "battle-ropes",
+    "wall-ball"
+  ],
+  "steps": [
+    "Stand facing a big tyre with one hand near the head of the hammer and the other at the end.",
+    "Lift the hammer over one shoulder.",
+    "Let the upper hand slide down as you swing it into the tyre.",
+    "Control the bounce, and swap hands after half the reps."
+  ],
+  "comment": "Hard interval work for the upper body. Bend your hips and knees as you hit, and hold on well: the hammer comes back quickly."
+}

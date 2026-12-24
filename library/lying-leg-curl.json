@@ -1,0 +1,31 @@
+{
+  "id": "lying-leg-curl",
+  "name": "Lying Leg Curl",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "seated-leg-curl",
+    "single-leg-lying-leg-curl",
+    "standing-leg-curl",
+    "single-leg-seated-leg-curl",
+    "nordic-hamstring-curl",
+    "eccentric-nordic-hamstring-curl"
+  ],
+  "steps": [
+    "Lie face down with your knees just off the edge of the bench and the pad above your heels.",
+    "Hold the handles and press your hips into the bench.",
+    "Bend your knees and pull the pad towards your backside.",
+    "Lower slowly until your legs are almost straight."
+  ],
+  "comment": "Isolates the back of the thighs. The hips like to rise when it gets heavy, which robs the hamstrings of work. Cramp is common; point your toes a bit if it happens."
+}

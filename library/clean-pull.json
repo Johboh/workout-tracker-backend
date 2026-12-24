@@ -1,0 +1,39 @@
+{
+  "id": "clean-pull",
+  "name": "Clean Pull",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quads",
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "power-clean",
+    "block-clean-pull",
+    "clean",
+    "clean-deadlift",
+    "muscle-clean",
+    "snatch-pull"
+  ],
+  "steps": [
+    "Set up exactly as for a clean, back flat and arms long.",
+    "Push the bar off the floor smoothly and keep it close.",
+    "Above the knees, speed up and extend hips, knees and ankles completely.",
+    "Shrug at the top with straight arms, then let the bar down."
+  ],
+  "comment": "A clean without the catch, for more pulling strength and power. Around 90 to 110 percent of what you can clean works for most people; heavier than that usually gets slow."
+}

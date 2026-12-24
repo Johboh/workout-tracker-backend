@@ -1,0 +1,34 @@
+{
+  "id": "cable-shoulder-press",
+  "name": "Cable Shoulder Press",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Middle Deltoids",
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-shoulder-press",
+    "machine-shoulder-press",
+    "overhead-press",
+    "handstand-push-up",
+    "seated-dumbbell-shoulder-press",
+    "push-press"
+  ],
+  "steps": [
+    "Set both pulleys low and stand or sit between them with a handle in each hand at shoulder height.",
+    "Point your elbows down and slightly forward, and brace.",
+    "Press up until your arms are straight.",
+    "Lower until your hands are level with your ears."
+  ],
+  "comment": "The cables pull you a little outwards, so the shoulders have to steady the weight. Step slightly in front of the pulleys if the cables rub your arms."
+}

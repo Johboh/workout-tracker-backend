@@ -1,0 +1,34 @@
+{
+  "id": "straight-bar-dip",
+  "name": "Straight Bar Dip",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids",
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "bar-dip",
+    "negative-bar-dip",
+    "ring-dip",
+    "assisted-dip",
+    "bar-muscle-up",
+    "bench-dip"
+  ],
+  "steps": [
+    "Get up over a single bar so it rests at your hips, arms straight, hands at shoulder width.",
+    "Lean forward and let your legs come slightly in front.",
+    "Bend your arms until the bar is at your lower chest.",
+    "Press up to straight arms."
+  ],
+  "comment": "The top part of a bar muscle-up. Balancing over the bar is half the job. The elbows point back, and the body stays close to the bar."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "barbell-prone-incline-curl",
+  "name": "Barbell Prone Incline Curl",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "barbell-preacher-curl",
+    "ez-bar-prone-incline-curl",
+    "dumbbell-preacher-curl",
+    "spider-curl",
+    "cable-preacher-curl",
+    "machine-biceps-curl"
+  ],
+  "steps": [
+    "Lie chest down on a bench set to about 45 degrees with your arms hanging over the front.",
+    "Hold the bar with palms up.",
+    "Curl it towards your forehead while your upper arms stay vertical.",
+    "Lower until your arms are straight."
+  ],
+  "comment": "There is no way to swing in this position, and the load is greatest near the top. Go lighter than standing, and hold the squeeze a moment."
+}

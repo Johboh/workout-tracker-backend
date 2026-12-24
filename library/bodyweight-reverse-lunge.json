@@ -1,0 +1,34 @@
+{
+  "id": "bodyweight-reverse-lunge",
+  "name": "Bodyweight Reverse Lunge",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-reverse-lunge",
+    "bodyweight-lunge",
+    "barbell-lunge",
+    "bodyweight-curtsy-lunge",
+    "step-up",
+    "dumbbell-bulgarian-split-squat"
+  ],
+  "steps": [
+    "Stand with your feet at hip width.",
+    "Step back with one foot and land on the ball of it.",
+    "Bend your knees until the back one is just above the floor.",
+    "Push through the front heel and step forward to standing. Change legs."
+  ],
+  "comment": "Easier to control and kinder to the knees than the forward lunge. A good first choice for beginners. Use the front leg, not the back foot, to rise."
+}

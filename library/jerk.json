@@ -1,0 +1,41 @@
+{
+  "id": "jerk",
+  "name": "Jerk",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids",
+    "Trapezius",
+    "Quads",
+    "Lower Back",
+    "Glutes",
+    "Adductors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "power-jerk",
+    "push-press",
+    "split-jerk",
+    "squat-jerk",
+    "log-press",
+    "circus-dumbbell-press"
+  ],
+  "steps": [
+    "Start with the bar resting on your shoulders, feet at hip width.",
+    "Bend your knees a little and dip straight down.",
+    "Drive up powerfully with your legs so the bar leaves your shoulders.",
+    "Push yourself under it and land with locked arms, in a split or with bent knees.",
+    "Stand up with the bar overhead."
+  ],
+  "comment": "The legs throw the bar and the arms only catch and hold it. If you can feel yourself pressing it out at the end, you need a faster drop, not stronger shoulders."
+}

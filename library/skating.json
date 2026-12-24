@@ -1,0 +1,36 @@
+{
+  "id": "skating",
+  "name": "Skating",
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Abductors",
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "calories",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "elliptical",
+    "cross-country-skiing",
+    "ski-erg"
+  ],
+  "steps": [
+    "Bend your knees and hips and lean your upper body forward.",
+    "Push out to the side with one leg.",
+    "Glide on the other and bring the first leg back under you.",
+    "Push off again on the other side, in a calm rhythm."
+  ],
+  "comment": "Works the hips sideways, which running and cycling don't. Works on ice and on inlines; wear a helmet, and wrist guards on wheels."
+}

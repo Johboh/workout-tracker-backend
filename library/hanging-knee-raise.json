@@ -1,0 +1,35 @@
+{
+  "id": "hanging-knee-raise",
+  "name": "Hanging Knee Raise",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lying-leg-raise",
+    "hanging-leg-raise",
+    "captains-chair-knee-raise",
+    "captains-chair-leg-raise",
+    "jackknife-sit-up",
+    "reverse-crunch"
+  ],
+  "steps": [
+    "Hang from a bar with straight arms and pull your shoulders slightly down from your ears.",
+    "Tilt your pelvis back a little, so your body doesn't start in an arch.",
+    "Raise your knees towards your chest and let your hips roll up at the end.",
+    "Lower your legs slowly and stop any swinging before the next rep."
+  ],
+  "comment": "The step before the hanging leg raise. The last bit, where the hips curl up, is where the stomach works hardest; lifting only the thighs is mostly work for the hips. A small weight between the feet makes it harder."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "lying-neck-extension",
+  "name": "Lying Neck Extension",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lying-neck-curl",
+    "neck-harness-extension",
+    "neck-harness-flexion",
+    "prone-neck-bridge-on-bench",
+    "supine-neck-bridge-on-bench"
+  ],
+  "steps": [
+    "Lie face down on a bench so your head is free beyond the edge, and place a light plate behind it.",
+    "Hold it in place with your hands.",
+    "Raise your head until your neck continues the line of your back.",
+    "Lower slowly towards your chest."
+  ],
+  "comment": "For the back of the neck. Don't throw the head back at the top. A towel under the plate makes it more pleasant."
+}

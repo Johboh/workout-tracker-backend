@@ -1,0 +1,32 @@
+{
+  "id": "reclined-pigeon-stretch",
+  "name": "Reclined Pigeon Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hip flexor",
+    "Abductors",
+    "Glutes"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "pigeon-pose",
+    "it-band-stretch",
+    "walking-leg-cradle",
+    "figure-four-stretch",
+    "lying-knee-hug",
+    "seated-spinal-twist"
+  ],
+  "steps": [
+    "Lie on your back with one leg straight.",
+    "Bend the other knee and take hold of the knee and the ankle.",
+    "Pull the shin towards your chest, level with your shoulders.",
+    "Hold for 30 seconds and change legs."
+  ],
+  "comment": "The pigeon for those whose knees dislike the original. You decide the strength with your arms. The knee itself should feel nothing."
+}

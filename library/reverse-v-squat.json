@@ -1,0 +1,36 @@
+{
+  "id": "reverse-v-squat",
+  "name": "Reverse V Squat",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "smith-machine-squat",
+    "v-squat",
+    "hack-squat-machine",
+    "leg-press",
+    "pendulum-squat",
+    "belt-squat"
+  ],
+  "steps": [
+    "Stand on the platform facing the machine, with the shoulder pads on your shoulders and your chest against the support.",
+    "Set your feet at shoulder width and release the lock.",
+    "Push your hips back and squat down.",
+    "Drive up until your legs are straight."
+  ],
+  "comment": "Facing inwards lets you sit back further, which puts more on glutes and hips than the ordinary direction. The back must stay flat, so stop when your pelvis begins to tuck."
+}

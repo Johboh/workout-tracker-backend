@@ -1,0 +1,37 @@
+{
+  "id": "landmine-one-arm-row",
+  "name": "Landmine One-Arm Row",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Lats",
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "one-arm-cable-row",
+    "dumbbell-row",
+    "smith-machine-one-arm-row",
+    "kettlebell-row",
+    "kroc-row",
+    "meadows-row"
+  ],
+  "steps": [
+    "Fix one end of a bar in a corner or landmine and load the other end.",
+    "Stand beside the bar, lean forward and grip it just behind the plates with the nearest hand.",
+    "Rest your free hand on your knee and flatten your back.",
+    "Pull the bar towards your hip, then lower until your arm is long. Change sides after the set."
+  ],
+  "comment": "A one-arm row on a fixed path, handy when you have run out of dumbbells. Small plates give a longer pull. Don't turn your body to get the bar up."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "arm-over-arm-pull",
+  "name": "Arm-Over-Arm Pull",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Lats",
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "distanceM"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "rope-climb",
+    "monkey-bars",
+    "towel-pull-up",
+    "sled-push",
+    "truck-pull",
+    "sled-pull"
+  ],
+  "steps": [
+    "Sit on the floor with your feet against something solid and hold a rope tied to a sled or other weight.",
+    "Lean forward and take a long grip on the rope.",
+    "Pull it to you with one arm while the other reaches forward for a new grip.",
+    "Go on hand over hand until the weight has reached you."
+  ],
+  "comment": "A strongman event for the back, biceps and grip. Use your body by leaning back a little with each pull. Gloves or tape save your palms."
+}

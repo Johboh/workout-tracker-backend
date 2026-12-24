@@ -1,0 +1,34 @@
+{
+  "id": "dumbbell-dead-bug",
+  "name": "Dumbbell Dead Bug",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Abs"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dead-bug",
+    "hollow-hold",
+    "l-sit-hold",
+    "flutter-kicks",
+    "hollow-body-crunch",
+    "v-sit-hold"
+  ],
+  "steps": [
+    "Lie on your back and hold a dumbbell over your chest with straight arms, hips and knees bent at right angles.",
+    "Flatten your lower back against the floor.",
+    "Lower one heel towards the floor while the dumbbell moves back over your head.",
+    "Return to the start and do the other leg."
+  ],
+  "comment": "The weight makes it harder to keep the ribs down. Your back should stay flat on the floor all the time; if it lifts, make the movement smaller or the dumbbell lighter."
+}

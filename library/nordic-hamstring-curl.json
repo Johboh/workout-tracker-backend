@@ -1,0 +1,34 @@
+{
+  "id": "nordic-hamstring-curl",
+  "name": "Nordic Hamstring Curl",
+  "aliases": [
+    "Nordic Curl"
+  ],
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "eccentric-nordic-hamstring-curl",
+    "lying-leg-curl",
+    "seated-leg-curl",
+    "bodyweight-leg-curl",
+    "stability-ball-leg-curl",
+    "standing-leg-curl"
+  ],
+  "steps": [
+    "Kneel on something soft with your feet locked under a bar or held by a partner.",
+    "Straighten your hips and tighten your stomach.",
+    "Lean forward slowly, only bending at the knees.",
+    "Pull yourself back up with your hamstrings, with help from your hands if needed."
+  ],
+  "comment": "Proven to cut the number of hamstring injuries in football. Very heavy at first: a few reps are plenty. A band around the chest can carry some of your weight."
+}

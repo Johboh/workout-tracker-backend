@@ -1,0 +1,28 @@
+{
+  "id": "cable-internal-shoulder-rotation",
+  "name": "Cable Internal Shoulder Rotation",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "band-internal-shoulder-rotation",
+    "dumbbell-horizontal-internal-shoulder-rotation",
+    "lying-dumbbell-internal-shoulder-rotation"
+  ],
+  "steps": [
+    "Set the pulley to elbow height and stand with the working arm nearest the machine.",
+    "Hold the handle with your elbow bent and tucked to your waist, forearm pointing at the machine.",
+    "Rotate your forearm in across your stomach.",
+    "Let it go back slowly."
+  ],
+  "comment": "For the front part of the rotator cuff. Most people are stronger this way than outwards, but keep it light anyway and do both directions."
+}

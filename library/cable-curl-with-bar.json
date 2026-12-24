@@ -1,0 +1,33 @@
+{
+  "id": "cable-curl-with-bar",
+  "name": "Cable Curl with Bar",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "barbell-curl",
+    "dumbbell-curl",
+    "hammer-curl",
+    "incline-dumbbell-curl",
+    "cable-curl-with-rope",
+    "high-cable-curl"
+  ],
+  "steps": [
+    "Attach a short bar to the low pulley and stand close to the machine.",
+    "Hold it with palms up at about shoulder width, arms straight.",
+    "Curl the bar to your chest while your elbows stay by your sides.",
+    "Lower it slowly."
+  ],
+  "comment": "Unlike free weights the cable pulls just as hard at the top. Take a small step back if the plates touch down between reps."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "medicine-ball-slam",
+  "name": "Medicine Ball Slam",
+  "aliases": [
+    "Ball Slam"
+  ],
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Abs",
+    "Lats",
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids",
+    "Glutes"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "sledgehammer-swing",
+    "medicine-ball-rotational-throw",
+    "wall-ball",
+    "battle-ropes"
+  ],
+  "steps": [
+    "Hold a slam ball and stand at hip width.",
+    "Reach it high over your head, up on your toes.",
+    "Throw it into the floor in front of you as hard as you can, bending as you go.",
+    "Pick it up with bent knees and start again."
+  ],
+  "comment": "A full-power stomach and lat exercise that also raises the pulse. Use a ball that doesn't bounce, or it will come back at your face."
+}

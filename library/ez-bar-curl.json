@@ -1,0 +1,34 @@
+{
+  "id": "ez-bar-curl",
+  "name": "EZ-Bar Curl",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 10,
+  "similar": [
+    "barbell-curl",
+    "cable-curl-with-bar",
+    "dumbbell-curl",
+    "hammer-curl",
+    "incline-dumbbell-curl",
+    "drag-curl"
+  ],
+  "steps": [
+    "Hold the angled bar on its slanted parts, palms up, arms straight.",
+    "Keep your elbows at your sides and your body still.",
+    "Curl the bar to chest height.",
+    "Lower slowly until your arms are straight."
+  ],
+  "comment": "The bent bar turns the hands slightly inwards, which many wrists and elbows prefer over a straight bar. Otherwise the same exercise with the same rule: no swinging."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "sprint-bounding",
+  "name": "Sprint Bounding",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Hip flexor",
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Calves"
+  ],
+  "fields": [
+    "distanceM"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "broad-jump",
+    "broad-jump-to-box-jump",
+    "lateral-box-jump",
+    "hurdle-hops",
+    "lateral-bound",
+    "burpee-broad-jump"
+  ],
+  "steps": [
+    "Jog a few steps, then push off powerfully with one leg.",
+    "Drive the other knee up and forward and float.",
+    "Land on that foot under your body and push off at once.",
+    "Go on with long, springy strides."
+  ],
+  "comment": "Exaggerated running strides that train power for sprinting. Height and length matter more than speed. Do it fresh, on grass or a track, with full rest in between."
+}

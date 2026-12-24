@@ -1,0 +1,36 @@
+{
+  "id": "kneeling-one-arm-lat-pulldown",
+  "name": "Kneeling One-Arm Lat Pulldown",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "lat-pulldown",
+    "one-arm-lat-pulldown",
+    "neutral-grip-lat-pulldown",
+    "reverse-grip-lat-pulldown",
+    "wide-grip-lat-pulldown",
+    "behind-the-neck-lat-pulldown"
+  ],
+  "steps": [
+    "Kneel in front of a high pulley and take a single handle with one hand, arm stretched up.",
+    "Tighten your stomach.",
+    "Pull your elbow down towards your hip, letting your palm turn in.",
+    "Let the arm stretch all the way up again. Finish one side before the other."
+  ],
+  "comment": "A long pull for one side of the lats at a time. Picture putting your elbow in your back pocket. Leaning sideways shortens the work."
+}

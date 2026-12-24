@@ -1,0 +1,35 @@
+{
+  "id": "bench-dip",
+  "name": "Bench Dip",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "ring-dip",
+    "bar-dip",
+    "negative-bar-dip",
+    "straight-bar-dip",
+    "machine-triceps-press",
+    "assisted-dip"
+  ],
+  "steps": [
+    "Sit on the edge of a bench with your hands beside your hips and slide off it, legs out in front of you.",
+    "Bend your elbows straight back and lower your hips close to the bench.",
+    "Stop when your upper arms are about level.",
+    "Push up until your arms are straight."
+  ],
+  "comment": "Triceps training with only a bench. Bend your knees to make it easier, put your feet up to make it harder. Going too deep strains the front of the shoulders."
+}

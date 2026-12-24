@@ -1,0 +1,28 @@
+{
+  "id": "standing-quad-stretch",
+  "name": "Standing Quad Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Quads"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "foam-roll-quads",
+    "kneeling-quad-stretch",
+    "couch-stretch",
+    "heros-pose"
+  ],
+  "steps": [
+    "Stand on one leg, holding on to something if needed.",
+    "Take hold of the other foot behind you.",
+    "Pull the heel towards your backside with your knees close together.",
+    "Push the hip slightly forward and hold for 30 seconds. Change legs."
+  ],
+  "comment": "The well-known stretch for the front of the thigh. The knee should point straight down and not out to the side."
+}

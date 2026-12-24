@@ -1,0 +1,33 @@
+{
+  "id": "barbell-standing-calf-raise",
+  "name": "Barbell Standing Calf Raise",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "standing-calf-raise",
+    "seated-calf-raise",
+    "barbell-seated-calf-raise",
+    "leg-press-calf-raise",
+    "smith-machine-calf-raise",
+    "donkey-calf-raise"
+  ],
+  "steps": [
+    "Rest the bar across your upper back as for a squat. Put the balls of your feet on a low step or a weight plate, with your heels hanging free.",
+    "Stand tall with your knees straight but not locked.",
+    "Let your heels sink below the edge as far as your calves allow.",
+    "Push up onto your toes as high as you can and hold for a second.",
+    "Lower slowly, without bouncing at the bottom."
+  ],
+  "comment": "Trains the calves with straight knees, which puts most of the work on the large outer calf muscle. Full range beats more weight here. Use a rack with safety bars, as balance is the hard part."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "incline-dumbbell-curl",
+  "name": "Incline Dumbbell Curl",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "dumbbell-curl",
+    "hammer-curl",
+    "barbell-curl",
+    "cable-curl-with-bar",
+    "drag-curl",
+    "incline-hammer-curl"
+  ],
+  "steps": [
+    "Sit back on a bench set to about 45 to 60 degrees so your arms hang freely behind you.",
+    "Turn your palms forward.",
+    "Curl up without moving your elbows forward.",
+    "Lower until your arms are straight and stretched."
+  ],
+  "comment": "With the arms behind the body the biceps work from a long stretch, which makes light dumbbells feel heavy. Leave your head and shoulders on the bench."
+}

@@ -1,0 +1,39 @@
+{
+  "id": "snatch-grip-deadlift",
+  "name": "Snatch-Grip Deadlift",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quads",
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "deadlift",
+    "clean-deadlift",
+    "clean-pull",
+    "banded-deadlift",
+    "deficit-deadlift",
+    "pause-deadlift"
+  ],
+  "steps": [
+    "Stand over the bar and take it as wide as in the snatch.",
+    "Get your hips low and your back flat, since the wide grip brings you further down.",
+    "Push with your legs and keep your shoulders over the bar past your knees.",
+    "Stand up straight, then lower the same way."
+  ],
+  "comment": "The wide grip gives a longer lift and more work for the upper back. Straps make sense here. It takes clearly less weight than your ordinary deadlift."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "lying-knee-hug",
+  "name": "Lying Knee Hug",
+  "aliases": [
+    "Knees to Chest"
+  ],
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Lower Back",
+    "Glutes"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "figure-four-stretch",
+    "lying-single-leg-knee-hug",
+    "seated-spinal-twist",
+    "standing-knee-to-chest",
+    "childs-pose",
+    "foam-roll-glutes"
+  ],
+  "steps": [
+    "Lie on your back.",
+    "Pull both knees to your chest and wrap your arms around your shins.",
+    "Relax your shoulders and let your lower back round.",
+    "Breathe calmly for 20 to 30 seconds."
+  ],
+  "comment": "A comfortable end to a workout with squats or deadlifts. Rock gently from side to side if it feels good."
+}

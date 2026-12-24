@@ -1,0 +1,32 @@
+{
+  "id": "cable-glute-kickback",
+  "name": "Cable Glute Kickback",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "machine-glute-kickback",
+    "standing-machine-glute-kickback",
+    "donkey-kick",
+    "fire-hydrants"
+  ],
+  "steps": [
+    "Fasten a cuff around one ankle and connect it to the low pulley. Face the machine and hold on to it.",
+    "Lean forward slightly and bend the standing leg a little.",
+    "Push the working leg straight back with your heel first.",
+    "Pause when the glute is tight and return slowly."
+  ],
+  "comment": "Isolates the glutes on one side at a time. The leg goes back only as far as the hip allows. Beyond that it is your lower back bending."
+}

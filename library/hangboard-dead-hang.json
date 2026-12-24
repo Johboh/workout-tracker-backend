@@ -1,0 +1,34 @@
+{
+  "id": "hangboard-dead-hang",
+  "name": "Hangboard Dead Hang",
+  "aliases": [
+    "Fingerboard Hang"
+  ],
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Forearm Flexors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "bar-hang",
+    "hand-gripper",
+    "towel-dead-hang",
+    "plate-pinch",
+    "one-arm-bar-hang",
+    "farmers-walk"
+  ],
+  "steps": [
+    "Choose holds you can keep for at least ten seconds and grip them with your fingers slightly bent.",
+    "Pull your shoulders down and bend your elbows a touch.",
+    "Take your feet off the ground and hang still.",
+    "Hold for the planned time, then step down."
+  ],
+  "comment": "Finger strength for climbing. Tendons adapt slowly, so warm up well and wait with small edges until you have climbed for a year or two. Stop if a finger hurts."
+}

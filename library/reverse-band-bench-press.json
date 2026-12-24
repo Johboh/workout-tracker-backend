@@ -1,0 +1,36 @@
+{
+  "id": "reverse-band-bench-press",
+  "name": "Reverse Band Bench Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "suggest": false,
+  "similar": [
+    "bench-press",
+    "dumbbell-chest-press",
+    "machine-chest-press",
+    "reverse-grip-bench-press",
+    "pause-bench-press",
+    "pin-bench-press"
+  ],
+  "steps": [
+    "Loop two strong bands over the top of the rack and hang the ends of the bar in them, so they carry part of the weight near your chest.",
+    "Set up as for a normal bench press: shoulder blades back, feet planted, bar over the shoulders.",
+    "Lower the bar to your lower chest. The bands take more of the load the deeper you go.",
+    "Press up hard all the way; the bar gets heavier as the bands go slack."
+  ],
+  "comment": "Lets you handle more weight at the top than you could take off your chest. Check that both bands are the same and hang evenly before you load the bar."
+}

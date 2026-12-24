@@ -1,0 +1,34 @@
+{
+  "id": "dumbbell-upright-row",
+  "name": "Dumbbell Upright Row",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Front Deltoids",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "barbell-upright-row",
+    "cable-upright-row",
+    "smith-machine-upright-row",
+    "high-pull",
+    "kettlebell-sumo-high-pull"
+  ],
+  "steps": [
+    "Stand with the dumbbells against your thighs, palms towards you.",
+    "Pull them up along your body, elbows out to the sides.",
+    "Stop when the elbows are at shoulder height.",
+    "Lower slowly."
+  ],
+  "comment": "Freer for the wrists and shoulders than the bar version, since your hands can find their own path. Lead with the elbows. The dumbbells should always hang below them."
+}

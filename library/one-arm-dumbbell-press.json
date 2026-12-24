@@ -1,0 +1,34 @@
+{
+  "id": "one-arm-dumbbell-press",
+  "name": "One-Arm Dumbbell Press",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "kettlebell-press",
+    "half-kneeling-one-arm-dumbbell-press",
+    "kettlebell-push-press",
+    "seated-kettlebell-press",
+    "circus-dumbbell-press",
+    "one-arm-landmine-press"
+  ],
+  "steps": [
+    "Stand with a dumbbell at one shoulder and your free arm out to the side or on your hip.",
+    "Squeeze your glutes and stomach so you stand straight.",
+    "Press up until your arm is locked by your ear.",
+    "Lower it to your shoulder. Change arms after the set."
+  ],
+  "comment": "Pressing on one side makes the trunk work to keep you upright. A small lean away from the weight is natural, but a big one turns it into a different lift."
+}

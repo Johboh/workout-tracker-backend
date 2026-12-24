@@ -1,0 +1,33 @@
+{
+  "id": "smith-machine-close-grip-bench-press",
+  "name": "Smith Machine Close-Grip Bench Press",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Triceps",
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "close-grip-bench-press",
+    "board-press",
+    "bar-dip",
+    "close-grip-push-up",
+    "jm-press"
+  ],
+  "steps": [
+    "Lie on a flat bench with the bar over your lower chest and grip it at shoulder width.",
+    "Unhook the bar with straight arms.",
+    "Lower with your elbows near your sides.",
+    "Press until your arms are locked."
+  ],
+  "comment": "A safe way to go heavy for the triceps. Narrower than shoulder width gives nothing extra but sore wrists. Set the stops just below chest height."
+}

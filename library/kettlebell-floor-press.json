@@ -1,0 +1,34 @@
+{
+  "id": "kettlebell-floor-press",
+  "name": "Kettlebell Floor Press",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "bench-press",
+    "dumbbell-chest-press",
+    "machine-chest-press",
+    "one-arm-kettlebell-floor-press",
+    "barbell-floor-press",
+    "dumbbell-floor-press"
+  ],
+  "steps": [
+    "Lie on the floor with a kettlebell in each hand, resting on your forearms, elbows on the floor.",
+    "Bend your knees and set your shoulder blades.",
+    "Press up until your arms are straight.",
+    "Lower until your upper arms meet the floor and pause."
+  ],
+  "comment": "A chest press that needs no bench and is mild to the shoulders. Pull each kettlebell in with both hands before you press it, instead of twisting it up with one."
+}

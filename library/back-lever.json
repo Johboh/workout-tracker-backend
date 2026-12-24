@@ -1,0 +1,38 @@
+{
+  "id": "back-lever",
+  "name": "Back Lever",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Chest",
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Lats",
+    "Glutes",
+    "Hamstrings",
+    "Forearm Flexors",
+    "Abs",
+    "Obliques"
+  ],
+  "fields": [
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "front-lever",
+    "skin-the-cat",
+    "tucked-front-lever",
+    "dragon-flag"
+  ],
+  "steps": [
+    "Hang from rings or a bar, tuck your knees and rotate backwards through your arms until you are upside down.",
+    "Lower your body behind you with straight arms, palms facing the floor.",
+    "Tighten glutes and stomach until your body is level, face down.",
+    "Hold, then pull back up the way you came, or let your feet down."
+  ],
+  "comment": "A gymnastic hold that is hard on shoulders, chest and biceps. Work through easier shapes first: tucked, one leg out, legs apart. The elbows need months to get used to it."
+}

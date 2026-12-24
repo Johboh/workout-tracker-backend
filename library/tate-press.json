@@ -1,0 +1,34 @@
+{
+  "id": "tate-press",
+  "name": "Tate Press",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids",
+    "Chest"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-lying-triceps-extension",
+    "jm-press",
+    "barbell-lying-triceps-extension",
+    "barbell-incline-triceps-extension",
+    "decline-ez-bar-triceps-extension",
+    "ez-bar-lying-triceps-extension"
+  ],
+  "steps": [
+    "Lie on a bench and hold the dumbbells over your chest with straight arms, palms towards your feet.",
+    "Let your elbows point out to the sides.",
+    "Bend them and lower the inner ends of the dumbbells to your chest.",
+    "Extend your arms again along the same path."
+  ],
+  "comment": "An unusual triceps exercise that many find easy on the elbows. The upper arms hardly move. It goes well after bench press, with moderate weight and 10 to 15 reps."
+}

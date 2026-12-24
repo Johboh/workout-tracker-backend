@@ -1,0 +1,36 @@
+{
+  "id": "sled-pull",
+  "name": "Sled Pull",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Glutes",
+    "Quads",
+    "Lower Back",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Adductors",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "distanceM"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "sled-push",
+    "truck-pull",
+    "backward-sled-drag",
+    "arm-over-arm-pull"
+  ],
+  "steps": [
+    "Fasten straps or a rope to the sled and hold the ends, facing it or with your back to it.",
+    "Bend your knees and lean away from the sled.",
+    "Walk with short, steady steps, arms straight.",
+    "Keep it moving the entire distance."
+  ],
+  "comment": "Hard on the legs and lungs, yet leaves you with little soreness as nothing is lowered. Backwards works the thighs most, forwards the glutes and calves."
+}

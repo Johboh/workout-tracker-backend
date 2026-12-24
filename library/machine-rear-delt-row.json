@@ -1,0 +1,34 @@
+{
+  "id": "machine-rear-delt-row",
+  "name": "Machine Rear Delt Row",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Rear Deltoids",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-rear-delt-row",
+    "barbell-rear-delt-row",
+    "cable-rear-delt-row",
+    "face-pull"
+  ],
+  "steps": [
+    "Set the seat so the handles are at shoulder height and rest your chest on the pad.",
+    "Take the wide handles, palms down.",
+    "Pull back with your elbows straight out to the sides.",
+    "Squeeze, then let your arms go forward again."
+  ],
+  "comment": "A high, wide row for the back of the shoulders and the upper back. The chest pad stops you from leaning. If the elbows sink, choose less weight."
+}

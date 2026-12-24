@@ -1,0 +1,28 @@
+{
+  "id": "neck-nods",
+  "name": "Neck Nods",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "side-neck-stretch",
+    "neck-circles",
+    "neck-turns",
+    "neck-stretch-with-clasped-hands"
+  ],
+  "steps": [
+    "Sit or stand with a straight back.",
+    "Lower your chin slowly to your chest.",
+    "Lift your head and look up as far as is comfortable.",
+    "Go back and forth slowly."
+  ],
+  "comment": "Simple movement for a stiff neck. Five to ten nods are enough. Avoid throwing the head back."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "overhead-cable-triceps-extension",
+  "name": "Overhead Cable Triceps Extension",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-standing-triceps-extension",
+    "high-pulley-overhead-triceps-extension",
+    "machine-overhead-triceps-extension",
+    "barbell-incline-triceps-extension",
+    "barbell-standing-triceps-extension",
+    "dumbbell-seated-triceps-extension"
+  ],
+  "steps": [
+    "Attach a rope to the pulley, turn your back to the machine and bring your hands behind your head, elbows up.",
+    "Take a step forward and stand with one foot in front.",
+    "Straighten your arms until your hands are above and slightly in front of you.",
+    "Bend slowly until you feel the stretch."
+  ],
+  "comment": "For the long part of the triceps, with even resistance through the whole movement. Hold your ribs down so the pull from behind doesn't bend your lower back."
+}

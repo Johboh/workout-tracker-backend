@@ -1,0 +1,36 @@
+{
+  "id": "assisted-chin-up",
+  "name": "Assisted Chin-Up",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "suggest": false,
+  "similar": [
+    "chin-up",
+    "assisted-pull-up",
+    "pull-up",
+    "lat-pulldown",
+    "negative-chin-up",
+    "close-grip-chin-up"
+  ],
+  "steps": [
+    "Choose how much help you want on the stack: more weight means more help.",
+    "Take a shoulder-wide grip with your palms towards you, and place your knees or feet on the platform.",
+    "Pull until your chin passes the bar.",
+    "Lower until your arms are straight."
+  ],
+  "comment": "A chin-up with part of your weight taken away. Lower the help a little every week or two. The slow way down builds as much strength as the pull."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "y-raise",
+  "name": "Y Raise",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Rotator Cuff",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "cable-y-raise",
+    "i-raise",
+    "t-raise",
+    "w-raise",
+    "wall-slides",
+    "scaption"
+  ],
+  "steps": [
+    "Rest your chest on a sloping bench, light dumbbells hanging, thumbs up.",
+    "Raise your arms diagonally forward to form a Y with your body.",
+    "Stop when they are level with your ears.",
+    "Hold a moment and lower slowly."
+  ],
+  "comment": "Works the lower part of the trapezius and the muscles that steady the shoulder blade. Lift from below the shoulder blades instead of shrugging."
+}

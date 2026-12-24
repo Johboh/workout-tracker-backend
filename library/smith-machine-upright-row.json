@@ -1,0 +1,34 @@
+{
+  "id": "smith-machine-upright-row",
+  "name": "Smith Machine Upright Row",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Front Deltoids",
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "barbell-upright-row",
+    "cable-upright-row",
+    "dumbbell-upright-row",
+    "high-pull",
+    "kettlebell-sumo-high-pull"
+  ],
+  "steps": [
+    "Set the bar at thigh height and take it with an overhand grip at shoulder width or wider.",
+    "Unhook and stand close to the bar.",
+    "Pull up, elbows first, until they reach shoulder height.",
+    "Lower slowly."
+  ],
+  "comment": "Works the side of the shoulders and the upper back in a straight track. Don't let your wrists curl; the forearms should hang under the elbows."
+}

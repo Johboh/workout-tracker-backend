@@ -1,0 +1,37 @@
+{
+  "id": "box-jump",
+  "name": "Box Jump",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Quads",
+    "Glutes",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "suggest": false,
+  "similar": [
+    "lateral-box-jump",
+    "broad-jump-to-box-jump",
+    "jump-squat",
+    "tuck-jump",
+    "jump-lunge",
+    "star-jump"
+  ],
+  "steps": [
+    "Stand a short step from the box, feet at hip width.",
+    "Bend quickly and swing your arms back.",
+    "Jump and land with both whole feet on the box, knees soft.",
+    "Stand up straight, then step down."
+  ],
+  "comment": "Explosive legs with an easy landing. A lower box with a high jump is better than a tall one where you just pull up your knees. Step down instead of jumping to spare your tendons."
+}

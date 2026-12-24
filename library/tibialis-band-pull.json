@@ -1,0 +1,29 @@
+{
+  "id": "tibialis-band-pull",
+  "name": "Tibialis Band Pull",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Tibialis anterior"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "tibialis-raise",
+    "tib-bar-raise",
+    "kettlebell-tibialis-raise",
+    "heel-walk"
+  ],
+  "steps": [
+    "Sit on the floor with one leg straight and a band around the front of the foot, fastened in front of you.",
+    "Let the band pull your toes away from you.",
+    "Pull them back towards your shin.",
+    "Release slowly."
+  ],
+  "comment": "For the muscle along the front of the shin. It helps lift the foot when you walk and run. Go for 15 to 25 slow reps and only move the ankle."
+}

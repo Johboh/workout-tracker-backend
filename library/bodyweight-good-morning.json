@@ -1,0 +1,31 @@
+{
+  "id": "bodyweight-good-morning",
+  "name": "Bodyweight Good Morning",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "toe-touches",
+    "seated-forward-fold",
+    "standing-forward-fold",
+    "standing-hamstring-stretch",
+    "windmill-stretch",
+    "downward-dog"
+  ],
+  "steps": [
+    "Stand at hip width with your hands on your hips.",
+    "Bend your knees very slightly.",
+    "Push your hips back and lean forward with a flat back until your hamstrings stretch.",
+    "Stand up again by bringing the hips forward."
+  ],
+  "comment": "Warms up the back of the thighs and rehearses the deadlift movement. Slow, 10 to 15 times. The bend is in the hips and not in the waist."
+}

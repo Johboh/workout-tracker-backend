@@ -1,0 +1,38 @@
+{
+  "id": "overhead-squat",
+  "name": "Overhead Squat",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Trapezius",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "front-squat",
+    "goblet-squat",
+    "dumbbell-goblet-squat",
+    "zercher-squat",
+    "zombie-squat",
+    "safety-bar-squat"
+  ],
+  "steps": [
+    "Press or snatch the bar overhead with a wide grip, arms locked.",
+    "Turn your toes out slightly and press up against the bar.",
+    "Squat down with the bar above the back of your head the whole way.",
+    "Go as deep as you can hold it steady, then stand."
+  ],
+  "comment": "A test of balance and mobility more than of leg strength. Stiff ankles or shoulders are the usual limits: raise your heels, or practise with a broomstick, until the position feels calm."
+}

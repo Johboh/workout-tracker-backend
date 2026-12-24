@@ -1,0 +1,36 @@
+{
+  "id": "incline-push-up",
+  "name": "Incline Push-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Abs",
+    "Triceps"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "push-up",
+    "archer-push-up",
+    "decline-push-up",
+    "kneeling-push-up",
+    "parallette-push-up",
+    "ring-push-up"
+  ],
+  "steps": [
+    "Place your hands on a bench, table or wall bars, a bit wider than your shoulders.",
+    "Step back until you are in a straight line.",
+    "Bend your arms and bring your chest to the edge.",
+    "Push back up."
+  ],
+  "comment": "The best way to learn push-ups, since you can choose the height that fits. Once you can do 15 good ones, move to something lower. Tight stomach, no hanging hips."
+}

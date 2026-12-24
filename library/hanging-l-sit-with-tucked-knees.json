@@ -1,0 +1,33 @@
+{
+  "id": "hanging-l-sit-with-tucked-knees",
+  "name": "Hanging L-sit with Tucked Knees",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "l-sit-hold",
+    "hanging-l-sit",
+    "v-sit-hold",
+    "l-sit-pull-up"
+  ],
+  "steps": [
+    "Hang from a bar and pull your shoulders down.",
+    "Lift your knees until your thighs are level with the floor.",
+    "Hold, shins hanging straight down.",
+    "Lower slowly."
+  ],
+  "comment": "The easier form of the hanging L-sit. When you reach 30 seconds, stretch one leg out, then both. Try to tilt your pelvis up slightly to involve the stomach more."
+}

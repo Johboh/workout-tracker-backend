@@ -1,0 +1,34 @@
+{
+  "id": "smith-machine-bench-press",
+  "name": "Smith Machine Bench Press",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "machine-chest-press",
+    "bench-press",
+    "dumbbell-chest-press",
+    "smith-machine-reverse-grip-bench-press",
+    "lying-machine-chest-press",
+    "pause-bench-press"
+  ],
+  "steps": [
+    "Slide a flat bench in so the bar meets your lower chest.",
+    "Lie down with your shoulder blades squeezed together and unhook the bar.",
+    "Lower until it touches your chest lightly.",
+    "Press straight up along the rails."
+  ],
+  "comment": "A bench press with built-in balance and hooks you can catch at any time. Do an empty rep to check the bench position, because you can't move the bar sideways later."
+}

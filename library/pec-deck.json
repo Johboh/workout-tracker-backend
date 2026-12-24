@@ -1,0 +1,36 @@
+{
+  "id": "pec-deck",
+  "name": "Pec Deck",
+  "aliases": [
+    "Butterfly Machine"
+  ],
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "machine-chest-fly",
+    "dumbbell-chest-fly",
+    "standing-cable-fly",
+    "cable-incline-chest-fly",
+    "decline-dumbbell-fly",
+    "dumbbell-incline-chest-fly"
+  ],
+  "steps": [
+    "Set the seat so your elbows are at shoulder height, with your forearms against the pads.",
+    "Sit with your back and head against the rest.",
+    "Squeeze the pads together in front of you, pushing with your elbows.",
+    "Open slowly to a mild stretch."
+  ],
+  "comment": "A chest fly where the forearms push instead of the hands, so the grip never matters. Set how far back it starts so your shoulders are comfortable."
+}

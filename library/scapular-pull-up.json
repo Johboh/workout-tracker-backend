@@ -1,0 +1,35 @@
+{
+  "id": "scapular-pull-up",
+  "name": "Scapular Pull-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Trapezius",
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rotator Cuff",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "pull-up",
+    "chin-up",
+    "barbell-shrug",
+    "dumbbell-shrug",
+    "lat-pulldown",
+    "negative-pull-up"
+  ],
+  "steps": [
+    "Hang from the bar with straight arms and relaxed shoulders.",
+    "Pull your shoulder blades towards your back pockets, elbows straight.",
+    "Feel your body rise a few centimetres and hold for a second.",
+    "Sink back into the hang."
+  ],
+  "comment": "The first centimetres of a pull-up on their own. It teaches the shoulder blades to start the pull and is a fine warm-up. If your elbows bend, you have gone too far."
+}

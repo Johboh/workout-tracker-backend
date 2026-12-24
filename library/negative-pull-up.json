@@ -1,0 +1,37 @@
+{
+  "id": "negative-pull-up",
+  "name": "Negative Pull-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Rotator Cuff",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "pull-up",
+    "chin-up",
+    "negative-chin-up",
+    "ring-pull-up",
+    "neutral-grip-pull-up",
+    "chest-to-bar-pull-up"
+  ],
+  "steps": [
+    "Use a box to get up with your chin over the bar, palms facing away.",
+    "Hold still for a second.",
+    "Let yourself down slowly with full control.",
+    "Hang for a moment, then climb up again."
+  ],
+  "comment": "You are stronger on the way down than up, and this uses it to build your pull-up. Resist evenly instead of holding at the top and falling at the end."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "reverse-barbell-curl",
+  "name": "Reverse Barbell Curl",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Biceps",
+    "Forearm Extensors"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "reverse-cable-curl",
+    "reverse-dumbbell-curl",
+    "zottman-preacher-curl",
+    "barbell-wrist-extension",
+    "zottman-curl",
+    "band-finger-extension"
+  ],
+  "steps": [
+    "Hold the bar with palms down, hands at shoulder width.",
+    "Keep your wrists straight and your elbows at your sides.",
+    "Curl up as far as you can without the elbows moving forward.",
+    "Lower slowly."
+  ],
+  "comment": "Turning the palms down moves work from the biceps to the muscles below it and to the forearm. You will need around half to two thirds of your normal curl weight."
+}

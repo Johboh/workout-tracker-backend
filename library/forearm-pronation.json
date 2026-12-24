@@ -1,0 +1,29 @@
+{
+  "id": "forearm-pronation",
+  "name": "Forearm Pronation",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Forearm Extensors",
+    "Forearm Flexors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "forearm-supination",
+    "radial-deviation",
+    "ulnar-deviation"
+  ],
+  "steps": [
+    "Set the pulley to elbow height, stand beside it and hold a strap or short handle with your elbow bent at your side.",
+    "Start with your palm turned up.",
+    "Turn your forearm so the palm faces down, against the pull of the cable.",
+    "Let it rotate back slowly."
+  ],
+  "comment": "Trains the muscles that turn the palm down, important in arm wrestling, racket sports and throwing. Let the cable wrap around your hand so it really tries to turn it."
+}

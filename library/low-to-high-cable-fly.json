@@ -1,0 +1,33 @@
+{
+  "id": "low-to-high-cable-fly",
+  "name": "Low-to-High Cable Fly",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "standing-cable-fly",
+    "high-to-low-cable-fly",
+    "dumbbell-chest-fly",
+    "machine-chest-fly",
+    "pec-deck",
+    "cable-incline-chest-fly"
+  ],
+  "steps": [
+    "Set both pulleys at the bottom and stand between them with a handle in each hand.",
+    "Take a step forward, arms low and out to the sides, palms forward.",
+    "Bring your hands up and together in front of your upper chest.",
+    "Lower along the same arc."
+  ],
+  "comment": "The upward path targets the upper part of the chest. Lead with the inside of your elbows. Shrugging up with the shoulders takes work away from the chest."
+}

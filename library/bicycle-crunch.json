@@ -1,0 +1,35 @@
+{
+  "id": "bicycle-crunch",
+  "name": "Bicycle Crunch",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Hip flexor",
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "oblique-crunch",
+    "cross-body-crunch",
+    "oblique-sit-up",
+    "side-jackknife",
+    "heel-touches",
+    "lying-windshield-wiper"
+  ],
+  "steps": [
+    "Lie down with your legs lifted and your fingertips by your ears.",
+    "Lift your shoulders off the floor.",
+    "Bring one knee in while you turn the opposite shoulder towards it, the other leg straight.",
+    "Switch sides in a steady rhythm."
+  ],
+  "comment": "One of the better floor exercises for the sides of the stomach. Rotate the ribs, not just the elbows, and leave the neck alone. Slow gives more than fast."
+}

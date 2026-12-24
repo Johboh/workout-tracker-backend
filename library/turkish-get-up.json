@@ -1,0 +1,38 @@
+{
+  "id": "turkish-get-up",
+  "name": "Turkish Get-Up",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Front Deltoids",
+    "Rear Deltoids",
+    "Middle Deltoids",
+    "Abs",
+    "Obliques",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Lats",
+    "Trapezius",
+    "Hamstrings",
+    "Quads"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "floor-get-up",
+    "kettlebell-windmill"
+  ],
+  "steps": [
+    "Start on your back, a kettlebell pressed up in one hand and the knee on that side bent. Rest the other arm and leg out at an angle.",
+    "Roll up onto the free elbow, then onto the hand.",
+    "Lift your hips and sweep the straight leg back until you kneel on it.",
+    "Raise your torso so you kneel upright, then stand up.",
+    "Go back down through the same positions in reverse."
+  ],
+  "comment": "A slow journey from the floor to standing with a weight overhead. It trains nearly everything, shoulders and trunk most. Learn it with a shoe balanced on your fist, and look at the kettlebell until you kneel."
+}

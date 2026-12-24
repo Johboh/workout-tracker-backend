@@ -1,0 +1,36 @@
+{
+  "id": "wide-grip-lat-pulldown",
+  "name": "Wide-Grip Lat Pulldown",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lat-pulldown",
+    "neutral-grip-lat-pulldown",
+    "reverse-grip-lat-pulldown",
+    "behind-the-neck-lat-pulldown",
+    "pull-up",
+    "close-grip-lat-pulldown"
+  ],
+  "steps": [
+    "Take the bar well outside your shoulders, palms facing away, and sit down with your thighs under the pads.",
+    "Start with straight arms and lift your chest.",
+    "Draw your elbows down towards your sides until the bar is near your collarbones.",
+    "Let the bar rise slowly until your lats are stretched."
+  ],
+  "comment": "The wide grip shortens the path and leaves the biceps with less to do. Wider is not better without limit: a hand's width outside the shoulders is plenty."
+}

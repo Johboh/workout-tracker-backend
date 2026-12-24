@@ -1,0 +1,37 @@
+{
+  "id": "one-arm-pull-up",
+  "name": "One-Arm Pull-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Rotator Cuff",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "pull-up",
+    "chin-up",
+    "negative-pull-up",
+    "ring-pull-up",
+    "neutral-grip-pull-up",
+    "chest-to-bar-pull-up"
+  ],
+  "steps": [
+    "Hang from one arm with the shoulder pulled down and the free hand on your body.",
+    "Tighten your whole body.",
+    "Pull until your chin is above the bar, letting yourself turn a little.",
+    "Lower slowly to a straight arm."
+  ],
+  "comment": "A rare feat of strength that takes years. Get there with weighted pull-ups, slow one-arm lowerings and help from a towel or band. Look after your elbows."
+}

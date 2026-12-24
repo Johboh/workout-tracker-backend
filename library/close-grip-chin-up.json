@@ -1,0 +1,37 @@
+{
+  "id": "close-grip-chin-up",
+  "name": "Close-Grip Chin-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "chin-up",
+    "pull-up",
+    "negative-chin-up",
+    "neutral-grip-pull-up",
+    "lat-pulldown",
+    "negative-pull-up"
+  ],
+  "steps": [
+    "Hang from the bar with your palms facing you and your hands a fist apart.",
+    "Lift your chest and tighten your stomach.",
+    "Pull until your chin clears the bar.",
+    "Lower slowly to a full hang."
+  ],
+  "comment": "A narrow grip that gives the biceps plenty to do. If your wrists protest, move your hands out a few centimetres or use parallel handles."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "reverse-grip-lat-pulldown",
+  "name": "Reverse-Grip Lat Pulldown",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lat-pulldown",
+    "neutral-grip-lat-pulldown",
+    "wide-grip-lat-pulldown",
+    "behind-the-neck-lat-pulldown",
+    "pull-up",
+    "close-grip-lat-pulldown"
+  ],
+  "steps": [
+    "Take the bar at shoulder width with your palms towards you and sit down under the pads.",
+    "Start with straight arms and lifted chest.",
+    "Pull the bar to your upper chest by driving your elbows down.",
+    "Let it up under control."
+  ],
+  "comment": "The underhand grip lets the biceps help more, like in a chin-up. A good way to build up to those. Don't curl the last bit; the elbows should go down, not back."
+}

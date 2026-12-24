@@ -1,0 +1,37 @@
+{
+  "id": "kettlebell-gorilla-row",
+  "name": "Kettlebell Gorilla Row",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Lats",
+    "Trapezius",
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rear Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-gorilla-row",
+    "seated-machine-row",
+    "chest-supported-dumbbell-row",
+    "barbell-row",
+    "t-bar-row",
+    "dumbbell-row"
+  ],
+  "steps": [
+    "Stand wide with two kettlebells between your feet.",
+    "Bend forward with a flat back and grip both handles.",
+    "Row one up to your waist while you press the other into the floor.",
+    "Set it down and pull with the other arm."
+  ],
+  "comment": "A heavy, stable row with constant work for the hips and lower back. Stay low. If your torso turns with each pull, the kettlebells are too heavy."
+}

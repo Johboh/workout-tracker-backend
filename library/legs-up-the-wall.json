@@ -1,0 +1,32 @@
+{
+  "id": "legs-up-the-wall",
+  "name": "Legs Up the Wall",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "seated-forward-fold",
+    "standing-forward-fold",
+    "bodyweight-good-morning",
+    "toe-touches",
+    "standing-hamstring-stretch",
+    "downward-dog"
+  ],
+  "steps": [
+    "Sit sideways close to a wall.",
+    "Swing your legs up as you lie down on your back.",
+    "Rest your legs against the wall, arms out to the sides.",
+    "Stay for one to several minutes and breathe slowly."
+  ],
+  "comment": "A restful way to stretch the hamstrings a bit and let tired legs drain. Move your hips away from the wall if your knees won't straighten."
+}

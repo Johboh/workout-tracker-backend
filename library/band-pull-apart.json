@@ -1,0 +1,34 @@
+{
+  "id": "band-pull-apart",
+  "name": "Band Pull-Apart",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Rear Deltoids",
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "reverse-dumbbell-fly",
+    "reverse-machine-fly",
+    "face-pull",
+    "banded-face-pull",
+    "incline-reverse-dumbbell-fly",
+    "lying-reverse-cable-fly"
+  ],
+  "steps": [
+    "Hold a light band in front of you at shoulder height with straight arms, palms down or up.",
+    "Pull your shoulders down.",
+    "Stretch the band by moving your hands out to the sides until it meets your chest.",
+    "Return slowly."
+  ],
+  "comment": "Wakes up the back of the shoulders and the upper back, good before bench press. Widen the grip to make it easier, narrow it to make it harder."
+}

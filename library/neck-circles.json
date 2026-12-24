@@ -1,0 +1,28 @@
+{
+  "id": "neck-circles",
+  "name": "Neck Circles",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "side-neck-stretch",
+    "neck-nods",
+    "neck-turns",
+    "neck-stretch-with-clasped-hands"
+  ],
+  "steps": [
+    "Sit or stand with relaxed shoulders.",
+    "Let your chin sink to your chest.",
+    "Roll your head slowly to one shoulder and back past the front to the other.",
+    "Continue calmly a few times."
+  ],
+  "comment": "Eases a stiff neck. Half circles along the front are the kindest, especially if you get dizzy looking up. Very slow."
+}

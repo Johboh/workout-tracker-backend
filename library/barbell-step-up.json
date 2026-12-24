@@ -1,0 +1,36 @@
+{
+  "id": "barbell-step-up",
+  "name": "Barbell Step-Up",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "step-up",
+    "cable-step-up",
+    "dumbbell-step-up",
+    "step-down",
+    "bodyweight-reverse-lunge",
+    "box-step-over"
+  ],
+  "steps": [
+    "Stand in front of a sturdy bench or box with the bar on your upper back.",
+    "Put one whole foot on the box.",
+    "Lean forward a little and rise on that leg until it is straight.",
+    "Step down slowly with the other foot first. Finish the reps, then change legs."
+  ],
+  "comment": "Loads one leg at a time without the strain of a heavy squat. Try not to push off from the floor. Start low and light, since balance is harder with a bar."
+}

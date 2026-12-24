@@ -1,0 +1,35 @@
+{
+  "id": "dumbbell-lunge",
+  "name": "Dumbbell Lunge",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Glutes",
+    "Quads"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": true,
+  "similar": [
+    "dumbbell-bulgarian-split-squat",
+    "barbell-lunge",
+    "dumbbell-reverse-lunge",
+    "dumbbell-walking-lunge",
+    "dumbbell-curtsy-lunge",
+    "barbell-bulgarian-split-squat"
+  ],
+  "steps": [
+    "Stand with a dumbbell in each hand at your sides.",
+    "Step forward and plant your whole foot.",
+    "Bend both knees until the rear one hovers just above the floor.",
+    "Push off the front foot to get back up. Alternate legs or do one at a time."
+  ],
+  "comment": "A leg exercise you can do almost anywhere. Keep your feet on two separate tracks, hip width apart. Stepping onto a line makes you wobble."
+}

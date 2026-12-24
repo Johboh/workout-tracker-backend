@@ -1,0 +1,32 @@
+{
+  "id": "cable-front-raise",
+  "name": "Cable Front Raise",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Middle Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-front-raise",
+    "barbell-front-raise",
+    "plate-front-raise",
+    "front-hold",
+    "lu-raise"
+  ],
+  "steps": [
+    "Stand with your back to a low pulley and the cable running beside or between your legs.",
+    "Hold the handle with a nearly straight arm.",
+    "Raise it in front of you to shoulder height.",
+    "Lower slowly until your hand is by your thigh."
+  ],
+  "comment": "Gives the front of the shoulder resistance from the very bottom, where a dumbbell gives none. Stand still and let only the arm move."
+}

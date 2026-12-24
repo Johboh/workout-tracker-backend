@@ -1,0 +1,37 @@
+{
+  "id": "pike-push-up",
+  "name": "Pike Push-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Abs",
+    "Middle Deltoids",
+    "Chest",
+    "Triceps"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "handstand-push-up",
+    "overhead-press",
+    "dumbbell-shoulder-press",
+    "machine-shoulder-press",
+    "push-press",
+    "wall-walk"
+  ],
+  "steps": [
+    "Stand on hands and feet with your hips high so your body is an upside-down V.",
+    "Bend your elbows and bring your head towards the floor in front of your hands.",
+    "Stop just above it.",
+    "Press back up the same way."
+  ],
+  "comment": "An overhead press for those not ready for handstands. Feet on a box make it heavier. Elbows back rather than straight out."
+}

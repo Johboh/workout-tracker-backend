@@ -1,0 +1,37 @@
+{
+  "id": "reverse-dumbbell-fly",
+  "name": "Reverse Dumbbell Fly",
+  "aliases": [
+    "Rear Delt Fly"
+  ],
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Rear Deltoids",
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "reverse-machine-fly",
+    "incline-reverse-dumbbell-fly",
+    "seated-reverse-dumbbell-fly",
+    "face-pull",
+    "reverse-cable-fly",
+    "lying-reverse-cable-fly"
+  ],
+  "steps": [
+    "Hold a light dumbbell in each hand and fold forward at the hips until your upper body is nearly level with the floor. Your knees are soft and your back is flat.",
+    "Let your arms hang below your shoulders with your palms facing each other.",
+    "Spread your arms like wings and lift the weights sideways, keeping the same small bend in your elbows.",
+    "Stop at shoulder level, then lower them slowly."
+  ],
+  "comment": "Reaches the back of the shoulders, which often lags behind the front. Go light: with too much weight it turns into a row. Lying face down on an inclined bench stops you from using your legs and back."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "barbell-kelso-shrug",
+  "name": "Barbell Kelso Shrug",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors",
+    "Rear Deltoids",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "barbell-shrug",
+    "dumbbell-shrug",
+    "dumbbell-kelso-shrug",
+    "behind-the-back-barbell-shrug",
+    "cable-shrug",
+    "smith-machine-shrug"
+  ],
+  "steps": [
+    "Bend forward as for a row, or rest your chest on a sloping bench, with the bar hanging from straight arms.",
+    "Let your shoulder blades slide apart at the bottom.",
+    "Squeeze the shoulder blades together and slightly down, without bending your elbows.",
+    "Hold for a second, then let them slide apart again."
+  ],
+  "comment": "A shrug backwards instead of upwards, for the middle of the upper back. The movement is only a few centimetres long. If your elbows bend, it has turned into a row."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "sumo-deadlift",
+  "name": "Sumo Deadlift",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Quads",
+    "Hamstrings",
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "deadlift",
+    "pause-sumo-deadlift",
+    "banded-deadlift",
+    "clean-deadlift",
+    "deficit-deadlift",
+    "pause-deadlift"
+  ],
+  "steps": [
+    "Stand wide with your toes turned out and your shins close to the bar.",
+    "Grip it with straight arms inside your knees.",
+    "Drop your hips, lift your chest and press your knees out over your toes.",
+    "Push the floor apart until the bar passes your knees, then lock your hips.",
+    "Lower it the same way."
+  ],
+  "comment": "Brings the hips closer to the bar, which gives a more upright back and more work for legs and inner thighs. It breaks from the floor slowly; be patient and it speeds up."
+}

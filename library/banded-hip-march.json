@@ -1,0 +1,27 @@
+{
+  "id": "banded-hip-march",
+  "name": "Banded Hip March",
+  "type": "strength",
+  "equipment": "band",
+  "primary_muscles": [
+    "Hip flexor"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "standing-kettlebell-hip-flexor-raise",
+    "hanging-knee-raise"
+  ],
+  "steps": [
+    "Loop a short band around the middle of both feet and stand tall.",
+    "Hold on to a wall if you need to.",
+    "Lift one knee to hip height against the band, toes up.",
+    "Lower slowly and lift the other."
+  ],
+  "comment": "Strengthens the muscles that raise the thigh, useful for running and kicking. Tighten the glute of the standing leg so you stay upright."
+}

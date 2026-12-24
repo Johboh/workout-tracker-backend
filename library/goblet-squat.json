@@ -1,0 +1,37 @@
+{
+  "id": "goblet-squat",
+  "name": "Goblet Squat",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Lower Back"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "dumbbell-goblet-squat",
+    "air-squat",
+    "kettlebell-front-squat",
+    "front-squat",
+    "landmine-squat",
+    "overhead-squat"
+  ],
+  "steps": [
+    "Hold a kettlebell or the end of a dumbbell with both hands close to your chest, elbows pointing down.",
+    "Stand a bit wider than your hips with your toes turned out slightly.",
+    "Sit down between your heels, letting your knees follow the direction of your toes.",
+    "Go as low as you can with your chest up and your heels on the floor.",
+    "Push the floor away and stand up fully."
+  ],
+  "comment": "A squat that almost corrects itself, as the weight in front helps you stay upright. Good for learning the movement and for higher reps. If the weight drifts away from your chest, your back has to take over."
+}

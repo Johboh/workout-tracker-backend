@@ -1,0 +1,32 @@
+{
+  "id": "bodyweight-triceps-extension",
+  "name": "Bodyweight Triceps Extension",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Triceps",
+    "Abs"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "barbell-lying-triceps-extension",
+    "dumbbell-lying-triceps-extension",
+    "barbell-incline-triceps-extension",
+    "decline-ez-bar-triceps-extension",
+    "ez-bar-lying-triceps-extension",
+    "band-skull-crusher"
+  ],
+  "steps": [
+    "Place your hands on a bar at about hip height, shoulder width apart, and walk back until you are in a slanting plank.",
+    "Bend only your elbows and let your head sink below the bar.",
+    "Stop when you feel the triceps stretch.",
+    "Straighten your arms to push yourself back."
+  ],
+  "comment": "A skull crusher with your body as the weight. The lower the bar, the heavier it is. The stomach has to hold you straight all the way."
+}

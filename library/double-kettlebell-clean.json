@@ -1,0 +1,37 @@
+{
+  "id": "double-kettlebell-clean",
+  "name": "Double Kettlebell Clean",
+  "type": "strength",
+  "equipment": "kettlebell",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Forearm Flexors",
+    "Trapezius",
+    "Adductors",
+    "Obliques"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "kettlebell-clean",
+    "kettlebell-snatch",
+    "kettlebell-swing",
+    "kettlebell-clean-and-press"
+  ],
+  "steps": [
+    "Stand a bit wider than your hips with two kettlebells on the floor in front of you.",
+    "Hinge at the hips, grip them and swing them back between your legs.",
+    "Snap your hips forward and guide them up close to your body.",
+    "Let them land softly against your forearms and chest, fists at your collarbones.",
+    "Drop them back between your legs for the next rep."
+  ],
+  "comment": "Hip power with twice the weight. If they bang against your forearms, you are swinging them out in an arc. Keep your elbows in and move your hands around the handles."
+}

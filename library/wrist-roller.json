@@ -1,0 +1,32 @@
+{
+  "id": "wrist-roller",
+  "name": "Wrist Roller",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Forearm Extensors",
+    "Forearm Flexors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hand-gripper",
+    "barbell-wrist-curl",
+    "barbell-wrist-extension",
+    "reverse-barbell-curl",
+    "barbell-wrist-curl-behind-the-back",
+    "band-finger-extension"
+  ],
+  "steps": [
+    "Hold the stick in front of you with palms down and the weight hanging from the rope. Rest the stick on a rack if your shoulders tire.",
+    "Turn one wrist at a time to roll up the rope.",
+    "Go on until the weight reaches the stick.",
+    "Unroll slowly the same way."
+  ],
+  "comment": "Burns the forearms like few other things. Rolling the other way shifts the work to the opposite side of the forearm. Don't let the rope spin free on the way down."
+}

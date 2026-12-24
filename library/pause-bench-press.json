@@ -1,0 +1,35 @@
+{
+  "id": "pause-bench-press",
+  "name": "Pause Bench Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "bench-press",
+    "dumbbell-chest-press",
+    "machine-chest-press",
+    "pin-bench-press",
+    "bench-press-with-chains",
+    "feet-up-bench-press"
+  ],
+  "steps": [
+    "Set up and unrack as in a normal bench press.",
+    "Lower the bar to your chest under control.",
+    "Let it lie still there for one to three seconds without relaxing.",
+    "Press up on your own signal."
+  ],
+  "comment": "Takes away the bounce, and is how the lift is done in competition. It builds strength right where most people get stuck. Stay as tight during the pause as before it."
+}

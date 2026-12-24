@@ -1,0 +1,37 @@
+{
+  "id": "dumbbell-chest-press",
+  "name": "Dumbbell Chest Press",
+  "aliases": [
+    "Dumbbell Bench Press"
+  ],
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "similar": [
+    "machine-chest-press",
+    "bench-press",
+    "dumbbell-floor-press",
+    "neutral-grip-dumbbell-bench-press",
+    "lying-machine-chest-press",
+    "push-up"
+  ],
+  "steps": [
+    "Sit with the dumbbells on your thighs and roll back onto the bench, bringing them to the sides of your chest.",
+    "Pull your shoulder blades together and plant your feet.",
+    "Press up until your arms are straight over your shoulders.",
+    "Lower until your elbows are just below the bench."
+  ],
+  "comment": "Lets each arm work alone and gives a longer range than the bar. Tilt your hands inwards a little if your shoulders like that better. To finish, bring your knees up and rock back to sitting."
+}

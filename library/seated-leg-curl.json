@@ -1,0 +1,31 @@
+{
+  "id": "seated-leg-curl",
+  "name": "Seated Leg Curl",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lying-leg-curl",
+    "single-leg-seated-leg-curl",
+    "standing-leg-curl",
+    "single-leg-lying-leg-curl",
+    "nordic-hamstring-curl",
+    "eccentric-nordic-hamstring-curl"
+  ],
+  "steps": [
+    "Set the backrest so your knees are at the turning point, the lower pad behind your ankles and the upper one over your thighs.",
+    "Hold the handles and sit back.",
+    "Bend your knees and pull your heels under the seat.",
+    "Let your legs straighten slowly."
+  ],
+  "comment": "Because the hips are bent, the hamstrings start from a long stretch, which seems to be good for growth. Fix the thigh pad tightly so your legs don't lift."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "jm-press",
+  "name": "JM Press",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids",
+    "Chest"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "barbell-lying-triceps-extension",
+    "tate-press",
+    "close-grip-bench-press",
+    "dumbbell-lying-triceps-extension",
+    "barbell-incline-triceps-extension",
+    "decline-ez-bar-triceps-extension"
+  ],
+  "steps": [
+    "Lie on the bench with a grip at shoulder width and the bar over your upper chest.",
+    "Bend your elbows and let the bar come down towards your chin or throat, elbows pointing forward.",
+    "Stop a hand's width above you when your forearms touch your biceps.",
+    "Press back up along the same line."
+  ],
+  "comment": "Half close-grip bench press, half triceps extension. It lets you load the triceps heavier than an extension does. Learn the path with an empty bar and keep the safety bars in."
+}

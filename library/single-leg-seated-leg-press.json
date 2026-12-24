@@ -1,0 +1,35 @@
+{
+  "id": "single-leg-seated-leg-press",
+  "name": "Single-Leg Seated Leg Press",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "leg-press",
+    "single-leg-leg-press",
+    "seated-leg-press",
+    "hack-squat-machine",
+    "vertical-leg-press",
+    "squat"
+  ],
+  "steps": [
+    "Set the seat so your knee is bent to about a right angle with one foot on the plate.",
+    "Hold the handles and sit back.",
+    "Press until the leg is almost straight.",
+    "Come back slowly without letting the stack rest."
+  ],
+  "comment": "A stable way to train one leg at a time, good after an injury or when the legs differ in strength. The knee should point the same way as the toes."
+}

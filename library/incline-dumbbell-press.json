@@ -1,0 +1,37 @@
+{
+  "id": "incline-dumbbell-press",
+  "name": "Incline Dumbbell Press",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "incline-bench-press",
+    "incline-machine-chest-press",
+    "smith-machine-incline-bench-press",
+    "reverse-grip-bench-press",
+    "decline-push-up",
+    "landmine-press"
+  ],
+  "steps": [
+    "Set the backrest to about 30 degrees and lie back with a dumbbell in each hand at the sides of your chest.",
+    "Draw your shoulder blades together and keep both feet planted.",
+    "Press the weights up until your arms are straight above your upper chest.",
+    "Lower them slowly, with your elbows slightly tucked, until you feel a stretch across your chest."
+  ],
+  "comment": "Shifts the work towards the upper chest and the front of the shoulders. The steeper the bench, the more it becomes a shoulder press. To get heavy dumbbells into place, rest them on your thighs and kick them up one at a time."
+}

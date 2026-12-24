@@ -1,0 +1,35 @@
+{
+  "id": "hanging-sit-up",
+  "name": "Hanging Sit-Up",
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "ghd-sit-up",
+    "jackknife-sit-up",
+    "medicine-ball-sit-up-toss",
+    "sit-up",
+    "decline-bench-sit-up",
+    "crunch"
+  ],
+  "steps": [
+    "Hook your knees over a bar or lock your feet in the frame so you hang with your head down.",
+    "Cross your arms on your chest.",
+    "Curl up until your chest is near your thighs.",
+    "Lower yourself slowly."
+  ],
+  "comment": "A sit-up against full gravity. Have someone near you the first time, and come up between sets, since hanging upside down makes many dizzy. Not suitable with high blood pressure."
+}

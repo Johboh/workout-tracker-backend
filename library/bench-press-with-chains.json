@@ -1,0 +1,35 @@
+{
+  "id": "bench-press-with-chains",
+  "name": "Bench Press with Chains",
+  "type": "strength",
+  "equipment": "barbell",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "bar_kg": 20,
+  "similar": [
+    "bench-press",
+    "dumbbell-chest-press",
+    "machine-chest-press",
+    "pause-bench-press",
+    "pin-bench-press",
+    "feet-up-bench-press"
+  ],
+  "steps": [
+    "Hang a chain on each end of the bar, long enough for a few links to rest on the floor at the bottom.",
+    "Set up as for a normal bench press.",
+    "Lower the bar to your chest as the chains pile up on the floor.",
+    "Press hard while the links lift off again."
+  ],
+  "comment": "The bar gets heavier the higher it goes, which suits a strong finish. Log the weight of the bar and plates, and note the chains."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "overhead-palm-stretch",
+  "name": "Overhead Palm Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Front Deltoids",
+    "Middle Deltoids",
+    "Rear Deltoids"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "arm-across-chest-stretch",
+    "wall-prayer-stretch",
+    "thread-the-needle",
+    "puppy-pose",
+    "upper-back-stretch",
+    "shoulder-dislocates"
+  ],
+  "steps": [
+    "Lace your fingers together and turn your palms outwards.",
+    "Stretch your arms over your head with the palms facing the ceiling.",
+    "Push up and let your shoulders follow.",
+    "Breathe for 20 to 30 seconds."
+  ],
+  "comment": "Lengthens forearms, shoulders and sides in one go. Good after a long time at the keyboard. Keep your ribs from popping forward."
+}

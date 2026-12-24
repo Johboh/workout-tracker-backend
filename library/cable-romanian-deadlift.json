@@ -1,0 +1,37 @@
+{
+  "id": "cable-romanian-deadlift",
+  "name": "Cable Romanian Deadlift",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Trapezius",
+    "Forearm Flexors"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "romanian-deadlift",
+    "dumbbell-romanian-deadlift",
+    "smith-machine-romanian-deadlift",
+    "stiff-legged-deadlift",
+    "deadlift",
+    "kettlebell-stiff-legged-deadlift"
+  ],
+  "steps": [
+    "Stand facing a low pulley with a bar or rope in your hands and step back until the cable is tight.",
+    "Bend your knees slightly.",
+    "Push your hips back and let your hands follow towards the pulley, back flat.",
+    "Bring your hips forward and stand upright."
+  ],
+  "comment": "The cable pulls you forward as well as down, so the glutes and hamstrings stay loaded the whole way. Keep your weight over the middle of your feet."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "one-arm-push-up",
+  "name": "One-Arm Push-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Abs",
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "push-up",
+    "archer-push-up",
+    "decline-push-up",
+    "incline-push-up",
+    "kneeling-push-up",
+    "parallette-push-up"
+  ],
+  "steps": [
+    "Set your feet wide and support yourself on one straight arm under your chest, the other hand behind your back.",
+    "Tighten your stomach and glutes.",
+    "Lower with your elbow close to your body.",
+    "Press up without letting your hips twist."
+  ],
+  "comment": "Chest and triceps against the whole body, plus a trunk that must not rotate. Learn it with the hand on a bench. The wider the feet, the easier."
+}

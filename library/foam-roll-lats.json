@@ -1,0 +1,30 @@
+{
+  "id": "foam-roll-lats",
+  "name": "Foam Roll Lats",
+  "type": "mobility",
+  "equipment": "other",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "standing-side-bend",
+    "cat-cow",
+    "childs-pose",
+    "foam-roll-it-band",
+    "foam-roll-upper-back",
+    "it-band-stretch"
+  ],
+  "steps": [
+    "Lie on your side with the roller under your armpit and that arm stretched out.",
+    "Bend the upper leg and use the foot to steer.",
+    "Roll slowly between the armpit and the middle of your ribs.",
+    "Lean slightly forward and back to find tight spots. Change sides after 30 to 60 seconds."
+  ],
+  "comment": "Can make it easier to get the arms straight overhead. Go gently, since the ribs are close by."
+}

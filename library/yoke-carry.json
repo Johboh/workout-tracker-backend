@@ -1,0 +1,42 @@
+{
+  "id": "yoke-carry",
+  "name": "Yoke Carry",
+  "aliases": [
+    "Yoke Walk"
+  ],
+  "type": "strength",
+  "equipment": "other",
+  "primary_muscles": [
+    "Glutes",
+    "Lower Back",
+    "Quads",
+    "Obliques"
+  ],
+  "secondary_muscles": [
+    "Abductors",
+    "Hamstrings",
+    "Abs",
+    "Lats"
+  ],
+  "fields": [
+    "weight",
+    "distanceM"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "farmers-walk",
+    "frame-carry",
+    "husafell-stone-carry",
+    "sandbag-carry",
+    "suitcase-carry",
+    "conans-wheel"
+  ],
+  "steps": [
+    "Get under the bar of the yoke with it across your upper back and your hands on the uprights.",
+    "Fill your stomach with air, tighten and stand up.",
+    "Wait until it stops swinging, then walk with short, quick steps.",
+    "Bend your knees to put it down."
+  ],
+  "comment": "The heaviest thing most people will ever carry. The stomach is what holds you up. Long steps make it sway, and the sway is what stops you."
+}

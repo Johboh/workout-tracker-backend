@@ -1,0 +1,37 @@
+{
+  "id": "flexed-arm-hang",
+  "name": "Flexed Arm Hang",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats",
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearm Flexors",
+    "Rear Deltoids",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "extraWeight",
+    "bodyweight",
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "chin-up",
+    "pull-up",
+    "lat-pulldown",
+    "chest-to-bar-pull-up",
+    "close-grip-chin-up",
+    "negative-chin-up"
+  ],
+  "steps": [
+    "Grip the bar and use a box to get your chin above it.",
+    "Take your feet off and hold yourself there, elbows bent and close.",
+    "Keep your chest near the bar and breathe.",
+    "When you sink, lower yourself slowly to straight arms."
+  ],
+  "comment": "A hold at the top of the pull-up that builds strength for your first one. Time it, and stop when your chin drops below the bar."
+}

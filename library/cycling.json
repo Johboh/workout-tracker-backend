@@ -1,0 +1,38 @@
+{
+  "id": "cycling",
+  "name": "Cycling",
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Hip flexor"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "calories",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "recumbent-bike",
+    "elliptical",
+    "air-bike",
+    "stair-climber",
+    "rowing-machine",
+    "ski-erg"
+  ],
+  "steps": [
+    "Set the saddle so your knee is slightly bent when the pedal is at the bottom.",
+    "Start easily for five to ten minutes.",
+    "Choose a gear that lets you pedal around 80 to 95 turns a minute.",
+    "Ride at your planned effort and roll out calmly at the end."
+  ],
+  "comment": "Cardio that is kind to the knees, indoors or out. Sore knees often come from a saddle that is too low. For long rides, drink and eat before you need to."
+}

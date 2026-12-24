@@ -1,0 +1,35 @@
+{
+  "id": "thread-the-needle",
+  "name": "Thread the Needle",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Front Deltoids",
+    "Middle Deltoids",
+    "Rear Deltoids",
+    "Lats",
+    "Chest",
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "lying-spinal-twist",
+    "wall-prayer-stretch",
+    "puppy-pose",
+    "arm-across-chest-stretch",
+    "overhead-palm-stretch",
+    "camel-pose"
+  ],
+  "steps": [
+    "Get on hands and knees.",
+    "Slide one arm under your body with the palm up until the shoulder and the side of your head rest on the floor.",
+    "Stretch the other arm forward or leave it for support.",
+    "Breathe for 30 seconds and change sides."
+  ],
+  "comment": "Turns the upper back and stretches the back of the shoulder. The hips stay above the knees. A pillow under the head is allowed."
+}

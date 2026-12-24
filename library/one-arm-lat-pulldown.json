@@ -1,0 +1,36 @@
+{
+  "id": "one-arm-lat-pulldown",
+  "name": "One-Arm Lat Pulldown",
+  "type": "strength",
+  "equipment": "cable",
+  "primary_muscles": [
+    "Lats"
+  ],
+  "secondary_muscles": [
+    "Rear Deltoids",
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "lat-pulldown",
+    "kneeling-one-arm-lat-pulldown",
+    "neutral-grip-lat-pulldown",
+    "reverse-grip-lat-pulldown",
+    "wide-grip-lat-pulldown",
+    "behind-the-neck-lat-pulldown"
+  ],
+  "steps": [
+    "Sit at the pulldown with a single handle and your thighs under the pads.",
+    "Stretch one arm straight up with the shoulder loose.",
+    "Pull the elbow down to your side.",
+    "Let it back up until the whole side is stretched."
+  ],
+  "comment": "Lets each side of the lats work alone, with free rotation in the shoulder. Rest the other hand on your thigh and stay square to the machine."
+}

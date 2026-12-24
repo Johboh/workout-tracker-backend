@@ -1,0 +1,32 @@
+{
+  "id": "lying-single-leg-spinal-twist",
+  "name": "Lying Single-Leg Spinal Twist",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Lower Back",
+    "Glutes",
+    "Chest",
+    "Front Deltoids",
+    "Middle Deltoids"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "time"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "lying-spinal-twist",
+    "seated-spinal-twist",
+    "thread-the-needle",
+    "windmill-stretch"
+  ],
+  "steps": [
+    "Lie on your back and pull one knee towards your chest.",
+    "Guide it across your body with the opposite hand.",
+    "Stretch the free arm out and look towards it.",
+    "Hold for 30 seconds and do the other side."
+  ],
+  "comment": "A little deeper for the glute than the version with both knees. Shoulder down is more important than knee down."
+}

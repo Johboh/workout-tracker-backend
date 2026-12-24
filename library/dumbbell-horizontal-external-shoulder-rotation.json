@@ -1,0 +1,29 @@
+{
+  "id": "dumbbell-horizontal-external-shoulder-rotation",
+  "name": "Dumbbell Horizontal External Shoulder Rotation",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Rotator Cuff"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "cable-external-shoulder-rotation",
+    "lying-dumbbell-external-shoulder-rotation",
+    "band-external-shoulder-rotation",
+    "cuban-press"
+  ],
+  "steps": [
+    "Sit beside a bench or table and rest your elbow on it at shoulder height, with the upper arm out to the side.",
+    "Hold a light dumbbell with your forearm pointing forward, level with the floor.",
+    "Rotate your forearm up until it points at the ceiling.",
+    "Lower slowly to level."
+  ],
+  "comment": "Strengthens the rotator cuff in the position used for throwing. One or two kilos can be plenty. The elbow stays on the support and at a right angle."
+}

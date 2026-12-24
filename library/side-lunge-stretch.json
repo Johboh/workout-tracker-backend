@@ -1,0 +1,30 @@
+{
+  "id": "side-lunge-stretch",
+  "name": "Side Lunge Stretch",
+  "type": "mobility",
+  "equipment": null,
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "butterfly-pose",
+    "standing-adductor-stretch",
+    "frog-pose",
+    "groiners",
+    "wide-leg-seated-forward-fold",
+    "yoga-squat"
+  ],
+  "steps": [
+    "Stand very wide.",
+    "Bend one knee and move your weight over to that side.",
+    "Keep the other leg straight until its inner thigh stretches.",
+    "Hold for a while, or go slowly from side to side."
+  ],
+  "comment": "For the inner thighs before skating, football or squats. The bent knee points over the toes. Support your hands on the thigh or the floor."
+}

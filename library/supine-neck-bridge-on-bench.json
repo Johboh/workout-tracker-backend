@@ -1,0 +1,30 @@
+{
+  "id": "supine-neck-bridge-on-bench",
+  "name": "Supine Neck Bridge on Bench",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "reps",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "prone-neck-bridge-on-bench",
+    "lying-neck-curl",
+    "lying-neck-extension",
+    "neck-harness-extension",
+    "neck-harness-flexion"
+  ],
+  "steps": [
+    "Lie with the back of your head on a padded bench, body straight and feet on the floor.",
+    "Lift your hips so your neck and legs hold you.",
+    "Keep your chin slightly tucked and hold.",
+    "Lower your hips slowly."
+  ],
+  "comment": "Strengthens the back of the neck. Begin with a few seconds and with your upper back partly on the bench. Never bounce or roll on the neck, and stop if anything tingles."
+}

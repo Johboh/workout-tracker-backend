@@ -1,0 +1,29 @@
+{
+  "id": "single-leg-leg-extension",
+  "name": "Single-Leg Leg Extension",
+  "type": "strength",
+  "equipment": "machine",
+  "primary_muscles": [
+    "Quads"
+  ],
+  "secondary_muscles": [],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": true,
+  "per_hand": false,
+  "similar": [
+    "leg-extension",
+    "standing-cable-leg-extension",
+    "reverse-nordic-curl",
+    "sissy-squat"
+  ],
+  "steps": [
+    "Sit with your knee in line with the turning point and hook one foot behind the pad.",
+    "Leave the other foot relaxed on the floor or behind the pad.",
+    "Straighten the knee completely.",
+    "Lower slowly. Do the same number with the other leg."
+  ],
+  "comment": "Shows and evens out differences between your thighs. Start with the weaker leg and let it decide the number of reps. Stay seated, without lifting the hip."
+}

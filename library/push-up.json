@@ -1,0 +1,36 @@
+{
+  "id": "push-up",
+  "name": "Push-Up",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Chest",
+    "Front Deltoids"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Abs"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "archer-push-up",
+    "decline-push-up",
+    "incline-push-up",
+    "kneeling-push-up",
+    "parallette-push-up",
+    "ring-push-up"
+  ],
+  "steps": [
+    "Place your hands on the floor slightly wider than your shoulders.",
+    "Tighten stomach and glutes so you are straight from head to heels.",
+    "Lower yourself until your chest nearly brushes the floor, elbows pointing back at an angle.",
+    "Push up until your arms are straight."
+  ],
+  "comment": "The best known exercise for chest and triceps, and it works the stomach as well. Hips that sag or stick up are the common faults. Raise your hands if it is too hard."
+}

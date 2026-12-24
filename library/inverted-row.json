@@ -1,0 +1,37 @@
+{
+  "id": "inverted-row",
+  "name": "Inverted Row",
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Lats",
+    "Trapezius",
+    "Rear Deltoids"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearm Flexors",
+    "Rotator Cuff"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "underhand-inverted-row",
+    "seated-machine-row",
+    "suspension-row",
+    "ring-row",
+    "towel-row"
+  ],
+  "steps": [
+    "Fix a bar in a rack at about hip height, or use rings. Lie underneath and take hold a little wider than your shoulders.",
+    "Straighten your body from heels to head, with only your heels on the floor.",
+    "Pull your chest up to the bar, bringing your shoulder blades together.",
+    "Lower yourself until your arms are straight, still in one line."
+  ],
+  "comment": "A row with your own weight, and a good way towards pull-ups. The lower the bar, the harder it gets; bending the knees makes it easier. Sagging hips are the first sign that the set is over."
+}

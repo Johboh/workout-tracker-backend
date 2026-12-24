@@ -1,0 +1,36 @@
+{
+  "id": "dumbbell-incline-chest-fly",
+  "name": "Dumbbell Incline Chest Fly",
+  "type": "strength",
+  "equipment": "dumbbell",
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Front Deltoids"
+  ],
+  "fields": [
+    "weight",
+    "reps"
+  ],
+  "per_side": false,
+  "per_hand": true,
+  "setup": [
+    "incline"
+  ],
+  "similar": [
+    "dumbbell-chest-fly",
+    "machine-chest-fly",
+    "standing-cable-fly",
+    "pec-deck",
+    "decline-dumbbell-fly",
+    "cable-incline-chest-fly"
+  ],
+  "steps": [
+    "Lie on a bench set to about 30 degrees with the dumbbells above your upper chest, palms facing in.",
+    "Bend your elbows slightly and lock that angle.",
+    "Open your arms until your upper chest is stretched.",
+    "Bring the dumbbells together in the same arc."
+  ],
+  "comment": "Like the flat fly, but for the upper chest. Keep it an arc: when the elbows bend more and more, it has become a press."
+}

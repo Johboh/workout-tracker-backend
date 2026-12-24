@@ -1,0 +1,38 @@
+{
+  "id": "jackknife-sit-up",
+  "name": "Jackknife Sit-Up",
+  "aliases": [
+    "V-Up"
+  ],
+  "type": "strength",
+  "equipment": "bodyweight",
+  "primary_muscles": [
+    "Abs",
+    "Hip flexor"
+  ],
+  "secondary_muscles": [
+    "Obliques"
+  ],
+  "fields": [
+    "reps",
+    "extraWeight",
+    "bodyweight"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "hanging-knee-raise",
+    "lying-leg-raise",
+    "ghd-sit-up",
+    "hanging-sit-up",
+    "reverse-crunch",
+    "sit-up"
+  ],
+  "steps": [
+    "Lie flat with your arms stretched behind your head.",
+    "Lift your straight legs and your upper body at the same time.",
+    "Touch your toes or shins above your hips.",
+    "Lower both slowly until they almost touch the floor."
+  ],
+  "comment": "Hard work for the entire stomach. If your legs won't stay straight, bend them a bit. Speed makes it easier, so take control of the way down."
+}
