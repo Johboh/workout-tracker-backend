@@ -13,6 +13,14 @@ for looking at your training on a bigger screen.
 
 **[See an example](https://workout-tracker-demo.johboh.dev/)** of the web page, with made-up workouts.
 
+## The app
+
+Workouts are logged with the **[Workout Tracker app](https://github.com/Johboh/workout-tracker)** for Android,
+also without a connection; it syncs when it can reach this server.
+[Pictures](https://github.com/Johboh/workout-tracker#readme) ·
+[Download](https://github.com/Johboh/workout-tracker/releases/latest) ·
+[An address for the app](#an-address-for-the-app)
+
 ## No cloud, and no login
 
 The point of this project is to depend on nobody else's servers. Your data stays in a folder on your own
@@ -42,10 +50,22 @@ cp .env.example .env        # set your time zone in it
 docker compose up -d
 ```
 
-- Web page: `http://<your computer>:8080`
-- Address for the app: the same. Without the web page: `http://<your computer>:8000`
+The web page is now at `http://<your computer>:8080`.
 
-The web page's address answers for the backend as well, so one address is enough for both.
+### An address for the app
+
+The app only connects to an address that starts with `https://`, with a certificate that Android trusts, so
+one you signed yourself will not do. Two ways to get one, without opening anything to the internet:
+
+- **[Tailscale](https://tailscale.com/docs/features/tailscale-serve)**, with the phone and the computer in the same
+  network: run `tailscale serve --bg 8080` on the computer. It answers with the address, such as
+  `https://my-computer.tail1234.ts.net`.
+- **A reverse proxy with a domain of your own**, such as [Caddy](https://caddyserver.com/docs/quick-starts/reverse-proxy),
+  that passes everything on to port 8080. The name can point to an address on your home network; the proxy then
+  has to prove that the domain is yours through its DNS records (a DNS challenge).
+
+The web page's address answers for the backend as well, so one address is enough for both. Without the web page,
+use port 8000 instead of 8080.
 
 ### Without the web page
 
