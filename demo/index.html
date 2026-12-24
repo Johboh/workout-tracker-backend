@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workout Tracker, an example</title>
+  <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+  <style>
+    body { font: 16px/1.5 system-ui, sans-serif; max-width: 36rem; margin: 20vh auto; padding: 0 1rem; }
+    @media (prefers-color-scheme: dark) { body { background: #101514; color: #dee4e2; } }
+  </style>
+</head>
+<body>
+  <!-- Shown for a moment on the first visit: starts sw.js, which then answers for this address with page.html. -->
+  <p id="text">Loading the example…</p>
+  <noscript>This example needs JavaScript.</noscript>
+  <script>
+    (async () => {
+      const say = (s) => { document.getElementById("text").textContent = s; };
+      if (!("serviceWorker" in navigator)) {
+        return say("This example needs a browser with service workers. Some browsers turn them off in a private window.");
+      }
+      try {
+        const tries = +(sessionStorage.getItem("tries") || 0);
+        if (tries > 2) {
+          sessionStorage.removeItem("tries");
+          return say("The example did not start. Reload the page to try again.");
+        }
+        await navigator.serviceWorker.register("sw.js");
+        await navigator.serviceWorker.ready;
+        sessionStorage.setItem("tries", tries + 1);
+        location.reload();
+      } catch (e) {
+        say(`The example did not start: ${e.message}`);
+      }
+    })();
+  </script>
+</body>
+</html>
