@@ -2,7 +2,8 @@
   "id": "ski-erg",
   "name": "Ski Erg",
   "aliases": [
-    "Ski Machine"
+    "Ski Machine",
+    "SkiErg"
   ],
   "type": "cardio",
   "equipment": null,
@@ -21,6 +22,8 @@
     "time",
     "distanceKM",
     "calories",
+    "time-per-500",
+    "rpm",
     "heartRate"
   ],
   "per_side": false,
@@ -29,9 +32,9 @@
     "elliptical",
     "cross-country-skiing",
     "rowing-machine",
+    "bike-erg",
     "cycling",
-    "air-bike",
-    "recumbent-bike"
+    "air-bike"
   ],
   "steps": [
     "Stand facing the machine with your feet hip-width apart. Hold the handles a bit above head height with your arms slightly bent.",

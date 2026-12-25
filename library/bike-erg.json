@@ -1,0 +1,42 @@
+{
+  "id": "bike-erg",
+  "name": "Bike Erg",
+  "aliases": [
+    "BikeErg"
+  ],
+  "type": "cardio",
+  "equipment": null,
+  "primary_muscles": [
+    "Quads",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Hip flexor"
+  ],
+  "fields": [
+    "time",
+    "distanceKM",
+    "calories",
+    "rpm",
+    "heartRate"
+  ],
+  "per_side": false,
+  "per_hand": false,
+  "similar": [
+    "cycling",
+    "air-bike",
+    "recumbent-bike",
+    "rowing-machine",
+    "ski-erg",
+    "elliptical"
+  ],
+  "steps": [
+    "Set the saddle so your knee is slightly bent when the pedal is at the bottom, and the handlebar where your back feels good.",
+    "Set the damper. A low setting feels like an easy gear, a high one like a heavy gear.",
+    "Start easily for a few minutes, then pedal evenly at around 80 to 95 turns a minute.",
+    "Finish with a few easy minutes."
+  ],
+  "comment": "A bike with a fan: the harder you pedal, the more it resists, so your legs decide the effort and not a button. The distance is about twice what the same effort gives on a rowing machine."
+}

@@ -5,6 +5,7 @@
 - An uploaded workout with a rowing pace that is not a number is refused, as for the other values: the app
   could not read a history with one in it.
 - How to get the `https://` address the app needs.
+- Pace and strokes per minute for the Ski Erg, and a new exercise: Bike Erg.
 
 ## 0.1.0
 
