@@ -10,7 +10,7 @@ name: workout-tracker
 
 services:
   backend:
-    image: ghcr.io/johboh/workout-tracker-backend:0.1.0
+    image: ghcr.io/johboh/workout-tracker-backend:0.2.0
     build:
       context: .
       dockerfile: backend/Dockerfile
@@ -29,7 +29,7 @@ services:
       OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
 
   web:
-    image: ghcr.io/johboh/workout-tracker-web:0.1.0
+    image: ghcr.io/johboh/workout-tracker-web:0.2.0
     build: web
     restart: unless-stopped
     depends_on:
