@@ -1,19 +1,21 @@
 "use strict";
 /* Import and export of workouts as a CSV file (server: transfer.py). An import is shown before it is
    done: what is new, what is here already, and a decision for each exercise the library does not
-   have. Uses app.js helpers: $, esc, state, isoDay, showMessage, loadData. */
+   have. The logbook of a Concept2 monitor is shown by concept2.js. Uses app.js helpers: $, esc, state,
+   isoDay, showMessage, loadData. */
 
 (() => {
   const n = (count, word) => `${count.toLocaleString("en-GB")} ${word}${count === 1 ? "" : "s"}`;
   const day = new Intl.DateTimeFormat("en-GB", {day: "numeric", month: "short", year: "numeric"});
   const when = new Intl.DateTimeFormat("en-GB", {dateStyle: "medium", timeStyle: "short"});
-  const T = {file: null, name: null, plan: null, names: null, busy: false, chosen: {}};
+  // log: the plan is one for a Concept2 logbook
+  const T = {file: null, name: null, plan: null, log: false, names: null, busy: false, chosen: {}};
 
   async function send(url, body) {
     const res = await fetch(
         url, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body || {})});
     const j = await res.json().catch(() => ({}));
-    if (!res.ok) throw new Error(j.error || `The server answered HTTP ${res.status}.`);
+    if (!res.ok) throw Object.assign(new Error(j.error || `The server answered HTTP ${res.status}.`), {kind: j.kind});
     return j;
   }
 
@@ -64,6 +66,7 @@
 
   function openImport() {
     T.file = T.plan = null;
+    T.log = false;
     $("#import-file").value = "";
     $("#import-plan").innerHTML = "";
     $("#import-do").hidden = true;
@@ -93,7 +96,17 @@
     try {
       T.file = await base64(file);
       T.name = file.name;
-      T.plan = await send("/import/preview", {file: T.file, filename: T.name});
+      const body = {file: T.file, filename: T.name};
+      T.log = false;
+      T.plan = await send("/import/preview", body).catch((e) => {
+        if (e.kind !== "concept2") throw e;
+        T.log = true;
+        return send("/import/concept2/preview", body);
+      });
+      if (T.log) {
+        concept2Import.render($("#import-plan"), T.plan, T.name);
+        return;
+      }
       if (T.plan.unknown.length && !T.names) {
         T.names = (await (await fetch("/exercises")).json()).exercises.map((e) => e.name);
         $("#import-names").innerHTML = T.names.map((x) => `<option value="${esc(x)}"></option>`).join("");
@@ -207,27 +220,51 @@
   }
 
   function updateButton() {
+    if (T.log) {
+      const {label, problem} = concept2Import.result(), b = $("#import-do");
+      b.hidden = !label;
+      b.textContent = label;
+      b.disabled = T.busy || !!problem;
+      setError(problem);
+      return;
+    }
     const count = T.plan.counts.new + (overlapping() ? T.plan.counts.overlap : 0), b = $("#import-do");
     b.hidden = !count;
     b.textContent = `Import ${n(count, "workout")}`;
     b.disabled = T.busy || !decisions();
   }
 
+  // Sends the file with what was chosen, and says what was done.
+  async function runLog() {
+    const {entries} = concept2Import.result();
+    const r = await send("/import/concept2", {file: T.file, filename: T.name, entries});
+    const done = [r.updates && `updated ${n(r.updates, "set")}`, r.workouts && `added ${n(r.workouts, "workout")}`];
+    const text = done.filter(Boolean).join(" and ");
+    return text ? `${text[0].toUpperCase()}${text.slice(1)}. You can undo it under Import.` :
+                  "Left out. You find them under Import if you change your mind.";
+  }
+  async function runFile() {
+    const r =
+        await send("/import", {file: T.file, filename: T.name, exercises: decisions(), overlapping: overlapping()});
+    return `Imported ${n(r.workouts, "workout")} with ${n(r.sets, "set")}. You can undo it under Import.`;
+  }
+
   async function run() {
-    const chosen = decisions();
-    if (T.busy || !T.plan || !chosen) return;
+    if (T.busy || !T.plan || $("#import-do").hidden || (T.log ? concept2Import.result().problem : !decisions())) return;
     setError("");
     setBusy(true, "Importing…");
+    let failed = "";
     try {
-      const r = await send("/import", {file: T.file, filename: T.name, exercises: chosen, overlapping: overlapping()});
+      const message = await (T.log ? runLog() : runFile());
       await changed();
       $("#import-dialog").close();
-      showMessage(`Imported ${n(r.workouts, "workout")} with ${n(r.sets, "set")}. You can undo it under Import.`, true);
+      showMessage(message, true);
     } catch (e) {
-      setError(e.message);
+      failed = e.message;
     } finally {
       setBusy(false);
       if (T.plan) updateButton();
+      if (failed) setError(failed);
     }
   }
 
@@ -240,21 +277,28 @@
 
   // ---------- earlier imports ----------
 
+  let past = new Map();
+  const pastText = (i) => [i.workouts || !i.updates ? n(i.workouts, "workout") : "",
+                           i.updates ? `${n(i.updates, "set")} updated` : ""]
+                              .filter(Boolean)
+                              .join(", ");
+
   async function loadPast() {
     const box = $("#import-past");
     try {
       const {imports} = await (await fetch("/imports")).json();
+      past = new Map(imports.map((i) => [i.id, i]));
       box.innerHTML = imports.length ?
           `<h3>Earlier imports</h3>${
               imports
                   .map(
                       (i) => `<div class="import-row">
-        <div>${esc(when.format(new Date(i.created_at)))} · ${n(i.workouts, "workout")}<div class="muted small">${
+        <div>${esc(when.format(new Date(i.created_at)))} · ${pastText(i)}<div class="muted small">${
                           esc(i.filename || "")}</div></div>
         ${
                           i.undone_at ? `<span class="muted small">Undone</span>` :
-                              i.left  ? `<button type="button" class="btn sm" data-undo="${i.id}" data-left="${
-                                            i.left}" data-all="${i.workouts}">Undo</button>` :
+                              i.left || i.updates_left ?
+                                        `<button type="button" class="btn sm" data-undo="${i.id}">Undo</button>` :
                                         ""}
       </div>`).join("")}` :
           "";
@@ -264,18 +308,26 @@
   }
 
   async function undo(b) {
-    const left = +b.dataset.left, kept = +b.dataset.all - left;
-    if (!confirm(`Delete the ${n(left, "workout")} of this import?${
-            kept ? ` ${n(kept, "workout")} you have edited or deleted since ${kept === 1 ? "is" : "are"} left alone.` :
-                   ""} You can import the file again.`))
-      return;
+    const i = past.get(+b.dataset.undo), kept = i.workouts - i.left, keptSets = (i.updates || 0) - i.updates_left;
+    const ask = [
+      i.left && `Delete the ${n(i.left, "workout")} of this import?`,
+      i.updates_left && `Give ${n(i.updates_left, "set")} the old values back?`,
+      kept && `${n(kept, "workout")} you have edited or deleted since ${kept === 1 ? "is" : "are"} left alone.`,
+      keptSets && `${n(keptSets, "set")} with other values by now ${keptSets === 1 ? "is" : "are"} left alone.`,
+      "You can import the file again.",
+    ];
+    if (!confirm(ask.filter(Boolean).join(" "))) return;
     b.disabled = true;
     setError("");
     try {
       const r = await send(`/imports/${b.dataset.undo}/undo`);
       await changed();
       $("#import-dialog").close();
-      showMessage(`Undone: ${n(r.workouts, "workout")} deleted.`, true);
+      const done = [
+        r.workouts || !r.updates ? `${n(r.workouts, "workout")} deleted` : "",
+        r.updates ? `${n(r.updates, "set")} as before` : ""
+      ];
+      showMessage(`Undone: ${done.filter(Boolean).join(", ")}.`, true);
     } catch (e) {
       setError(e.message);
       b.disabled = false;
@@ -297,6 +349,11 @@
     run();
   });
   $("#import-plan").addEventListener("input", (e) => {
+    if (T.log) {
+      concept2Import.changed(e.target);
+      updateButton();
+      return;
+    }
     if (e.target.id === "import-overlap") renderUnknown();
     if (e.target.matches(".import-as select")) {
       const other = e.target.nextElementSibling;

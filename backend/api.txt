@@ -204,7 +204,7 @@ App endpoints
     DELETE /templates/{id}         mark deleted (a tombstone, seen by since_rev)
     A template also has last_done (when a workout last updated it) and can_undo.
     GET    /workouts               logged workouts, newest first (start_date, end_date,
-                                   source=app|import, limit); total: how many there are
+                                   source=app|import|concept2, limit); total: how many there are
     GET    /workouts/latest        the latest workout summed up, e.g. for a voice announcement:
                                    {"found", "today" (it started today, local time), "date",
                                    "start_iso", "end_iso", "ended_minutes_ago", "name", "source",
@@ -248,7 +248,8 @@ App endpoints
                                    carry-over it caused, if the template has not changed since)
     GET    /exercises/history      ?name=<exact name>&limit=3: latest sessions of an exercise
     GET    /bodyweight             the latest logged body weight
-    Workouts saved by the app are marked source "app", imported ones "import";
+    Workouts saved by the app are marked source "app", imported ones "import", or "concept2" when they
+    are from a monitor's logbook;
     all appear in /data, /stats, the page and the chat alike.
 
 Import and export (move workouts between apps; the web page and the app offer both)
@@ -271,13 +272,33 @@ Import and export (move workouts between apps; the web page and the app offer bo
                                    "overlapping": true | false (default). A decision: {"to": "<exact
                                    library name>"} | {"create": true} | {"skip": true}. All or nothing:
                                    {"id", "workouts", "sets", "skipped_sets", "created_exercises", ...}
-    GET    /imports                imports done, newest first; "left": what an undo would delete
+    GET    /imports                imports done, newest first; "left": the workouts an undo would delete,
+                                   "updates_left": the sets it would give their old values
     POST   /imports/{id}/undo      deletes that import's workouts, and the exercises it created that
-                                   nothing uses: {"undone": true, "workouts", "kept", "removed_exercises"}
+                                   nothing uses, and gives the sets it updated their values back:
+                                   {"undone": true, "workouts", "kept", "updates", "updates_kept",
+                                   "removed_exercises"}. What was edited since stays.
     A workout is known by its start time: one that is here is never changed ("same" sets or
     "different" ones). overlap: a new start time, but at the same time as a workout here, so possibly
     the same one from another app. unreadable: a workout with a line that cannot be read is left out
     whole. matched: names that differ from the library's only in spelling.
+
+Concept2 logbook (the web page offers it): LogBook.csv, which the Concept2 Utility makes from the USB
+stick of a monitor on a RowErg, SkiErg or BikeErg. /import/preview answers 422 with "kind": "concept2" for it.
+    POST   /import/concept2/preview   body {"file": "<the file in base64>", "filename": "..."}: what each
+                                   entry is; changes nothing. {"entries", "from", "to", "counts": {"same",
+                                   "update", "ask", "earlier", "unreadable"}, "machines": [names], "rows":
+                                   [{"key", "status", "before", "ended", "start" (epoch ms), "sec",
+                                   "metres", "pace", "rpm", "heart_rate", "workouts" (that day), "set": id |
+                                   null, "sets": [{"id", "start", "workout", "exercise", "metres", "time",
+                                   "changes": {field: [before, after]}}]}], "unreadable": [...]}
+    POST   /import/concept2        the same body, with "entries": {key: choice}. A choice: {"set": id}
+                                   (update that set) | {"new": "<one of machines>", "start"?: epoch ms} |
+                                   {"skip": true}. All or nothing: {"id", "workouts", "updates",
+                                   "left_out", ...}. 409: the workouts have changed since the preview.
+    same: here already (not in rows). update: a set of that day is this entry. ask: say what it is; the
+    file does not tell the machine. earlier: imported before and deleted since, or left out before
+    ("before" says which). Entries that get no choice are the same the next time.
     An undo keeps the workouts edited since.
 
 Body figures (SVG: front and back side by side, viewBox 1448 x 1448; theme=light|dark)

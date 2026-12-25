@@ -22,6 +22,7 @@ import analytics
 import appsync
 import body
 import chat
+import concept2
 import exercise_edits
 import exercise_library
 import latest
@@ -98,7 +99,7 @@ def init_db():
                 end         INTEGER,
                 hash        TEXT NOT NULL,        -- of all its sets, to detect changes
                 updated_at  TEXT NOT NULL,
-                source      TEXT NOT NULL,        -- "app" or "import"
+                source      TEXT NOT NULL,        -- "app", "import" or "concept2"
                 client_id   TEXT NOT NULL UNIQUE, -- the id to edit and delete it by, made by the app or the import
                 template_id TEXT,                 -- the template it was started from
                 swaps       TEXT,                 -- JSON [{from, to, keep}]: exercises swapped in it
@@ -152,6 +153,7 @@ with closing(db()) as c, c:
     exercise_library.init(c)
 exercise_edits.init(db, lambda key: exercise(key))
 transfer.init(db)
+concept2.init(db)
 app.include_router(exercise_edits.router)  # before main's /exercises/{key}
 app.include_router(latest.router)  # before appsync's /workouts/{key}
 app.include_router(appsync.router)
@@ -160,6 +162,7 @@ app.include_router(lucky.router)
 app.include_router(videos.router)
 app.include_router(releases.router)
 app.include_router(transfer.router)
+app.include_router(concept2.router)
 app.include_router(chat.router)
 os.makedirs(MEDIA_DIR, exist_ok=True)
 app.mount("/media", StaticFiles(directory=MEDIA_DIR), name="media")

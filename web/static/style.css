@@ -370,6 +370,11 @@ a.btn.off { opacity: .5; cursor: default; }
 .import-ex .small, .import-row .small { margin: 0; }
 .import-as { display: flex; flex-direction: column; gap: 6px; flex: 1 1 240px; min-width: 0; }
 .import-as select, .import-as input { font: inherit; font-size: 14px; width: 100%; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text-primary); }
+.import-ex .c2-details > .small { margin-top: 4px; }
+.c2-start, .c2-all { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.c2-all { font-size: 14px; }
+.c2-all select { font: inherit; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text-primary); }
+#c2-rows, #c2-rows details[open] { display: flex; flex-direction: column; gap: 10px; }
 
 /* ---------- body figures ---------- */
 :root { --fig-strong: #008f84; --fig-light: #8fd6cf; --fig-cardio-strong: #257de0; --fig-cardio-light: #a8cdf6; }

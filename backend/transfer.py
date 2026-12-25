@@ -82,6 +82,13 @@ def init(db):
             exercises  TEXT NOT NULL,         -- JSON: ids of the exercises it created
             undone_at  TEXT
         )""")
+        conn.execute("""CREATE TABLE IF NOT EXISTS import_changes (  -- sets of other workouts an import updated
+            import_id INTEGER NOT NULL,
+            client_id TEXT NOT NULL,          -- the workout
+            idx       INTEGER NOT NULL,       -- the set in it
+            changes   TEXT NOT NULL,          -- JSON {field: [before, after]}
+            PRIMARY KEY (import_id, client_id, idx)
+        )""")
 
 
 # ---------- export ----------
@@ -138,7 +145,16 @@ ANY = object()  # any workout name
 
 
 class Unreadable(Exception):
-    """The file as a whole cannot be read."""
+    """The file as a whole cannot be read. more: what else the answer says."""
+
+    def __init__(self, text, **more):
+        super().__init__(text)
+        self.more = more
+
+
+def is_concept2(text):
+    """If it is the logbook of a Concept2 monitor, which concept2.py reads."""
+    return text.lstrip()[:8].lower() == "concept2"
 
 
 def _text(raw):
@@ -198,9 +214,9 @@ class File:
     .unreadable [{"line", "message"}] and .left_out, the number of workouts left out for them."""
 
     def __init__(self, raw):
-        if len(raw) > MAX_BYTES:
-            raise Unreadable(f"The file is too large (more than {MAX_BYTES // 1_000_000} MB).")
         text = _text(raw)
+        if is_concept2(text):
+            raise Unreadable("This is the logbook of a Concept2 monitor. Import it on the web page.", kind="concept2")
         head = text.split("\n", 1)[0]
         sep = max(",;\t", key=head.count)
         self.workouts, self.first_line, self.unreadable, self.notes = {}, {}, [], []
@@ -487,14 +503,19 @@ class Upload(BaseModel):
     file: str  # the file's bytes, in base64
     filename: Optional[str] = None
 
-    def read(self):
+    def raw(self):
         try:
             raw = base64.b64decode(self.file, validate=True)
         except (binascii.Error, ValueError):
             raise Unreadable("The file did not arrive whole. Try again.")
         if not raw.strip():
             raise Unreadable("The file is empty.")
-        return File(raw)
+        if len(raw) > MAX_BYTES:
+            raise Unreadable(f"The file is too large (more than {MAX_BYTES // 1_000_000} MB).")
+        return raw
+
+    def read(self):
+        return File(self.raw())
 
 
 @router.post("/import/preview")
@@ -503,7 +524,7 @@ def import_preview(req: Upload):
     try:
         file = req.read()
     except Unreadable as e:
-        return error(422, str(e))
+        return error(422, str(e), **e.more)
     with closing(_db()) as conn:
         plan = Plan(conn, file)
     unknown = []
@@ -558,6 +579,35 @@ def import_preview(req: Upload):
 # ---------- importing ----------
 
 
+def add_import(conn, filename, stamp, summary, exercises=()):
+    """Notes an import, so that it can be undone. Returns its id."""
+    return conn.execute(
+        "INSERT INTO imports (name, created_at, summary, exercises) VALUES (?, ?, ?, ?)",
+        (
+            (filename or "")[:200] or None,
+            stamp,
+            json.dumps(summary, ensure_ascii=False),
+            json.dumps(list(exercises)),
+        ),
+    ).lastrowid
+
+
+def add_workout(conn, iid, stamp, start, entries, source=SOURCE):
+    """Writes a new workout of an import. Returns its client_id."""
+    h = hashlib.sha256(json.dumps(entries, sort_keys=True).encode()).hexdigest()
+    client_id = str(uuid.uuid4())
+    conn.execute(
+        "INSERT INTO workouts (start, name, end, hash, updated_at, source, client_id, import_id) "
+        "VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+        (start, entries[0]["workout"], entries[0]["end"], h, stamp, source, client_id, iid),
+    )
+    conn.executemany(
+        "INSERT INTO sets (workout_start, idx, data) VALUES (?, ?, ?)",
+        [(start, i, json.dumps(e, ensure_ascii=False)) for i, e in enumerate(entries)],
+    )
+    return client_id
+
+
 def _creatable(library, name):
     return _fold(name) not in library.names and len(name) <= exercise_edits.NAME_MAX
 
@@ -573,7 +623,7 @@ def import_file(req: Import):
     try:
         file = req.read()
     except Unreadable as e:
-        return error(422, str(e))
+        return error(422, str(e), **e.more)
     with closing(_db()) as conn, conn:
         conn.execute("BEGIN IMMEDIATE")  # nothing changes between looking and writing
         plan = Plan(conn, file)
@@ -624,34 +674,54 @@ def import_file(req: Import):
             "unreadable": file.left_out,
             "overlap_left_out": 0 if req.overlapping else len(plan.overlap),
         }
-        iid = conn.execute(
-            "INSERT INTO imports (name, created_at, summary, exercises) VALUES (?, ?, ?, ?)",
-            ((req.filename or "")[:200] or None, stamp, json.dumps(summary, ensure_ascii=False), json.dumps(created)),
-        ).lastrowid
+        iid = add_import(conn, req.filename, stamp, summary, created)
         for start, entries in rows:
-            h = hashlib.sha256(json.dumps(entries, sort_keys=True).encode()).hexdigest()
-            conn.execute(
-                "INSERT INTO workouts (start, name, end, hash, updated_at, source, client_id, import_id) "
-                "VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-                (start, entries[0]["workout"], entries[0]["end"], h, stamp, SOURCE, str(uuid.uuid4()), iid),
-            )
-            conn.executemany(
-                "INSERT INTO sets (workout_start, idx, data) VALUES (?, ?, ?)",
-                [(start, i, json.dumps(e, ensure_ascii=False)) for i, e in enumerate(entries)],
-            )
+            add_workout(conn, iid, stamp, start, entries)
         if created:
             exercise_library.fill(conn)
     return {"id": iid, **summary}
 
 
+def _restorable(conn, iid):
+    """[(the set's rowid, its values before the import)] of the sets it updated that still have the
+    values it gave them."""
+    out = []
+    for client_id, idx, changes in conn.execute(
+        "SELECT client_id, idx, changes FROM import_changes WHERE import_id = ?", (iid,)
+    ).fetchall():
+        row = conn.execute(
+            "SELECT s.rowid, s.data FROM sets s JOIN workouts w ON w.start = s.workout_start "
+            "WHERE w.client_id = ? AND s.idx = ?",
+            (client_id, idx),
+        ).fetchone()
+        if not row:
+            continue
+        data, changes = json.loads(row[1]), json.loads(changes)
+        if all(data.get(k) == after for k, (_, after) in changes.items()):
+            before = {**data, **{k: v for k, (v, _) in changes.items()}}
+            if before.get(HEART_RATE) is None:
+                before.pop(HEART_RATE, None)
+            out.append((row[0], before))
+    return out
+
+
 @router.get("/imports")
 def imports():
-    """The imports done, newest first. left: how many of its workouts an undo would delete."""
+    """The imports done, newest first. left: how many of its workouts an undo would delete, updates_left:
+    how many of the sets it updated would get their values back."""
     with closing(_db()) as conn:
         left = dict(conn.execute("SELECT import_id, COUNT(*) FROM workouts WHERE import_id IS NOT NULL GROUP BY 1"))
         return {
             "imports": [
-                {"id": i, "filename": n, "created_at": c, "undone_at": u, "left": left.get(i, 0), **json.loads(s)}
+                {
+                    "id": i,
+                    "filename": n,
+                    "created_at": c,
+                    "undone_at": u,
+                    "left": left.get(i, 0),
+                    "updates_left": 0 if u else len(_restorable(conn, i)),
+                    **json.loads(s),
+                }
                 for i, n, c, s, u in conn.execute(
                     "SELECT id, name, created_at, summary, undone_at FROM imports ORDER BY id DESC"
                 )
@@ -662,7 +732,7 @@ def imports():
 @router.post("/imports/{iid}/undo")
 def import_undo(iid: int):
     """Deletes the import's workouts, except those edited since, and the exercises it created that
-    nothing uses."""
+    nothing uses. Sets it updated get their values back, except those that have others by now."""
     with closing(_db()) as conn, conn:
         conn.execute("BEGIN IMMEDIATE")
         row = conn.execute("SELECT summary, exercises, undone_at FROM imports WHERE id = ?", (iid,)).fetchone()
@@ -671,13 +741,20 @@ def import_undo(iid: int):
         if row[2]:
             return error(409, "that import is already undone")
         n = conn.execute("DELETE FROM workouts WHERE import_id = ?", (iid,)).rowcount  # their sets too
+        restored = _restorable(conn, iid)
+        conn.executemany(
+            "UPDATE sets SET data = ? WHERE rowid = ?", [(json.dumps(d, ensure_ascii=False), r) for r, d in restored]
+        )
         removed = [x for x in (exercise_edits.delete_unused(conn, e) for e in json.loads(row[1])) if x]
         conn.execute("UPDATE imports SET undone_at = ? WHERE id = ?", (now_iso(), iid))
         exercise_library.fill(conn)
+    summary = json.loads(row[0])
     return {
         "undone": True,
         "id": iid,
         "workouts": n,
-        "kept": json.loads(row[0])["workouts"] - n,
+        "kept": summary["workouts"] - n,
+        "updates": len(restored),
+        "updates_kept": summary.get("updates", 0) - len(restored),
         "removed_exercises": removed,
     }

@@ -62,8 +62,8 @@ CSV_COLUMNS = [
 ]
 # The average heart rate over the set (beats per minute). It is in an entry only when there is one.
 HEART_RATE = "heartRate"
-# Where a workout came from: "app" (logged in it), or "import" (from a file, transfer.py). A database
-# may have others, put there by an import of one's own.
+# Where a workout came from: "app" (logged in it), "import" (from a file, transfer.py) or "concept2" (from
+# a monitor's logbook, concept2.py). A database may have others, put there by an import of one's own.
 APP = "app"
 BOOL_COLUMNS = ("warmup", "max", "fail")
 SPECIAL_SETS = ("", "round", "emom")

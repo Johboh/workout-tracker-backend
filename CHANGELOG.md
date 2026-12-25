@@ -6,6 +6,9 @@
   could not read a history with one in it.
 - How to get the `https://` address the app needs.
 - Pace and strokes per minute for the Ski Erg, and a new exercise: Bike Erg.
+- Import of a Concept2 monitor's logbook (`LogBook.csv` from the USB stick) on the web page: it updates the sets it
+  finds in your workouts, and can add the rest as new workouts. You see and choose everything first, no entry is
+  imported twice, and an import can be undone.
 
 ## 0.1.0
 

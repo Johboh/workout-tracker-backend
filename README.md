@@ -147,6 +147,11 @@ docker compose up -d
 **Workouts from another app**: the web page imports CSV files (*Workout history*, *Import…*), and shows what
 is in the file before anything is saved.
 
+**Rowing machine, SkiErg or BikeErg from Concept2**: the same button takes `LogBook.csv`, which the Concept2 Utility
+makes from the monitor's USB stick. It fills in time, distance, calories, pace, strokes per minute and heart rate in
+the workouts you have, and can add the rest as new workouts. You choose what to import, and an entry is never
+imported twice. The logbook does not say which machine was used, so the page asks when it cannot tell.
+
 ## Videos
 
 None are included, and nothing needs them. To show your own, make a folder per exercise:
