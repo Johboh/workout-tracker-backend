@@ -6,9 +6,11 @@ read and write them here. api.txt (GET /doc) describes every address.
 There is no login: whoever can reach the server can read and change everything (see the README).
 """
 
+import functools
 import json
 import os
 import sqlite3
+import uuid
 from contextlib import asynccontextmanager, closing
 from datetime import UTC, date, datetime, timedelta
 from typing import Optional
@@ -111,7 +113,18 @@ def init_db():
                 data          TEXT NOT NULL,      -- the entry as JSON
                 PRIMARY KEY (workout_start, idx)
             );
+            CREATE TABLE IF NOT EXISTS server (
+                id TEXT NOT NULL    -- made once: tells the app whether it is the same data at another address
+            );
         """)
+        if not conn.execute("SELECT 1 FROM server").fetchone():
+            conn.execute("INSERT INTO server (id) VALUES (?)", (str(uuid.uuid4()),))
+
+
+@functools.cache
+def server_id():
+    with closing(db()) as conn:
+        return conn.execute("SELECT id FROM server").fetchone()[0]
 
 
 def catalog_rows(conn, only=None):
@@ -284,4 +297,10 @@ def root():
 @app.get("/health")
 def health():
     """Is the server there, and what can it do? Cheap: the app asks often."""
-    return {"ok": True, "time": appsync.now_iso(), "version": VERSION, "features": {"chat": chat.enabled()}}
+    return {
+        "ok": True,
+        "time": appsync.now_iso(),
+        "version": VERSION,
+        "id": server_id(),
+        "features": {"chat": chat.enabled()},
+    }

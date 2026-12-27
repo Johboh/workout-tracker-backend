@@ -158,6 +158,25 @@ class Exercises(Library):
         self.assertNotIn("Slow Squat", names())
         self.assertEqual(422, body(x.exercise_delete("Squat"))[0])
 
+    def test_one_made_in_the_app_without_a_server(self):
+        eid, made = (
+            "custom-0123456789ab",
+            {"name": "Sled  Push", "fields": ["weight", "distanceM"], "equipment": "barbell"},
+        )
+        put = lambda eid=eid, **more: body(x.exercise_put(eid, x.Own(**{**made, **more})))
+        status, e = put(primary_muscles=["Quads"], per_side=True, something_new=1)
+        self.assertEqual(
+            (200, eid, "Sled Push", True, ["weight", "distanceM"], True, 20),
+            (status, *(e[k] for k in ("id", "name", "custom", "fields", "per_side", "bar_kg"))),
+        )
+        edit("Sled Push", per_side=False)
+        self.assertEqual((200, False), (put()[0], main.exercise(eid)["per_side"]), "a retry changes nothing")
+        self.assertEqual(409, put("custom-ffffffffffff")[0])
+        self.assertEqual(409, put("custom-ffffffffffff", name="squat")[0])
+        self.assertEqual(400, put("squat")[0])
+        for bad in ({"fields": []}, {"primary_muscles": ["Nose"]}, {"name": " "}, {"type": "x"}):
+            self.assertEqual(422, put("custom-ffffffffffff", **{"name": "Other", **bad})[0], bad)
+
     def test_not_suggested(self):
         update(SQUAT, {**SQUAT_2, "suggest": False}, WALK)
         with closing(main.db()) as conn:

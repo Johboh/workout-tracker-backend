@@ -485,6 +485,19 @@ class Transfer(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, f"{column} must be a number"):
                 appsync._check_entries([{**entry, column: "00:02:14"}])
 
+    def test_what_the_phone_imported_before_it_had_a_server(self):
+        e = {"workout": "Legs", "start": T0, "end": T0 + HOUR, "exercise": "Squat", "weight": 60, "reps": 5}
+        cid = "33333333-3333-4333-8333-333333333333"
+        for source in ("import", "app"):  # edited later: still imported
+            appsync.workout_put(cid, appsync.WorkoutUpload(entries=[{**e, "reps": len(source)}], source=source))
+            self.assertEqual("import", appsync.workouts_list()["workouts"][0]["source"])
+
+    def test_the_server_has_an_id_that_stays(self):
+        self.assertRegex(main.health()["id"], r"^[0-9a-f-]{36}$")
+        main.init_db()
+        with closing(main.db()) as conn:
+            self.assertEqual([(main.health()["id"],)], conn.execute("SELECT id FROM server").fetchall())
+
 
 if __name__ == "__main__":
     unittest.main()

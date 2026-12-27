@@ -11,9 +11,10 @@ id "custom-...".
 """
 
 import json
+import re
 import uuid
 from contextlib import closing
-from typing import Any
+from typing import Any, Optional
 
 from fastapi import APIRouter
 from fastapi.responses import JSONResponse
@@ -229,6 +230,7 @@ def exercise_move_history(key: str, req: MoveHistory):
 # ---------- exercises of your own ----------
 
 CUSTOM = "custom-"
+OWN_ID = re.compile(r"custom-[0-9a-f]{12}\Z")
 NAME_MAX = 120
 CARDIO_FIELDS = {"distanceKM", "calories", "time-per-500", "rpm", appsync.HEART_RATE}
 
@@ -255,6 +257,54 @@ def create(conn, name, fields):
     }
     exercise_library.insert_own(conn, d)
     return d["id"]
+
+
+class Own(BaseModel):
+    """An exercise made in the app without a server. The app may send more than is known here."""
+
+    name: str
+    type: str = "strength"
+    equipment: Optional[str] = None
+    primary_muscles: list[str] = []
+    secondary_muscles: list[str] = []
+    fields: list[str]
+    per_side: bool = False
+    per_hand: bool = False
+    setup: list[str] = []
+
+
+@router.put("/exercises/{eid}")
+def exercise_put(eid: str, req: Own):
+    """Takes over an exercise of the user's own that was made in the app; safe to retry. 409: there is one with that name."""
+    if not OWN_ID.match(eid):
+        return JSONResponse({"error": "the id must be custom- and 12 hexadecimal digits"}, status_code=400)
+    name = " ".join(req.name.split())
+    if not name or len(name) > NAME_MAX:
+        return JSONResponse({"error": "the name must be 1-120 characters"}, status_code=422)
+    try:
+        d = {f: _check(f, v) for f, v in req.model_dump(exclude={"name"}).items()}
+        if set(d["primary_muscles"]) & set(d["secondary_muscles"]):
+            raise ValueError("a muscle cannot be both primary and secondary")
+    except ValueError as e:
+        return JSONResponse({"error": str(e)}, status_code=422)
+    with closing(_db()) as conn, conn:
+        if not conn.execute("SELECT 1 FROM own_exercises WHERE id = ?", (eid,)).fetchone():
+            if conn.execute("SELECT 1 FROM exercise_library WHERE lower(name) = lower(?)", (name,)).fetchone():
+                return JSONResponse({"error": f"there is already an exercise called {name}"}, status_code=409)
+            exercise_library.insert_own(
+                conn,
+                {
+                    "id": eid,
+                    "name": name,
+                    **d,
+                    "bar_kg": exercise_library.usual_bar({"name": name, **d}),
+                    "similar": [],
+                    "steps": [],
+                    "comment": {"en": ""},
+                },
+            )
+            exercise_library.fill(conn)
+    return _fetch(eid)
 
 
 def _uses(conn, name):

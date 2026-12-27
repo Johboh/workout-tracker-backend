@@ -620,6 +620,8 @@ class WorkoutUpload(BaseModel):
     # the logged values; skipped: the planned ones). Lets carry-over tell skipped sets (kept in the
     # template) from deleted ones. Without it the logged sets stand in for it.
     layout: Optional[list[dict[str, Any]]] = None
+    # "import": the phone imported it from a file, before it had a server. Counts when the workout is new.
+    source: Literal["app", "import"] = APP
 
 
 class Swap(BaseModel):
@@ -847,7 +849,7 @@ def workout_put(client_id: str, w: WorkoutUpload):
                 end,
                 h,
                 now_iso(),
-                old[2] if old else APP,
+                old[2] if old else w.source,
                 client_id,
                 tid,
                 json.dumps(swaps, ensure_ascii=False) if swaps else None,
