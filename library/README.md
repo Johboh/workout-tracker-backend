@@ -102,6 +102,14 @@ In this order:
 | `rpm` | strokes or turns per minute |
 | `heartRate` | average, beats per minute |
 
+## The app
+
+The app has these exercises too, for those who use it without a server. When a change here is pushed to
+`main`, GitHub puts them in one file ([publish.py](publish.py)), in the release called
+[`library`](https://github.com/Johboh/workout-tracker-backend/releases/tag/library). The app looks there about once a week,
+so **a change reaches everyone who uses it that way, without a new version of the app**. An app with a
+server gets its exercises from the server only.
+
 ## Removing one
 
 An exercise whose file is removed stays with those who have used it, as one of their own.

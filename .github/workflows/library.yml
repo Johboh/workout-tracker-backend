@@ -1,0 +1,46 @@
+# The exercises in one file, for the app: https://github.com/Johboh/workout-tracker-backend/releases/tag/library
+# The app has them inside, and without a server of its own it looks there for newer ones: what is pushed to
+# main reaches everyone who uses it that way.
+name: Exercises for the app
+
+on:
+  push:
+    branches: [main]
+    paths: ["library/**", backend/exercise_library.py, .github/workflows/library.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: library
+
+jobs:
+  publish:
+    if: github.repository == 'Johboh/workout-tracker-backend' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # the version is the time of the last change
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: python library/publish.py dist
+
+      # The file first and latest-1.json last, so that it never names a file that isn't there. Files of
+      # earlier versions stay: builds of the app name the one they were made with.
+      - name: Publish
+        run: |
+          gh release view library > /dev/null 2>&1 || gh release create library --prerelease --target "$GITHUB_SHA" \
+            --title "Exercises" --notes "The exercises of [library/](https://github.com/$GITHUB_REPOSITORY/tree/main/library) in one file, for the app. This is not a version of the server."
+          file=$(jq -r .file dist/latest-1.json)
+          if gh release view library --json assets --jq '.assets[].name' | grep -qx "$file"; then
+            echo "$file is there already"
+          else
+            gh release upload library "dist/$file"
+          fi
+          gh release upload library dist/latest-1.json --clobber
