@@ -5,6 +5,7 @@
 - The exercises are also published as one file, for using the app without a server.
 - The app can be connected later: the server takes over workouts imported on the phone as imported ones, and
   exercises made in the app. It has an id, which tells the app whether another address is another server.
+- The app can send its diagnostics log, if you turn that on: the last 20 are kept in the folder `logs` of your data.
 
 ## 0.2.0
 

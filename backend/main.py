@@ -21,6 +21,7 @@ from fastapi.responses import JSONResponse, PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 
 import analytics
+import applogs
 import appsync
 import body
 import chat
@@ -174,6 +175,7 @@ app.include_router(body.router)
 app.include_router(lucky.router)
 app.include_router(videos.router)
 app.include_router(releases.router)
+app.include_router(applogs.router)
 app.include_router(transfer.router)
 app.include_router(concept2.router)
 app.include_router(chat.router)

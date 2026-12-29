@@ -390,6 +390,10 @@ App updates (the app checks on start and installs a newer release)
                                    app/notes.json. Without them the app is not updated from here.
     GET    /app/{file}.apk         the APK. The app installs it only when its SHA-256, size,
                                    package and signing key match and its version_code is higher.
+    POST   /app/logs               the app's diagnostics log, when its user sends it: the body is a zip
+                                   file of at most 20 MB. {"name", "size"}; 413 too large, 422 not a zip.
+                                   Kept in the data folder as logs/<name>, the last 20. They can not
+                                   be read through the API.
 
 Swap exercise (in an active workout; suggestions only, nothing is stored)
     POST   /swap                   body {"exercise": the one to swap out, "template_id"?: the

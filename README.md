@@ -124,6 +124,7 @@ Everything is in the [data folder](data/README.md):
 | `media/provided/` | Exercise videos, if you add any |
 | `media/youtube/` | Pictures for the YouTube videos you have linked |
 | `app/` | A release of the app to offer as an update, if you put one there |
+| `logs/` | Diagnostics logs you have sent from the app, the last 20 |
 
 **Backup**: stop the backend, copy the folder, start it again.
 

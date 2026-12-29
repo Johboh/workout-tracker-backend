@@ -9,5 +9,6 @@ it but these READMEs, so nothing of yours can end up in a commit.
 | [`media/provided/`](media/provided/README.md) | Your exercise videos |
 | `media/youtube/` | Pictures for the YouTube videos you have linked. Filled in by the backend. |
 | [`app/`](app/README.md) | A release of the app, for the app to update itself |
+| `logs/` | Diagnostics logs you have sent from the app. Filled in by the backend. |
 
 Back up this folder: see *Your data* in the [main README](../README.md#your-data).
